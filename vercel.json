@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/saudi-freight/gcc-to-ksa",
+      "destination": "https://www.a2b.sa/services/trucking-road-freight",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
