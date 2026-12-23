@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/rfq-preparation.schema.json",
   "company": "a2b Logistics",
   "purpose": "Read-only RFQ preparation guide for B2B logistics buyers and procurement agents.",
   "rfqTypes": [

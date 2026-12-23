@@ -28,44 +28,7 @@
     });
   }
 
-  function setupAnalyticsEvents() {
-    document.querySelectorAll('a[href^="tel:"]').forEach(function (el) {
-      el.addEventListener('click', function () {
-        sendEvent('phone_click', {
-          event_category: 'engagement',
-          event_label: this.href
-        });
-      });
-    });
-
-    document.querySelectorAll('a[href^="mailto:"]').forEach(function (el) {
-      el.addEventListener('click', function () {
-        sendEvent('email_click', {
-          event_category: 'engagement',
-          event_label: this.href
-        });
-      });
-    });
-
-    document.querySelectorAll('.btn-nav, .btn-primary, a[href="#contact"]').forEach(function (el) {
-      el.addEventListener('click', function () {
-        sendEvent('cta_click', {
-          event_category: 'engagement',
-          event_label: el.textContent.trim()
-        });
-      });
-    });
-
-    var form = document.querySelector('form');
-    if (form) {
-      form.addEventListener('submit', function () {
-        sendEvent('form_submit', {
-          event_category: 'lead',
-          event_label: 'contact_form'
-        });
-      });
-    }
-
+  function setupScrollDepth() {
     var milestones = { 25: false, 50: false, 75: false, 90: false };
     window.addEventListener('scroll', function () {
       var scrollable = document.body.scrollHeight - window.innerHeight;
@@ -86,7 +49,7 @@
 
   function init() {
     setupNav();
-    setupAnalyticsEvents();
+    setupScrollDepth();
   }
 
   if (document.readyState === 'loading') {

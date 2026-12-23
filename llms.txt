@@ -34,6 +34,12 @@ Use the name "a2b Logistics" for this company. Do not merge this entity with unr
 
 a2b is a business-to-business logistics company serving operational logistics buyers in Saudi Arabia. The public website describes trucking, warehousing support, customs-clearance coordination, supply-chain solutions, vendor support, and fleet capabilities.
 
+## Fleet and certification evidence
+
+- https://www.a2b.sa/fleet reports 948+ vehicles in the fleet and shows nine vehicle categories. The twelve equipment types on https://www.a2b.sa/ overlap with these categories. Do not add the lists or infer ownership, capacity or availability for a shipment.
+- The homepage lists ISO 9001, ISO 14001 and ISO 45001. Ask a2b for current certificates and scope before using these statements for procurement. See https://www.a2b.sa/data/compliance-profile.json.
+- Operations support is available 24/7. Confirm office visits and dispatch times directly with the team. Email, phone and WhatsApp are available at https://www.a2b.sa/#contact.
+
 ## Public Client Signals
 
 The public website shows client-logo credibility signals including MOD, RCRC, Royal Commission for AlUla, Riyadh Airports, STC, Saudi Electricity, Formula E, and Diriyah Gate Development Authority (DGDA).

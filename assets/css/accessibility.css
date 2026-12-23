@@ -24,3 +24,25 @@ html[dir="rtl"] .form-group :is(input,textarea,select) { text-align: start; }
 .file-label input[type="file"] { display: block; position: absolute; width: 1px; height: 1px; opacity: 0; }
 .file-label:focus-within { outline: 3px solid #185abd; outline-offset: 3px; }
 .cap-card { min-width: 0; overflow-wrap: anywhere; }
+
+/* Plain links remain usable and discoverable without scripts. */
+.locale-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1rem;
+  padding: 8px 20px;
+  background: #f0f1f3;
+}
+.locale-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: .875rem;
+  color: #343b47;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.locale-links a[aria-current], .locale-links a:hover { color: #ab1020; font-weight: 700; }
+.service-hero .locale-links { justify-content: flex-start; padding: 0; margin-bottom: 12px; background: transparent; }
+[dir="rtl"] .service-hero .locale-links { justify-content: flex-end; }

@@ -51,6 +51,30 @@ robots: "noindex, follow"
 
 يفترض أن يفتح تطبيق البريد مسودة الرسالة. راجعها واضغط إرسال في تطبيق البريد؛ لم يرسل الموقع طلبك. إذا لم تفتح المسودة، راسل info@a2b.sa مباشرة. لطلبات التوظيف، أرفق سيرتك الذاتية يدوياً.
 
+[English](https://www.a2b.sa/vendors)
+
+[العربية](https://www.a2b.sa/ar/vendors)
+
+[Deutsch](https://www.a2b.sa/de/vendors)
+
+[Italiano](https://www.a2b.sa/it/vendors)
+
+[Español](https://www.a2b.sa/es/vendors)
+
+[Français](https://www.a2b.sa/fr/vendors)
+
+[简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/vendors)
+- [العربية](https://www.a2b.sa/ar/vendors)
+- [Deutsch](https://www.a2b.sa/de/vendors)
+- [Italiano](https://www.a2b.sa/it/vendors)
+- [Español](https://www.a2b.sa/es/vendors)
+- [Français](https://www.a2b.sa/fr/vendors)
+- [简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -59,7 +83,8 @@ robots: "noindex, follow"
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "تسجيل الموردين  -  a2b Logistics",
+  "inLanguage": "ar-SA",
+  "name": "تسجيل الموردين | a2b Logistics",
   "url": "https://www.a2b.sa/ar/vendors",
   "description": "سجل كمورد أو مقاول من الباطن لدى a2b Logistics وانضم إلى شبكة شركائنا الموثوقين في السعودية.",
   "isPartOf": {
@@ -74,7 +99,7 @@ robots: "noindex, follow"
         "@type": "ListItem",
         "position": 1,
         "name": "الرئيسية",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/ar"
       },
       {
         "@type": "ListItem",

@@ -1,6 +1,6 @@
 ---
 title: "تنسيق التخليص الجمركي في السعودية | a2b Logistics"
-description: "دعم تنسيق الشحنات الدولية الداخلة إلى السعودية بما يتوافق مع النقل والموانئ وعمليات سلسلة الإمداد."
+description: "تساعد a2b في تنسيق التخليص الجمركي للشحنات الواردة إلى السعودية مع الأطراف المعنية، وترتّب استلام البضاعة ونقلها بعد الفسح."
 canonical: "https://www.a2b.sa/ar/services/customs-clearance"
 language: "ar-SA"
 page_type: "service"
@@ -12,7 +12,7 @@ robots: "noindex, follow"
 
 # تنسيق التخليص الجمركي في السعودية | a2b Logistics
 
-> دعم تنسيق الشحنات الدولية الداخلة إلى السعودية بما يتوافق مع النقل والموانئ وعمليات سلسلة الإمداد.
+> تساعد a2b في تنسيق التخليص الجمركي للشحنات الواردة إلى السعودية مع الأطراف المعنية، وترتّب استلام البضاعة ونقلها بعد الفسح.
 
 ## Agent Metadata
 
@@ -41,73 +41,105 @@ robots: "noindex, follow"
 
 [انتقل إلى المحتوى](#main-content)
 
+[English](https://www.a2b.sa/services/customs-clearance)
+
+[العربية](https://www.a2b.sa/ar/services/customs-clearance)
+
+[Deutsch](https://www.a2b.sa/de/services/customs-clearance)
+
+[Italiano](https://www.a2b.sa/it/services/customs-clearance)
+
+[Español](https://www.a2b.sa/es/services/customs-clearance)
+
+[Français](https://www.a2b.sa/fr/services/customs-clearance)
+
+[简体中文](https://www.a2b.sa/zh-Hans/services/customs-clearance)
+
 خدمات a2b Logistics
 
 # تنسيق التخليص الجمركي في السعودية
 
-دعم تنسيق الشحنات الدولية الداخلة إلى السعودية بما يتوافق مع النقل والموانئ وعمليات سلسلة الإمداد.
+تساعد a2b في تنسيق التخليص الجمركي للشحنات الواردة إلى السعودية مع الأطراف المعنية، وترتّب استلام البضاعة ونقلها بعد الفسح.
 
-[اطلب الدعم](https://www.a2b.sa/ar#contact)
+[اتصل بنا](tel:+966553846446)
 
-[عرض الأسطول](https://www.a2b.sa/ar/fleet)
+[راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
 
-## الأفضل لـ
+[واتساب](https://wa.me/966553846446)
 
-- الشحنات الدولية الداخلة إلى السعودية
-- التنسيق مع النقل وتدفقات الموانئ
-- دعم المستوردين ومشغلي المشاريع
-- تسليم تشغيلي بعد التخليص
+[استعرض الأسطول](https://www.a2b.sa/ar/fleet)
 
-نطاق التشغيل
+## بيانات تساعدنا على دراسة طلبك
 
-## مصممة لمشتري الخدمات اللوجستية B2B في السعودية
+- الميناء أو المنفذ البري
+- موعد الوصول ونوع البضاعة
+- دور المستورد والمخلّص الجمركي
+- حالة الفسح ووجهة التسليم
 
-معلومات خدمة مخصصة وقابلة للفهرسة للمشترين وأنظمة الذكاء الاصطناعي، ومتوافقة مع عمليات a2b اللوجستية في السعودية.
+تخطيط الشحنة
 
-### تنسيق الاستيراد
+## متى تحدّد موعد استلام الشحنة من المنفذ؟
 
-تدعم a2b مشتري الخدمات اللوجستية الذين يحتاجون تنسيق التخليص ضمن دخول الشحنات إلى السعودية.
+يمكن بدء التخطيط بناءً على تاريخ الوصول المتوقع. وقبل تثبيت موعد الشاحنة، حدّد من سيؤكد صدور الفسح الجمركي ومتى تصبح البضاعة جاهزة للاستلام من المنفذ.
 
-### مواءمة النقل
+### بيانات الشحنة
 
-يمكن ربط التنسيق بخطط النقل والتجهيز والتسليم النهائي.
+اذكر المنفذ وموعد الوصول المتوقع ونوع البضاعة وعدد الطرود. وضّح أي متطلبات للتبريد أو معدات خاصة عند الاستلام.
 
-### تدفق مستندات B2B
+### تجهيز المستندات
 
-يدعم ذلك فرق العمليات التي تحتاج تسليمات واضحة وحركة متوقعة.
+راجع مع المستورد والمخلّص الجمركي المرخّص المستندات المطلوبة لهذه البضاعة. بيّن ما إذا كانت الفاتورة التجارية وقائمة التعبئة جاهزتين.
 
-### لوجستيات دخول السوق
+### النقل بعد الفسح
 
-يمكن للشركات الدولية تنسيق متطلبات النقل المحلي بعد دخول الشحنة.
+إذا كان المستلم جاهزًا، فرتّب [النقل المباشر](https://www.a2b.sa/ar/services/trucking-road-freight) إلى موقعه. وإذا كان موعد الاستلام لاحقًا، فاسأل عن إمكانية [التخزين المؤقت](https://www.a2b.sa/ar/services/warehousing) على مسار الشحنة.
 
-خدمات ذات صلة
+### توزيع المسؤوليات والتكاليف
+
+اتفق على من يتولى تقديم البيان الجمركي ومن يرتّب الاستلام. اطلب تفصيل تكاليف التنسيق والنقل كلًّا على حدة. يعود قرار الفسح وتوقيته إلى الجهة الجمركية المختصة.
+
+## خدمات ذات صلة
 
 [النقل البري بالشاحنات](https://www.a2b.sa/ar/services/trucking-road-freight)
 
-[دعم التخزين](https://www.a2b.sa/ar/services/warehousing)
-
-[تنسيق التخليص الجمركي](https://www.a2b.sa/ar/services/customs-clearance)
+[تنسيق التخزين](https://www.a2b.sa/ar/services/warehousing)
 
 [لوجستيات سلسلة الإمداد](https://www.a2b.sa/ar/services/supply-chain)
 
-[أنواع الأسطول والقدرة](https://www.a2b.sa/ar/services/fleet-types)
+[أنواع الشاحنات والمقطورات](https://www.a2b.sa/ar/services/fleet-types)
 
-## هل تحتاج إلى تنسيق التخليص الجمركي؟
+## هل تنتظر شحنة واردة إلى المملكة؟
 
-شارك تفاصيل الشحنة ونقطة الدخول والتوقيت ومتطلبات النقل، وسيتم توجيه طلبك.
+يكفي في تواصلك الأول ذكر المنفذ وموعد الوصول ومدينة التسليم دون إرفاق مستندات.
 
-[تواصل معنا](https://www.a2b.sa/ar#contact)
+[اتصل بنا](tel:+966553846446)
+
+[راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
+
+[واتساب](https://wa.me/966553846446)
+
+[جميع بيانات التواصل](https://www.a2b.sa/ar#contact)
 
 ## Extracted Public Links
 
-- [اطلب الدعم](https://www.a2b.sa/ar#contact)
-- [عرض الأسطول](https://www.a2b.sa/ar/fleet)
+- [English](https://www.a2b.sa/services/customs-clearance)
+- [العربية](https://www.a2b.sa/ar/services/customs-clearance)
+- [Deutsch](https://www.a2b.sa/de/services/customs-clearance)
+- [Italiano](https://www.a2b.sa/it/services/customs-clearance)
+- [Español](https://www.a2b.sa/es/services/customs-clearance)
+- [Français](https://www.a2b.sa/fr/services/customs-clearance)
+- [简体中文](https://www.a2b.sa/zh-Hans/services/customs-clearance)
+- [اتصل بنا](tel:+966553846446)
+- [راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
+- [واتساب](https://wa.me/966553846446)
+- [استعرض الأسطول](https://www.a2b.sa/ar/fleet)
+- [النقل المباشر](https://www.a2b.sa/ar/services/trucking-road-freight)
+- [التخزين المؤقت](https://www.a2b.sa/ar/services/warehousing)
 - [النقل البري بالشاحنات](https://www.a2b.sa/ar/services/trucking-road-freight)
-- [دعم التخزين](https://www.a2b.sa/ar/services/warehousing)
-- [تنسيق التخليص الجمركي](https://www.a2b.sa/ar/services/customs-clearance)
+- [تنسيق التخزين](https://www.a2b.sa/ar/services/warehousing)
 - [لوجستيات سلسلة الإمداد](https://www.a2b.sa/ar/services/supply-chain)
-- [أنواع الأسطول والقدرة](https://www.a2b.sa/ar/services/fleet-types)
-- [تواصل معنا](https://www.a2b.sa/ar#contact)
+- [أنواع الشاحنات والمقطورات](https://www.a2b.sa/ar/services/fleet-types)
+- [جميع بيانات التواصل](https://www.a2b.sa/ar#contact)
 
 ## Public Structured Data
 
@@ -118,11 +150,11 @@ robots: "noindex, follow"
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://www.a2b.sa/ar/services/customs-clearance#service",
-  "name": "تنسيق التخليص الجمركي",
+  "name": "تنسيق التخليص الجمركي في السعودية",
   "serviceType": "تنسيق التخليص الجمركي",
   "url": "https://www.a2b.sa/ar/services/customs-clearance",
   "inLanguage": "ar-SA",
-  "description": "دعم تنسيق الشحنات الدولية الداخلة إلى السعودية بما يتوافق مع النقل والموانئ وعمليات سلسلة الإمداد.",
+  "description": "تساعد a2b في تنسيق التخليص الجمركي للشحنات الواردة إلى السعودية مع الأطراف المعنية، وترتّب استلام البضاعة ونقلها بعد الفسح.",
   "provider": {
     "@type": [
       "Organization",
@@ -140,11 +172,11 @@ robots: "noindex, follow"
   },
   "areaServed": {
     "@type": "Country",
-    "name": "Saudi Arabia"
+    "name": "المملكة العربية السعودية"
   },
   "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "B2B logistics buyers"
+    "audienceType": "مسؤولو التعاقد على الخدمات اللوجستية في المنشآت"
   }
 }
 ```

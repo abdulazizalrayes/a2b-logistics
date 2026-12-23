@@ -85,7 +85,7 @@ export default async function handler(req, res) {
   }
 
   if (body.language !== undefined && !['en', 'ar'].includes(body.language)) {
-    json(res, 400, { error: 'Supported language hints are en and ar; approved Arabic answers are available for service and quotation questions.', requestId });
+    json(res, 400, { error: 'Supported language hints are en and ar. Approved Arabic answers cover operations support hours and selected service and quotation questions.', requestId });
     return;
   }
 

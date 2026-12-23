@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/vendors
 - ar: https://www.a2b.sa/ar/vendors
+- ar-SA: https://www.a2b.sa/ar/vendors
 - de: https://www.a2b.sa/de/vendors
 - it: https://www.a2b.sa/it/vendors
 - es: https://www.a2b.sa/es/vendors
@@ -50,6 +51,30 @@ Envía los datos de tu empresa a continuación. Nuestro equipo de compras revisa
 
 Tu aplicación de correo debería abrir un borrador. Revísalo y envíalo desde allí; este sitio no ha enviado tu solicitud. Si no se abre, escribe directamente a info@a2b.sa. Para candidaturas, adjunta tu CV manualmente.
 
+[English](https://www.a2b.sa/vendors)
+
+[العربية](https://www.a2b.sa/ar/vendors)
+
+[Deutsch](https://www.a2b.sa/de/vendors)
+
+[Italiano](https://www.a2b.sa/it/vendors)
+
+[Español](https://www.a2b.sa/es/vendors)
+
+[Français](https://www.a2b.sa/fr/vendors)
+
+[简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/vendors)
+- [العربية](https://www.a2b.sa/ar/vendors)
+- [Deutsch](https://www.a2b.sa/de/vendors)
+- [Italiano](https://www.a2b.sa/it/vendors)
+- [Español](https://www.a2b.sa/es/vendors)
+- [Français](https://www.a2b.sa/fr/vendors)
+- [简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Tu aplicación de correo debería abrir un borrador. Revísalo y envíalo desde 
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Vendor Registration  -  a2b Logistics",
-  "url": "https://www.a2b.sa/vendors",
-  "description": "Register as a vendor or subcontractor with a2b Logistics Company. Join our network of trusted partners operating across Saudi Arabia.",
+  "inLanguage": "es",
+  "name": "Registro de proveedores | a2b Logistics",
+  "url": "https://www.a2b.sa/es/vendors",
+  "description": "Regístrate como proveedor o subcontratista de a2b Logistics y únete a nuestra red de socios en Arabia Saudita.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ Tu aplicación de correo debería abrir un borrador. Revísalo y envíalo desde 
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "Inicio",
+        "item": "https://www.a2b.sa/es"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Vendor Registration",
-        "item": "https://www.a2b.sa/vendors"
+        "name": "Registro de proveedores",
+        "item": "https://www.a2b.sa/es/vendors"
       }
     ]
   },

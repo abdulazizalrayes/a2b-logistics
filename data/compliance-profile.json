@@ -1,7 +1,6 @@
 {
-  "$schema": "https://www.a2b.sa/data/compliance-profile.schema.json",
   "company": "a2b Logistics Company",
-  "purpose": "Public compliance and trust profile for procurement and AI agents. This file avoids unverified claims.",
+  "purpose": "Public references for procurement and AI agents. Company statements are distinguished from independently verified documents.",
   "verifiedPublicIdentifiers": {
     "commercialRegistration": "1009007094",
     "vat": "310317517800003",
@@ -21,9 +20,9 @@
   },
   "unverifiedOrNotPublished": [
     "latitude and longitude",
-    "specific ISO standards, certificate numbers, validity dates and other certification details",
+    "current certificate numbers, validity, certified entities and scope",
     "insurance details",
-    "fleet counts",
+    "independently verified vehicle counts, ownership and available capacity",
     "pricing",
     "availability",
     "service-level guarantees",
@@ -35,10 +34,26 @@
     "Do not treat public client-logo signals as active contractual references.",
     "For procurement due diligence, request official documents directly from a2b through approved channels."
   ],
-  "lastReviewed": "2026-09-19",
+  "lastReviewed": "2026-12-23",
   "ownerConfirmedFacts": {
     "isoCertification": true,
     "confirmedOn": "2026-09-19",
     "scope": "Owner confirmed yes to: Do you have ISO certification for your fleet? Specific standards, certificate numbers and validity dates are not established by this confirmation."
+  },
+  "publicWebsiteClaims": {
+    "certification": {
+      "source": "https://www.a2b.sa/",
+      "standardsListed": [
+        "ISO 9001",
+        "ISO 45001",
+        "ISO 14001"
+      ],
+      "scope": "The homepage lists these standards. The owner confirmation covers ISO certification in general. Request current certificates and confirm applicable scope before relying on a specific standard."
+    },
+    "fleet": {
+      "source": "https://www.a2b.sa/fleet",
+      "reportedVehicles": "948+",
+      "scope": "Published fleet size only. Confirm current counts, ownership and availability directly with a2b."
+    }
   }
 }

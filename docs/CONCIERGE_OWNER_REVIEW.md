@@ -126,3 +126,23 @@ please email us at sales@a2b.sa to quote you.
 **Status:** approved
 
 **Approval reference:** Owner message in Codex task 01a095fc-3dc7-7fd2-83db-e599f5751f2c, 2026-09-19: explicit answers A01–A12.
+
+## A13 — What are your operating hours?
+
+**Owner-approved final answer:**
+
+a2b provides 24/7 operations support. Vehicle availability, pickup times and pricing require confirmation by the team.
+
+**Status:** approved
+
+**Approval reference:** Owner approved the bilingual 24/7 operations support response for the private candidate on 23 December 2026. Publication requires separate approval.
+
+## A14 — ما هي ساعات العمل؟
+
+**Owner-approved final answer:**
+
+توفر a2b دعمًا تشغيليًا على مدار الساعة، طوال أيام الأسبوع. ويجب تأكيد توفر المركبات ومواعيد الاستلام والأسعار مع الفريق.
+
+**Status:** approved
+
+**Approval reference:** Owner approved the bilingual 24/7 operations support response for the private candidate on 23 December 2026. Publication requires separate approval.

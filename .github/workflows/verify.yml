@@ -44,9 +44,15 @@ jobs:
       - name: Generate and validate Markdown layer
         run: |
           npm run markdown:generate
-          git diff --exit-code -- markdown-routes.mjs data/markdown-companions.json
+          git diff --exit-code -- .
           npm run markdown:check
           npm run markdown:validate
+
+      - name: Verify public routes, metadata and direct contact links
+        run: npm run search:check
+
+      - name: Verify deterministic intent routing and the offline benchmark
+        run: npm run agent:intents:test && npm run ai:benchmark:test
 
       - name: Verify agent concierge safeguards
         run: npm run agent:concierge:test

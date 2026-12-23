@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/vendors
 - ar: https://www.a2b.sa/ar/vendors
+- ar-SA: https://www.a2b.sa/ar/vendors
 - de: https://www.a2b.sa/de/vendors
 - it: https://www.a2b.sa/it/vendors
 - es: https://www.a2b.sa/es/vendors
@@ -50,6 +51,30 @@ robots: "noindex, follow"
 
 您的邮件应用应打开一封草稿。请核对后在邮件应用中点击发送；本网站尚未提交您的申请。如果草稿未打开，请直接发送邮件至 info@a2b.sa。求职申请请手动附上简历。
 
+[English](https://www.a2b.sa/vendors)
+
+[العربية](https://www.a2b.sa/ar/vendors)
+
+[Deutsch](https://www.a2b.sa/de/vendors)
+
+[Italiano](https://www.a2b.sa/it/vendors)
+
+[Español](https://www.a2b.sa/es/vendors)
+
+[Français](https://www.a2b.sa/fr/vendors)
+
+[简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/vendors)
+- [العربية](https://www.a2b.sa/ar/vendors)
+- [Deutsch](https://www.a2b.sa/de/vendors)
+- [Italiano](https://www.a2b.sa/it/vendors)
+- [Español](https://www.a2b.sa/es/vendors)
+- [Français](https://www.a2b.sa/fr/vendors)
+- [简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ robots: "noindex, follow"
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Vendor Registration  -  a2b Logistics",
-  "url": "https://www.a2b.sa/vendors",
-  "description": "Register as a vendor or subcontractor with a2b Logistics Company. Join our network of trusted partners operating across Saudi Arabia.",
+  "inLanguage": "zh-Hans",
+  "name": "供应商注册 | a2b Logistics",
+  "url": "https://www.a2b.sa/zh-Hans/vendors",
+  "description": "注册成为 a2b Logistics 的供应商或分包商，加入我们在沙特阿拉伯的合作伙伴网络。",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ robots: "noindex, follow"
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "首页",
+        "item": "https://www.a2b.sa/zh-Hans"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Vendor Registration",
-        "item": "https://www.a2b.sa/vendors"
+        "name": "供应商注册",
+        "item": "https://www.a2b.sa/zh-Hans/vendors"
       }
     ]
   },

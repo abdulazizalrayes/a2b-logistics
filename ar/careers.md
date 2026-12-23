@@ -51,6 +51,30 @@ robots: "noindex, follow"
 
 يفترض أن يفتح تطبيق البريد مسودة الرسالة. راجعها واضغط إرسال في تطبيق البريد؛ لم يرسل الموقع طلبك. إذا لم تفتح المسودة، راسل info@a2b.sa مباشرة. لطلبات التوظيف، أرفق سيرتك الذاتية يدوياً.
 
+[English](https://www.a2b.sa/careers)
+
+[العربية](https://www.a2b.sa/ar/careers)
+
+[Deutsch](https://www.a2b.sa/de/careers)
+
+[Italiano](https://www.a2b.sa/it/careers)
+
+[Español](https://www.a2b.sa/es/careers)
+
+[Français](https://www.a2b.sa/fr/careers)
+
+[简体中文](https://www.a2b.sa/zh-Hans/careers)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/careers)
+- [العربية](https://www.a2b.sa/ar/careers)
+- [Deutsch](https://www.a2b.sa/de/careers)
+- [Italiano](https://www.a2b.sa/it/careers)
+- [Español](https://www.a2b.sa/es/careers)
+- [Français](https://www.a2b.sa/fr/careers)
+- [简体中文](https://www.a2b.sa/zh-Hans/careers)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -59,9 +83,10 @@ robots: "noindex, follow"
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "وظائف a2b Logistics",
+  "inLanguage": "ar-SA",
+  "name": "وظائف a2b Logistics | انضم إلى فريق الخدمات اللوجستية في السعودية",
   "url": "https://www.a2b.sa/ar/careers",
-  "description": "استكشف فرص العمل لدى a2b Logistics في الخدمات اللوجستية والعمليات وسلاسل الإمداد داخل السعودية.",
+  "description": "انضم إلى فريق a2b Logistics في السعودية. فرص وظيفية في الخدمات اللوجستية والعمليات وإدارة الأسطول وسلاسل الإمداد.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -74,12 +99,12 @@ robots: "noindex, follow"
         "@type": "ListItem",
         "position": 1,
         "name": "الرئيسية",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/ar"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "الوظائف",
+        "name": "وظائف a2b Logistics",
         "item": "https://www.a2b.sa/ar/careers"
       }
     ]

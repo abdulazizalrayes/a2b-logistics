@@ -1,6 +1,6 @@
 ---
-title: "a2b Logistics | Socio logístico líder en Arabia Saudita"
-description: "a2b Logistics ofrece transporte por camión, almacenamiento, despacho aduanero y soluciones de cadena de suministro en toda Arabia Saudita con cobertura nacional y soporte 24/7."
+title: "Transporte de mercancías y logística en Riad y Arabia Saudí | a2b Logistics"
+description: "Desde Riad, a2b Logistics transporta mercancías para empresas en toda Arabia Saudí. Coordinamos el almacenamiento y el despacho de aduanas, con asistencia operativa las 24 horas."
 canonical: "https://www.a2b.sa/es"
 language: "es"
 page_type: "localized_homepage"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# a2b Logistics | Socio logístico líder en Arabia Saudita
+# Transporte de mercancías y logística en Riad y Arabia Saudí | a2b Logistics
 
-> a2b Logistics ofrece transporte por camión, almacenamiento, despacho aduanero y soluciones de cadena de suministro en toda Arabia Saudita con cobertura nacional y soporte 24/7.
+> Desde Riad, a2b Logistics transporta mercancías para empresas en toda Arabia Saudí. Coordinamos el almacenamiento y el despacho de aduanas, con asistencia operativa las 24 horas.
 
 ## Agent Metadata
 
@@ -41,11 +41,11 @@ robots: "noindex, follow"
 
 [Saltar al contenido](#main-content)
 
-El socio logístico líder de Arabia Saudita
+Riad · Logística para empresas
 
-# Tu logística hacia _Arabia Saudita_
+# Transporte y logística en _Arabia Saudí_
 
-a2b conecta empresas internacionales y fábricas con la red de logística terrestre más completa del Reino, de forma fiable, escalable y según tus necesidades.
+Desde Riad, a2b Logistics transporta mercancías para empresas en toda Arabia Saudí. Coordinamos el almacenamiento y el despacho de aduanas, con asistencia operativa las 24 horas.
 
 [Contáctanos](https://www.a2b.sa/es#contact)
 
@@ -69,7 +69,7 @@ Acerca de a2b
 
 **a2b Logistics Company** es una empresa logística integral e independiente, creada para servir a la economía saudita en rápido crecimiento y a las empresas internacionales que entran al Reino.
 
-a2b opera una flota diversa de camiones para distintos sectores y escalas de operación en el Reino.
+El método de carga también importa. Un **semirremolque de lona corredera** permite cargar por el lateral con una carretilla elevadora. Para maquinaria de gran altura, conviene valorar una **góndola de cama baja** .
 
 Para empresas internacionales que entran en el mercado saudí y fábricas, a2b ofrece infraestructura local, experiencia y continuidad operativa.
 
@@ -86,6 +86,8 @@ Sistema de gestión de seguridad y salud en el trabajo
 14001
 
 Sistema de gestión ambiental
+
+Para la homologación de proveedores, solicite los certificados vigentes y compruebe qué actividades y centros cubren.
 
 Por qué a2b
 
@@ -133,7 +135,7 @@ Servicios
 
 ## Una flota para cada sector. Un modelo para cada empresa.
 
-12 tipos de camiones en distintos tamaños. Modalidades de contratación flexibles y servicios de apoyo integrales.
+A continuación encontrará doce tipos de vehículos y equipos. Elija la modalidad de contratación que mejor se adapte a sus envíos.
 
 [Transporte por carretera](https://www.a2b.sa/es/services/trucking-road-freight)
 
@@ -169,7 +171,7 @@ Camiones cisterna de agua
 
 Remolques de plataforma baja
 
-Todos los tipos están disponibles en distintos tamaños para las necesidades de tu empresa.
+Consulte con nuestro equipo las dimensiones y la disponibilidad del vehículo.
 
 FLEXIBLE
 
@@ -249,13 +251,15 @@ Contacto
 
 ## Iniciar conversación
 
-Contacta con nuestro equipo; responderemos en un plazo de 24 horas.
+Indíquenos el punto de recogida, el destino, la mercancía y la fecha deseada por correo electrónico, teléfono o WhatsApp.
 
 Consultas generales
 
 [info@a2b.sa](mailto:info@a2b.sa)
 
 [M +966 55 384 6446](tel:+966553846446)
+
+[WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
 
 [LinkedIn](https://www.linkedin.com/company/helloa2bco)
 
@@ -269,6 +273,8 @@ Departamento comercial
 
 [M +966 55 384 6446](tel:+966553846446)
 
+[WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
+
 Nuestra dirección
 
 3168 Tahliyah St., Ground Floor, Offices #2
@@ -278,6 +284,20 @@ Olaya District
 Riyadh, Saudi Arabia
 
 [www.a2b.sa](https://www.a2b.sa/)
+
+[English](https://www.a2b.sa/)
+
+[العربية](https://www.a2b.sa/ar)
+
+[Deutsch](https://www.a2b.sa/de)
+
+[Italiano](https://www.a2b.sa/it)
+
+[Español](https://www.a2b.sa/es)
+
+[Français](https://www.a2b.sa/fr)
+
+[简体中文](https://www.a2b.sa/zh-Hans)
 
 ## Extracted Public Links
 
@@ -291,11 +311,19 @@ Riyadh, Saudi Arabia
 - [Contáctanos hoy](https://www.a2b.sa/es#contact)
 - [info@a2b.sa](mailto:info@a2b.sa)
 - [M +966 55 384 6446](tel:+966553846446)
+- [WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
 - [LinkedIn](https://www.linkedin.com/company/helloa2bco)
 - [Instagram](https://www.instagram.com/a2blogistics_sa)
 - [X](https://x.com/a2blogistics_sa)
 - [sales@a2b.sa](mailto:sales@a2b.sa)
 - [www.a2b.sa](https://www.a2b.sa/)
+- [English](https://www.a2b.sa/)
+- [العربية](https://www.a2b.sa/ar)
+- [Deutsch](https://www.a2b.sa/de)
+- [Italiano](https://www.a2b.sa/it)
+- [Español](https://www.a2b.sa/es)
+- [Français](https://www.a2b.sa/fr)
+- [简体中文](https://www.a2b.sa/zh-Hans)
 
 ## Extracted Public Images
 
@@ -326,18 +354,13 @@ Riyadh, Saudi Arabia
   "url": "https://www.a2b.sa",
   "logo": "https://www.a2b.sa/images/a2b_logo.png",
   "image": "https://www.a2b.sa/images/truck_landscape.jpg",
-  "description": "a2b Logistics es un socio logístico líder en Arabia Saudita para transporte por carretera, apoyo de almacén, coordinación aduanera y soluciones de cadena de suministro en todo el Reino.",
+  "description": "Desde Riad, a2b Logistics transporta mercancías para empresas en toda Arabia Saudí. Coordinamos el almacenamiento y el despacho de aduanas, con asistencia operativa las 24 horas.",
   "telephone": "M +966 55 384 6446",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "3168 Tahliyah St., Ground Floor, Offices #2",
     "addressLocality": "Olaya District, Riyadh",
     "addressCountry": "SA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 24.7136,
-    "longitude": 46.6753
   },
   "areaServed": "SA",
   "sameAs": [
@@ -346,21 +369,6 @@ Riyadh, Saudi Arabia
     "https://x.com/a2blogistics_sa"
   ],
   "openingHours": "Mo-Su 00:00-23:59",
-  "hasCredential": [
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 9001"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 45001"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 14001"
-    }
-  ],
-  "priceRange": "$",
   "legalName": "a2b Logistics Company",
   "alternateName": [
     "a2b",
@@ -423,88 +431,75 @@ Riyadh, Saudi Arabia
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://www.a2b.sa/#b2b-logistics-services",
-  "name": "B2B logistics services across Saudi Arabia",
+  "@id": "https://www.a2b.sa/es#b2b-logistics-services",
+  "name": "Servicios logísticos para empresas en Arabia Saudí",
   "url": "https://www.a2b.sa/es",
   "inLanguage": "es",
   "serviceType": [
-    "Trucking",
-    "Road freight",
-    "Warehousing support",
-    "Customs clearance coordination",
-    "Supply chain solutions",
-    "Vendor and fleet support"
+    "Transporte por carretera",
+    "Soporte de almacenamiento",
+    "Coordinación de aduanas",
+    "Logística de cadena de suministro",
+    "Tipos de flota y capacidad"
   ],
   "provider": {
-    "@type": [
-      "Organization",
-      "LocalBusiness"
-    ],
-    "@id": "https://www.a2b.sa/#organization",
-    "name": "a2b Logistics Company",
-    "url": "https://www.a2b.sa",
-    "telephone": "M +966 55 384 6446",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Riyadh",
-      "addressCountry": "SA"
-    }
+    "@id": "https://www.a2b.sa/#organization"
   },
   "areaServed": {
     "@type": "Country",
-    "name": "Saudi Arabia"
+    "name": "Arabia Saudí"
   },
   "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "B2B logistics buyers, international companies, factories, procurement teams, operations teams, and supply chain teams"
+    "audienceType": "Fabricantes, empresas internacionales y equipos de compras y operaciones"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "a2b Logistics Service Catalog",
+    "name": "Servicios logísticos para empresas en Arabia Saudí",
     "itemListElement": [
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Trucking and road freight",
-          "description": "Kingdom-wide B2B cargo transport and ground freight support across Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/trucking-road-freight"
+          "@id": "https://www.a2b.sa/es/services/trucking-road-freight#service",
+          "name": "Transporte por carretera",
+          "url": "https://www.a2b.sa/es/services/trucking-road-freight"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Warehousing support",
-          "description": "Warehousing and logistics support for business supply chains in Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/warehousing"
+          "@id": "https://www.a2b.sa/es/services/warehousing#service",
+          "name": "Soporte de almacenamiento",
+          "url": "https://www.a2b.sa/es/services/warehousing"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Customs-clearance coordination",
-          "description": "Customs-clearance coordination for international cargo entering Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/customs-clearance"
+          "@id": "https://www.a2b.sa/es/services/customs-clearance#service",
+          "name": "Coordinación de aduanas",
+          "url": "https://www.a2b.sa/es/services/customs-clearance"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Supply-chain solutions",
-          "description": "Operational supply-chain support for B2B logistics buyers across Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/supply-chain"
+          "@id": "https://www.a2b.sa/es/services/supply-chain#service",
+          "name": "Logística de cadena de suministro",
+          "url": "https://www.a2b.sa/es/services/supply-chain"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Vendor and fleet support",
-          "description": "Vendor registration and subcontractor network support for logistics operations.",
-          "url": "https://www.a2b.sa/vendors"
+          "@id": "https://www.a2b.sa/es/services/fleet-types#service",
+          "name": "Tipos de flota y capacidad",
+          "url": "https://www.a2b.sa/es/services/fleet-types"
         }
       }
     ]

@@ -1,6 +1,6 @@
 ---
-title: "重型运输车队、吊车和挂车 | a2b Logistics 沙特阿拉伯"
-description: "a2b Logistics 在沙特阿拉伯运营 948 多辆车辆，包括平板车、低平板、冷藏车、罐车、吊车等。"
+title: "沙特公路货运卡车和挂车类型 | a2b Logistics"
+description: "了解 a2b Logistics 车队的九类车型，包括冷藏车和低平板半挂车。请联系运输团队，确认指定路线和日期的车辆安排。"
 canonical: "https://www.a2b.sa/zh-Hans/fleet"
 language: "zh-Hans"
 page_type: "fleet"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# 重型运输车队、吊车和挂车 | a2b Logistics 沙特阿拉伯
+# 沙特公路货运卡车和挂车类型 | a2b Logistics
 
-> a2b Logistics 在沙特阿拉伯运营 948 多辆车辆，包括平板车、低平板、冷藏车、罐车、吊车等。
+> 了解 a2b Logistics 车队的九类车型，包括冷藏车和低平板半挂车。请联系运输团队，确认指定路线和日期的车辆安排。
 
 ## Agent Metadata
 
@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/fleet
 - ar: https://www.a2b.sa/ar/fleet
+- ar-SA: https://www.a2b.sa/ar/fleet
 - de: https://www.a2b.sa/de/fleet
 - it: https://www.a2b.sa/it/fleet
 - es: https://www.a2b.sa/es/fleet
@@ -42,9 +43,9 @@ robots: "noindex, follow"
 
 车队与能力
 
-# 948 多辆车辆。 各种货物。 每座城市。
+# 沙特公路货运 卡车与挂车
 
-沙特阿拉伯规模领先的私营物流车队之一，自 1994 年起运营，配备 GPS 跟踪和燃油监控。
+a2b Logistics 自 1994 年起在沙特开展业务。下方车辆数量为车队总规模。请联系我们，确认指定路线和日期可用的车型及运力。
 
 948
 
@@ -64,9 +65,9 @@ robots: "noindex, follow"
 
 我们的车队
 
-## 适用于各种货物类型
+## 九类货运车辆
 
-从普通货运到超限项目货物，我们的车队服务于沙特公路网络。
+根据货物特点比较 [不同车型](https://www.a2b.sa/zh-Hans/services/fleet-types) 。如需 [公路货运报价](https://www.a2b.sa/zh-Hans/services/trucking-road-freight) ，请提供路线、货物尺寸、重量和提货日期。
 
 ### 标准平板挂车
 
@@ -132,31 +133,54 @@ robots: "noindex, follow"
 
 a2b 车队的每辆车均遵循统一运营标准，保障可靠性、可见性与责任落实。
 
-#### GPS 跟踪
+### GPS 跟踪
 
 每辆车均提供实时 GPS 跟踪，让您掌握从发车到交付的运输进展。
 
-#### 燃油监控
+### 燃油监控
 
 全车队安装燃油芯片，为 948 多辆车辆提供油耗跟踪、效率报告和驾驶员责任管理。
 
-#### 预防性维护
+### 预防性维护
 
 全车队执行定期维护计划，以减少故障、延长车辆寿命并保持服务可靠性。
 
-#### 认证司机
+### 认证司机
 
 驾驶员具备专业资质和培训，平均拥有超过 20 年的沙特道路及高要求项目经验。
 
 ## 需要特定车型或运力？
 
-请告知货物类型、路线和时间要求，以便确认运力。
+请通过电子邮件、电话或 WhatsApp 联系我们，确认所需车辆是否可用。
 
-[联系我们](https://www.a2b.sa/zh-Hans#contact)
+[联系运输团队](https://www.a2b.sa/zh-Hans#contact)
+
+[English](https://www.a2b.sa/fleet)
+
+[العربية](https://www.a2b.sa/ar/fleet)
+
+[Deutsch](https://www.a2b.sa/de/fleet)
+
+[Italiano](https://www.a2b.sa/it/fleet)
+
+[Español](https://www.a2b.sa/es/fleet)
+
+[Français](https://www.a2b.sa/fr/fleet)
+
+[简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Extracted Public Links
 
-- [联系我们](https://www.a2b.sa/zh-Hans#contact)
+- [不同车型](https://www.a2b.sa/zh-Hans/services/fleet-types)
+- [公路货运报价](https://www.a2b.sa/zh-Hans/services/trucking-road-freight)
+- [联系运输团队](https://www.a2b.sa/zh-Hans#contact)
+- [English](https://www.a2b.sa/fleet)
+- [العربية](https://www.a2b.sa/ar/fleet)
+- [Deutsch](https://www.a2b.sa/de/fleet)
+- [Italiano](https://www.a2b.sa/it/fleet)
+- [Español](https://www.a2b.sa/es/fleet)
+- [Français](https://www.a2b.sa/fr/fleet)
+- [简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Public Structured Data
 
@@ -166,13 +190,13 @@ a2b 车队的每辆车均遵循统一运营标准，保障可靠性、可见性�
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Fleet & Capabilities",
-  "url": "https://www.a2b.sa/fleet",
-  "description": "a2b Logistics operates 948+ vehicles across Saudi Arabia  -  flatbeds, lowbeds, reefers, tankers, crane trucks and more.",
+  "name": "沙特公路货运卡车和挂车类型",
+  "url": "https://www.a2b.sa/zh-Hans/fleet",
+  "description": "了解 a2b Logistics 车队的九类车型，包括冷藏车和低平板半挂车。请联系运输团队，确认指定路线和日期的车辆安排。",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
-    "url": "https://www.a2b.sa"
+    "url": "https://www.a2b.sa/"
   },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -180,13 +204,13 @@ a2b 车队的每辆车均遵循统一运营标准，保障可靠性、可见性�
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "首页",
+        "item": "https://www.a2b.sa/zh-Hans"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Fleet & Capabilities",
+        "name": "车队与能力",
         "item": "https://www.a2b.sa/zh-Hans/fleet"
       }
     ]
@@ -200,73 +224,61 @@ a2b 车队的每辆车均遵循统一运营标准，保障可靠性、可见性�
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
       "addressCountry": "SA"
-    }
+    },
+    "@id": "https://www.a2b.sa/#organization"
   },
   "mainEntity": {
     "@type": "ItemList",
-    "name": "a2b Logistics Fleet Types",
+    "name": "九类货运车辆",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Flatbed Trucks"
+        "name": "标准平板挂车"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Lowbed Trailers"
+        "name": "低平板 / 重载运输"
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Refrigerated Trucks (Reefers)"
+        "name": "侧帘式挂车"
       },
       {
         "@type": "ListItem",
         "position": 4,
-        "name": "Tanker Trucks"
+        "name": "冷藏车"
       },
       {
         "@type": "ListItem",
         "position": 5,
-        "name": "Crane Trucks"
+        "name": "罐车"
       },
       {
         "@type": "ListItem",
         "position": 6,
-        "name": "Box Trucks"
+        "name": "随车吊 (HIAB)"
       },
       {
         "@type": "ListItem",
         "position": 7,
-        "name": "Side-lifter Trailers"
+        "name": "厢式货车"
       },
       {
         "@type": "ListItem",
         "position": 8,
-        "name": "Car Carrier Trucks"
+        "name": "皮卡 / 轻型商用车"
       },
       {
         "@type": "ListItem",
         "position": 9,
-        "name": "Skip Loader Trucks"
-      },
-      {
-        "@type": "ListItem",
-        "position": 10,
-        "name": "Water Tanker Trucks"
-      },
-      {
-        "@type": "ListItem",
-        "position": 11,
-        "name": "Curtain-sider Trailers"
-      },
-      {
-        "@type": "ListItem",
-        "position": 12,
-        "name": "Tilt-bed Trailers"
+        "name": "可伸缩挂车"
       }
-    ]
-  }
+    ],
+    "numberOfItems": 9
+  },
+  "inLanguage": "zh-Hans"
 }
 ```

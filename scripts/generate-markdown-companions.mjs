@@ -1,4 +1,4 @@
-import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, lstat, rm, stat, writeFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
 import * as parse5 from 'parse5';
 
@@ -459,39 +459,29 @@ async function writeIfChanged(file, content) {
   }
 }
 
-async function cleanMarkdownDirectory() {
-  if (!check) await rm(join(root, MARKDOWN_DIR), { recursive: true, force: true });
-}
-
 async function removeStaleSidecars(expected) {
-  async function walk(dir) {
-    let entries = [];
-    try {
-      entries = await readdir(join(root, dir), { withFileTypes: true });
-    } catch {
-      return [];
-    }
-    const files = [];
-    for (const entry of entries) {
-      const rel = join(dir, entry.name);
-      if (entry.name === 'node_modules' || entry.name === '.git' || entry.name === '.vercel' || entry.name === MARKDOWN_DIR) continue;
-      if (entry.isDirectory()) files.push(...await walk(rel));
-      if (entry.isFile() && entry.name.endsWith('.md') && !rel.startsWith('docs/') && !rel.startsWith('reports/') && rel !== 'auth.md' && rel !== 'CLAUDE.md') {
-        files.push(rel);
+  // The old manifest is the inventory of outputs. Other Markdown files,
+  // including cli/README.md, are not owned by this generator.
+  if (!(await fileExists(MANIFEST_FILE))) return;
+  const previous = JSON.parse(await readFile(join(root, MANIFEST_FILE), 'utf8'));
+  for (const { route, markdownPath, canonical } of previous.routes) {
+    if (!/^\/(?:[a-zA-Z0-9-]+(?:\/[a-zA-Z0-9-]+)*)?$/.test(route)) continue;
+    const file = sidecarForRoute(route);
+    if (expected.has(file) || markdownPath !== '/' + file || canonical !== ORIGIN + route) continue;
+    for (const target of [file, join(MARKDOWN_DIR, file)]) {
+      if (!(await fileExists(target))) continue;
+      const full = join(root, target);
+      if (!(await lstat(full)).isFile()) continue;
+      const text = await readFile(full, 'utf8');
+      const frontMatter = text.split('\n---\n', 1)[0];
+      if (!frontMatter.startsWith('---\n') ||
+          !frontMatter.includes('\nmarkdown_profile_version: ') ||
+          !frontMatter.includes('\ncanonical: ' + JSON.stringify(canonical) + '\n')) {
+        throw new Error('Refusing to remove unrecognized Markdown file: ' + target);
       }
-    }
-    return files;
-  }
-
-  const files = await walk('.');
-  for (const file of files.map((file) => file.replace(/^\.\//, ''))) {
-    if (!expected.has(file) && file !== 'llms.txt' && file !== 'llms-full.txt') {
       changed = true;
-      if (check) {
-        console.error(`${file}: stale markdown sidecar`);
-      } else {
-        await rm(join(root, file), { force: true });
-      }
+      if (check) console.error(target + ': stale markdown sidecar');
+      else await rm(full);
     }
   }
 }
@@ -549,7 +539,6 @@ function manifestContent(routes) {
 }
 
 async function main() {
-  await cleanMarkdownDirectory();
   const urls = await readSitemapUrls();
   const sidecars = new Set();
   const routes = [];

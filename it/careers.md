@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/careers
 - ar: https://www.a2b.sa/ar/careers
+- ar-SA: https://www.a2b.sa/ar/careers
 - de: https://www.a2b.sa/de/careers
 - it: https://www.a2b.sa/it/careers
 - es: https://www.a2b.sa/es/careers
@@ -50,6 +51,30 @@ Inviaci i tuoi dati e il CV. Il nostro team esaminerà la candidatura e ti conta
 
 Il programma di posta dovrebbe aprire una bozza. Controllala e inviala da lì: il sito non ha inoltrato la domanda. Se la bozza non si apre, scrivi direttamente a info@a2b.sa. Per le candidature, allega manualmente il CV.
 
+[English](https://www.a2b.sa/careers)
+
+[العربية](https://www.a2b.sa/ar/careers)
+
+[Deutsch](https://www.a2b.sa/de/careers)
+
+[Italiano](https://www.a2b.sa/it/careers)
+
+[Español](https://www.a2b.sa/es/careers)
+
+[Français](https://www.a2b.sa/fr/careers)
+
+[简体中文](https://www.a2b.sa/zh-Hans/careers)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/careers)
+- [العربية](https://www.a2b.sa/ar/careers)
+- [Deutsch](https://www.a2b.sa/de/careers)
+- [Italiano](https://www.a2b.sa/it/careers)
+- [Español](https://www.a2b.sa/es/careers)
+- [Français](https://www.a2b.sa/fr/careers)
+- [简体中文](https://www.a2b.sa/zh-Hans/careers)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Il programma di posta dovrebbe aprire una bozza. Controllala e inviala da lì: i
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Careers at a2b Logistics",
-  "url": "https://www.a2b.sa/careers",
-  "description": "Join the a2b Logistics team. Explore career opportunities in logistics, operations, and supply chain across Saudi Arabia.",
+  "inLanguage": "it",
+  "name": "Carriere in a2b Logistics | Lavora nella logistica saudita",
+  "url": "https://www.a2b.sa/it/careers",
+  "description": "Unisciti ad a2b Logistics in Arabia Saudita. Candidati per ruoli in logistica, operations, gestione flotte e supply chain.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -73,13 +99,13 @@ Il programma di posta dovrebbe aprire una bozza. Controllala e inviala da lì: i
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/it"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Careers",
-        "item": "https://www.a2b.sa/careers"
+        "name": "Carriere in a2b Logistics",
+        "item": "https://www.a2b.sa/it/careers"
       }
     ]
   },

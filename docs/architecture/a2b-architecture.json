@@ -78,7 +78,7 @@
       ],
       "qualityGate": "npm run quality:check covers 65 pages, local links/assets, labels, image dimensions and script syntax.",
       "releaseVerification": "Production workflow waits for Vercel success, compares all 65 canonical HTML responses against the checked-out source, checks private URL denials and runs seven health probes. Cancel obsolete runs; failures alert through GitHub Actions settings.",
-      "conciergeReview": "12 owner-approved answers in data/concierge-approved-answers.json. Private approval evidence and original proposals remain under scripts/fixtures. Future changes require explicit owner final wording, version updates, endpoint/paraphrase/boundary tests and verified release. No LLM or automatic training."
+      "conciergeReview": "14 owner-approved answers in data/concierge-approved-answers.json. Private approval evidence and original proposals remain under scripts/fixtures. Future changes require explicit owner final wording, version updates, endpoint/paraphrase/boundary tests and verified release. No LLM or automatic training."
     },
     "contentPolicy": {
       "visualFreeze": true,

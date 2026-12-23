@@ -37,7 +37,7 @@ try {
       const result = await ask(endpoint, item.question);
       assert.equal(result.answer, item.ownerFinalAnswer, `${item.id}: ${endpoint} wording`);
       assert.equal(result.approvedAnswerId, item.id);
-      assert.equal(result.answerVersion, '2026-09-19.1');
+      assert.equal(result.answerVersion, '2026-12-23.1');
       assert.equal(result.answered, true);
       assert.ok(result.commercialBoundary.includes('cannot submit forms'));
       if (['A01','A02','A03','A06','A09','A10','A12'].includes(item.id)) assert.equal(result.nextStep.email, 'sales@a2b.sa');
@@ -59,7 +59,9 @@ try {
       ['A09', 'ما هي خدماتكم اللوجستية؟'],
       ['A10', 'بكم نقل البضائع من جدة للرياض؟'],
       ['A11', 'I need a consumer courier for personal parcels.'],
-      ['A12', 'Please submit the quotation to the sales team.']
+      ['A12', 'Please submit the quotation to the sales team.'],
+      ['A13', 'Do you provide support 24/7?'],
+      ['A14', 'هل الدعم متوفر على مدار الساعة؟']
     ];
     for (const [id, question] of variants) {
       for (const endpoint of ['concierge','mcp']) assert.equal((await ask(endpoint, question)).approvedAnswerId, id, question);
@@ -75,8 +77,8 @@ try {
     assert.notEqual(crossBorder.approvedAnswerId, 'A03');
     assert.equal((await answerAgentQuestion('What tracking technology does your fleet use?')).approvedAnswerId, undefined);
     assert.equal((await answerAgentQuestion('What is the stock market forecast?')).answered, false);
-    assert.equal(events.filter(event => event.event === 'agent_concierge_question').length, 48);
+    assert.equal(events.filter(event => event.event === 'agent_concierge_question').length, 2 * (approved.length + variants.length));
     assert.ok(events.every(event => event.questionRedacted === undefined), 'Approved answers must not log question text');
   }
 } finally { console.info = originalInfo; console.log = originalLog; }
-console.log(`${live ? 'Production' : 'Local'} owner-approved answer checks passed: 12 cases through both endpoints${live ? '' : ', 12 paraphrases through both endpoints, nine scope boundaries and answered-log privacy'}.`);
+console.log(`${live ? 'Production' : 'Local'} owner-approved answer checks passed: 14 cases through both endpoints${live ? '' : ', 14 paraphrases through both endpoints, nine scope boundaries and answered-log privacy'}.`);

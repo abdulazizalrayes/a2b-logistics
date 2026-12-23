@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/careers
 - ar: https://www.a2b.sa/ar/careers
+- ar-SA: https://www.a2b.sa/ar/careers
 - de: https://www.a2b.sa/de/careers
 - it: https://www.a2b.sa/it/careers
 - es: https://www.a2b.sa/es/careers
@@ -50,6 +51,30 @@ Senden Sie uns Ihre Daten und Ihren Lebenslauf. Unser Team prüft Ihre Bewerbung
 
 Ihr E-Mail-Programm sollte einen Entwurf öffnen. Prüfen und senden Sie ihn dort; diese Website hat Ihre Bewerbung nicht übermittelt. Öffnet sich kein Entwurf, schreiben Sie direkt an info@a2b.sa. Fügen Sie bei Bewerbungen Ihren Lebenslauf manuell hinzu.
 
+[English](https://www.a2b.sa/careers)
+
+[العربية](https://www.a2b.sa/ar/careers)
+
+[Deutsch](https://www.a2b.sa/de/careers)
+
+[Italiano](https://www.a2b.sa/it/careers)
+
+[Español](https://www.a2b.sa/es/careers)
+
+[Français](https://www.a2b.sa/fr/careers)
+
+[简体中文](https://www.a2b.sa/zh-Hans/careers)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/careers)
+- [العربية](https://www.a2b.sa/ar/careers)
+- [Deutsch](https://www.a2b.sa/de/careers)
+- [Italiano](https://www.a2b.sa/it/careers)
+- [Español](https://www.a2b.sa/es/careers)
+- [Français](https://www.a2b.sa/fr/careers)
+- [简体中文](https://www.a2b.sa/zh-Hans/careers)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Ihr E-Mail-Programm sollte einen Entwurf öffnen. Prüfen und senden Sie ihn dor
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Careers at a2b Logistics",
-  "url": "https://www.a2b.sa/careers",
-  "description": "Join the a2b Logistics team. Explore career opportunities in logistics, operations, and supply chain across Saudi Arabia.",
+  "inLanguage": "de",
+  "name": "Karriere bei a2b Logistics | Arbeiten in Saudi-Arabiens Logistik",
+  "url": "https://www.a2b.sa/de/careers",
+  "description": "Werden Sie Teil von a2b Logistics in Saudi-Arabien. Bewerben Sie sich für Rollen in Logistik, Betrieb, Flottenmanagement und Supply Chain.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ Ihr E-Mail-Programm sollte einen Entwurf öffnen. Prüfen und senden Sie ihn dor
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "Startseite",
+        "item": "https://www.a2b.sa/de"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Careers",
-        "item": "https://www.a2b.sa/careers"
+        "name": "Karriere bei a2b Logistics",
+        "item": "https://www.a2b.sa/de/careers"
       }
     ]
   },

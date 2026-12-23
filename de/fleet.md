@@ -1,6 +1,6 @@
 ---
-title: "Schwertransport-Flotte, Krane und Trailer | a2b Logistics Saudi-Arabien"
-description: "a2b Logistics betreibt 948+ Fahrzeuge in Saudi-Arabien: Tieflader, Kühlfahrzeuge, Tankwagen, Kran-Lkw und mehr."
+title: "Fuhrpark in Saudi-Arabien – neun Fahrzeugkategorien | a2b Logistics"
+description: "Vergleichen Sie neun Fahrzeugkategorien vom Kühlfahrzeug bis zum Tieflader. Fragen Sie nach der Verfügbarkeit für Ihre Strecke und Ihren Termin."
 canonical: "https://www.a2b.sa/de/fleet"
 language: "de"
 page_type: "fleet"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# Schwertransport-Flotte, Krane und Trailer | a2b Logistics Saudi-Arabien
+# Fuhrpark in Saudi-Arabien – neun Fahrzeugkategorien | a2b Logistics
 
-> a2b Logistics betreibt 948+ Fahrzeuge in Saudi-Arabien: Tieflader, Kühlfahrzeuge, Tankwagen, Kran-Lkw und mehr.
+> Vergleichen Sie neun Fahrzeugkategorien vom Kühlfahrzeug bis zum Tieflader. Fragen Sie nach der Verfügbarkeit für Ihre Strecke und Ihren Termin.
 
 ## Agent Metadata
 
@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/fleet
 - ar: https://www.a2b.sa/ar/fleet
+- ar-SA: https://www.a2b.sa/ar/fleet
 - de: https://www.a2b.sa/de/fleet
 - it: https://www.a2b.sa/it/fleet
 - es: https://www.a2b.sa/es/fleet
@@ -42,9 +43,9 @@ robots: "noindex, follow"
 
 Flotte und Fähigkeiten
 
-# 948+ Einheiten. Jede Ladung. Jede Stadt.
+# Lkw und Auflieger in Saudi-Arabien
 
-Eine der größten privat betriebenen Logistikflotten Saudi-Arabiens - zweckgebaut, GPS-verfolgt und kraftstoffüberwacht im gesamten Königreich seit 1994.
+a2b Logistics ist seit 1994 in Saudi-Arabien tätig. Die Fahrzeugzahl bezieht sich auf die gesamte Flotte. Für Ihre Strecke und Ihren Termin prüfen wir Fahrzeugtyp und verfügbare Kapazität.
 
 948
 
@@ -64,9 +65,9 @@ Disposition und Betrieb
 
 Unsere Flotte
 
-## Gebaut für jede Frachtart
+## Neun Fahrzeugkategorien
 
-Von Standardfracht bis zu übergroßen Projektladungen deckt unsere Flotte jede Anforderung im Straßennetz Saudi-Arabiens ab.
+Vergleichen Sie die [Fahrzeugtypen](https://www.a2b.sa/de/services/fleet-types) für Ihre Ladung. Für ein [Angebot zum Straßentransport](https://www.a2b.sa/de/services/trucking-road-freight) benötigen wir Strecke, Maße, Gewicht und Abholtermin.
 
 ### Standard-Pritschenauflieger
 
@@ -132,31 +133,54 @@ Flottenstandards
 
 Jedes Fahrzeug der a2b-Flotte unterliegt denselben Betriebsstandards für Zuverlässigkeit, Transparenz und Verantwortlichkeit.
 
-#### GPS-verfolgt
+### GPS-verfolgt
 
 GPS-Ortung in Echtzeit auf jedem Fahrzeug für Sendungstransparenz von der Abfahrt bis zur Lieferung.
 
-#### Kraftstoffüberwachung
+### Kraftstoffüberwachung
 
 Kraftstoffchips in der gesamten Flotte unterstützen Verbrauchskontrolle, Effizienzberichte und Fahrerverantwortung bei über 948 Fahrzeugen.
 
-#### Vorbeugende Wartung
+### Vorbeugende Wartung
 
 Geplante Wartung in der gesamten Flotte reduziert Ausfälle, verlängert die Lebensdauer und unterstützt zuverlässigen Betrieb.
 
-#### Zertifizierte Fahrer
+### Zertifizierte Fahrer
 
 Professionelle, lizenzierte und geschulte Fahrer mit durchschnittlich über 20 Jahren Erfahrung auf saudischen Straßen und in anspruchsvollen Projekten.
 
 ## Benötigen Sie ein bestimmtes Fahrzeug oder eine Kapazität?
 
-Nennen Sie uns Frachtart, Route und Zeitplan - wir bestätigen die Verfügbarkeit schnell.
+Fragen Sie per E-Mail, Telefon oder WhatsApp nach einem passenden Fahrzeug.
 
-[Kontakt aufnehmen](https://www.a2b.sa/de#contact)
+[Transportteam kontaktieren](https://www.a2b.sa/de#contact)
+
+[English](https://www.a2b.sa/fleet)
+
+[العربية](https://www.a2b.sa/ar/fleet)
+
+[Deutsch](https://www.a2b.sa/de/fleet)
+
+[Italiano](https://www.a2b.sa/it/fleet)
+
+[Español](https://www.a2b.sa/es/fleet)
+
+[Français](https://www.a2b.sa/fr/fleet)
+
+[简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Extracted Public Links
 
-- [Kontakt aufnehmen](https://www.a2b.sa/de#contact)
+- [Fahrzeugtypen](https://www.a2b.sa/de/services/fleet-types)
+- [Angebot zum Straßentransport](https://www.a2b.sa/de/services/trucking-road-freight)
+- [Transportteam kontaktieren](https://www.a2b.sa/de#contact)
+- [English](https://www.a2b.sa/fleet)
+- [العربية](https://www.a2b.sa/ar/fleet)
+- [Deutsch](https://www.a2b.sa/de/fleet)
+- [Italiano](https://www.a2b.sa/it/fleet)
+- [Español](https://www.a2b.sa/es/fleet)
+- [Français](https://www.a2b.sa/fr/fleet)
+- [简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Public Structured Data
 
@@ -166,13 +190,13 @@ Nennen Sie uns Frachtart, Route und Zeitplan - wir bestätigen die Verfügbarkei
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Fleet & Capabilities",
-  "url": "https://www.a2b.sa/fleet",
-  "description": "a2b Logistics operates 948+ vehicles across Saudi Arabia  -  flatbeds, lowbeds, reefers, tankers, crane trucks and more.",
+  "name": "Fuhrpark in Saudi-Arabien – neun Fahrzeugkategorien",
+  "url": "https://www.a2b.sa/de/fleet",
+  "description": "Vergleichen Sie neun Fahrzeugkategorien vom Kühlfahrzeug bis zum Tieflader. Fragen Sie nach der Verfügbarkeit für Ihre Strecke und Ihren Termin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
-    "url": "https://www.a2b.sa"
+    "url": "https://www.a2b.sa/"
   },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -180,13 +204,13 @@ Nennen Sie uns Frachtart, Route und Zeitplan - wir bestätigen die Verfügbarkei
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "Startseite",
+        "item": "https://www.a2b.sa/de"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Fleet & Capabilities",
+        "name": "Flotte und Fähigkeiten",
         "item": "https://www.a2b.sa/de/fleet"
       }
     ]
@@ -200,73 +224,61 @@ Nennen Sie uns Frachtart, Route und Zeitplan - wir bestätigen die Verfügbarkei
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
       "addressCountry": "SA"
-    }
+    },
+    "@id": "https://www.a2b.sa/#organization"
   },
   "mainEntity": {
     "@type": "ItemList",
-    "name": "a2b Logistics Fleet Types",
+    "name": "Neun Fahrzeugkategorien",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Flatbed Trucks"
+        "name": "Standard-Pritschenauflieger"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Lowbed Trailers"
+        "name": "Tieflader / Schwertransport"
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Refrigerated Trucks (Reefers)"
+        "name": "Schiebeplanen-Auflieger"
       },
       {
         "@type": "ListItem",
         "position": 4,
-        "name": "Tanker Trucks"
+        "name": "Kühlfahrzeug (Reefer)"
       },
       {
         "@type": "ListItem",
         "position": 5,
-        "name": "Crane Trucks"
+        "name": "Tankwagen"
       },
       {
         "@type": "ListItem",
         "position": 6,
-        "name": "Box Trucks"
+        "name": "Kran-Lkw (HIAB)"
       },
       {
         "@type": "ListItem",
         "position": 7,
-        "name": "Side-lifter Trailers"
+        "name": "Koffer-Lkw / geschlossener Transporter"
       },
       {
         "@type": "ListItem",
         "position": 8,
-        "name": "Car Carrier Trucks"
+        "name": "Pickup / leichtes Nutzfahrzeug"
       },
       {
         "@type": "ListItem",
         "position": 9,
-        "name": "Skip Loader Trucks"
-      },
-      {
-        "@type": "ListItem",
-        "position": 10,
-        "name": "Water Tanker Trucks"
-      },
-      {
-        "@type": "ListItem",
-        "position": 11,
-        "name": "Curtain-sider Trailers"
-      },
-      {
-        "@type": "ListItem",
-        "position": 12,
-        "name": "Tilt-bed Trailers"
+        "name": "Ausziehbarer Trailer"
       }
-    ]
-  }
+    ],
+    "numberOfItems": 9
+  },
+  "inLanguage": "de"
 }
 ```

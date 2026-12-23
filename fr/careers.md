@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/careers
 - ar: https://www.a2b.sa/ar/careers
+- ar-SA: https://www.a2b.sa/ar/careers
 - de: https://www.a2b.sa/de/careers
 - it: https://www.a2b.sa/it/careers
 - es: https://www.a2b.sa/es/careers
@@ -50,6 +51,30 @@ Envoyez-nous vos coordonnées et votre CV. Notre équipe examinera votre candida
 
 Votre messagerie devrait ouvrir un brouillon. Vérifiez-le et envoyez-le depuis votre messagerie : le site n’a pas transmis votre demande. Si aucun brouillon ne s’ouvre, écrivez directement à info@a2b.sa. Pour une candidature, joignez votre CV manuellement.
 
+[English](https://www.a2b.sa/careers)
+
+[العربية](https://www.a2b.sa/ar/careers)
+
+[Deutsch](https://www.a2b.sa/de/careers)
+
+[Italiano](https://www.a2b.sa/it/careers)
+
+[Español](https://www.a2b.sa/es/careers)
+
+[Français](https://www.a2b.sa/fr/careers)
+
+[简体中文](https://www.a2b.sa/zh-Hans/careers)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/careers)
+- [العربية](https://www.a2b.sa/ar/careers)
+- [Deutsch](https://www.a2b.sa/de/careers)
+- [Italiano](https://www.a2b.sa/it/careers)
+- [Español](https://www.a2b.sa/es/careers)
+- [Français](https://www.a2b.sa/fr/careers)
+- [简体中文](https://www.a2b.sa/zh-Hans/careers)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Votre messagerie devrait ouvrir un brouillon. Vérifiez-le et envoyez-le depuis 
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Careers at a2b Logistics",
-  "url": "https://www.a2b.sa/careers",
-  "description": "Join the a2b Logistics team. Explore career opportunities in logistics, operations, and supply chain across Saudi Arabia.",
+  "inLanguage": "fr",
+  "name": "Carrières chez a2b Logistics | Logistique en Arabie saoudite",
+  "url": "https://www.a2b.sa/fr/careers",
+  "description": "Rejoignez a2b Logistics en Arabie saoudite. Postulez à des postes en logistique, opérations, gestion de flotte et supply chain.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ Votre messagerie devrait ouvrir un brouillon. Vérifiez-le et envoyez-le depuis 
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "Accueil",
+        "item": "https://www.a2b.sa/fr"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Careers",
-        "item": "https://www.a2b.sa/careers"
+        "name": "Carrières chez a2b Logistics",
+        "item": "https://www.a2b.sa/fr/careers"
       }
     ]
   },

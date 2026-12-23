@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/vendor-onboarding-requirements.schema.json",
   "company": "a2b Logistics",
   "purpose": "Public machine-readable routing and preparation guide for logistics vendors and subcontractors.",
   "routing": {

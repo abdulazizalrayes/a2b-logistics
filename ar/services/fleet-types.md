@@ -1,6 +1,6 @@
 ---
-title: "أنواع الأسطول وقدرة النقل | a2b Logistics السعودية"
-description: "نظرة عامة على أنواع أسطول a2b وقدرات المركبات لمتطلبات B2B اللوجستية في السعودية."
+title: "أنواع الشاحنات والمقطورات في السعودية | a2b Logistics"
+description: "قارن بين السطحات واللوبد والشاحنات المبرّدة لنقل البضائع في السعودية. يراجع فريق a2b ملاءمة المركبة للحمولة والمسار ومداخل المواقع."
 canonical: "https://www.a2b.sa/ar/services/fleet-types"
 language: "ar-SA"
 page_type: "service"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# أنواع الأسطول وقدرة النقل | a2b Logistics السعودية
+# أنواع الشاحنات والمقطورات في السعودية | a2b Logistics
 
-> نظرة عامة على أنواع أسطول a2b وقدرات المركبات لمتطلبات B2B اللوجستية في السعودية.
+> قارن بين السطحات واللوبد والشاحنات المبرّدة لنقل البضائع في السعودية. يراجع فريق a2b ملاءمة المركبة للحمولة والمسار ومداخل المواقع.
 
 ## Agent Metadata
 
@@ -41,73 +41,105 @@ robots: "noindex, follow"
 
 [انتقل إلى المحتوى](#main-content)
 
+[English](https://www.a2b.sa/services/fleet-types)
+
+[العربية](https://www.a2b.sa/ar/services/fleet-types)
+
+[Deutsch](https://www.a2b.sa/de/services/fleet-types)
+
+[Italiano](https://www.a2b.sa/it/services/fleet-types)
+
+[Español](https://www.a2b.sa/es/services/fleet-types)
+
+[Français](https://www.a2b.sa/fr/services/fleet-types)
+
+[简体中文](https://www.a2b.sa/zh-Hans/services/fleet-types)
+
 خدمات a2b Logistics
 
-# أنواع الأسطول وقدرة النقل
+# أنواع الشاحنات والمقطورات في السعودية
 
-نظرة عامة على أنواع أسطول a2b وقدرات المركبات لمتطلبات B2B اللوجستية في السعودية.
+قارن بين السطحات واللوبد والشاحنات المبرّدة لنقل البضائع في السعودية. يراجع فريق a2b ملاءمة المركبة للحمولة والمسار ومداخل المواقع.
 
-[اطلب الدعم](https://www.a2b.sa/ar#contact)
+[اتصل بنا](tel:+966553846446)
 
-[عرض الأسطول](https://www.a2b.sa/ar/fleet)
+[راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
 
-## الأفضل لـ
+[واتساب](https://wa.me/966553846446)
 
-- فئات متعددة من الشاحنات والمقطورات
-- دعم النقل الثقيل والمركبات المتخصصة
-- اختيار الأسطول حسب نوع الشحنة
-- مطابقة تشغيلية حسب المسار والمتطلبات
+[استعرض الأسطول](https://www.a2b.sa/ar/fleet)
 
-نطاق التشغيل
+## بيانات تساعدنا على دراسة طلبك
 
-## مصممة لمشتري الخدمات اللوجستية B2B في السعودية
+- أبعاد كل قطعة بعد التغليف
+- وزن أثقل قطعة والوزن الإجمالي
+- طريقة التحميل ومداخل الموقع
+- نطاق درجات الحرارة عند الحاجة
 
-معلومات خدمة مخصصة وقابلة للفهرسة للمشترين وأنظمة الذكاء الاصطناعي، ومتوافقة مع عمليات a2b اللوجستية في السعودية.
+تخطيط الشحنة
 
-### فئات المركبات
+## أي شاحنة تناسب حمولتك؟
 
-تدعم a2b مشتري الخدمات اللوجستية بأنواع متعددة من الشاحنات والمقطورات.
+ابدأ بوزن أثقل قطعة وارتفاع أعلى قطعة بعد التغليف. قد تتساوى شحنتان في الوزن الإجمالي وتتطلب كل منهما مقطورة مختلفة إذا كان تحميل إحداهما من الجانب فقط.
 
-### مطابقة الشحنة
+### سطحة أم لوبد؟
 
-يمكن اختيار الأسطول حسب حجم ووزن وحرارة ومتطلبات مناولة الشحنة.
+للتحميل من الأعلى أو الجانب، اسأل عن المقطورة المسطّحة. وللمعدات المرتفعة، اذكر ارتفاع المعدّة في وضع النقل للتحقق من ملاءمة المقطورة المنخفضة «اللوبد» للمسار.
 
-### دعم متخصص
+### الشاحنات المبرّدة
 
-تشمل الخيارات السطحات واللوابد والمركبات المبردة والصهاريج والرافعات وشاحنات الرافعة والبيك أب.
+حدّد نطاق درجات الحرارة المطلوب ونوع التغليف وعدد نقاط التسليم. وإذا احتاجت البضاعة إلى تخزين خلال الرحلة، فناقش [شروط التخزين](https://www.a2b.sa/ar/services/warehousing) بشكل منفصل.
 
-### تخطيط القدرة
+### الرفع والمركبات الأخرى
 
-يساعد دعم الأسطول الشركات على تخطيط المسارات والتوقيت والتنفيذ قبل بدء الحركة.
+لطلب رافعة أو شاحنة مزوّدة بذراع رفع، اذكر وزن القطعة ومسافة الرفع الأفقية. وللصهاريج، حدّد نوع المادة وحجمها. وللشحنات الصغيرة اسأل عن البيك أب.
 
-خدمات ذات صلة
+### الحمولة المتاحة في الموعد المطلوب
+
+أرسل [المسار وموعد النقل](https://www.a2b.sa/ar/services/trucking-road-freight) وأبعاد البوابات وترتيبات التحميل. يؤكد فريق a2b نوع المركبة والحمولة الممكنة والتوافر والسعر بعد مراجعة الطلب.
+
+## خدمات ذات صلة
 
 [النقل البري بالشاحنات](https://www.a2b.sa/ar/services/trucking-road-freight)
 
-[دعم التخزين](https://www.a2b.sa/ar/services/warehousing)
+[تنسيق التخزين](https://www.a2b.sa/ar/services/warehousing)
 
 [تنسيق التخليص الجمركي](https://www.a2b.sa/ar/services/customs-clearance)
 
 [لوجستيات سلسلة الإمداد](https://www.a2b.sa/ar/services/supply-chain)
 
-[أنواع الأسطول والقدرة](https://www.a2b.sa/ar/services/fleet-types)
+## هل تحتاج إلى مساعدة في اختيار الشاحنة؟
 
-## هل تحتاج نوع الأسطول المناسب؟
+أرسل أبعاد أكبر قطعة ووزنها بعد التغليف واشرح طريقة تحميلها.
 
-شارك أبعاد الشحنة ووزنها ومسارها ومتطلبات المناولة.
+[اتصل بنا](tel:+966553846446)
 
-[تواصل معنا](https://www.a2b.sa/ar#contact)
+[راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
+
+[واتساب](https://wa.me/966553846446)
+
+[جميع بيانات التواصل](https://www.a2b.sa/ar#contact)
 
 ## Extracted Public Links
 
-- [اطلب الدعم](https://www.a2b.sa/ar#contact)
-- [عرض الأسطول](https://www.a2b.sa/ar/fleet)
+- [English](https://www.a2b.sa/services/fleet-types)
+- [العربية](https://www.a2b.sa/ar/services/fleet-types)
+- [Deutsch](https://www.a2b.sa/de/services/fleet-types)
+- [Italiano](https://www.a2b.sa/it/services/fleet-types)
+- [Español](https://www.a2b.sa/es/services/fleet-types)
+- [Français](https://www.a2b.sa/fr/services/fleet-types)
+- [简体中文](https://www.a2b.sa/zh-Hans/services/fleet-types)
+- [اتصل بنا](tel:+966553846446)
+- [راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
+- [واتساب](https://wa.me/966553846446)
+- [استعرض الأسطول](https://www.a2b.sa/ar/fleet)
+- [شروط التخزين](https://www.a2b.sa/ar/services/warehousing)
+- [المسار وموعد النقل](https://www.a2b.sa/ar/services/trucking-road-freight)
 - [النقل البري بالشاحنات](https://www.a2b.sa/ar/services/trucking-road-freight)
-- [دعم التخزين](https://www.a2b.sa/ar/services/warehousing)
+- [تنسيق التخزين](https://www.a2b.sa/ar/services/warehousing)
 - [تنسيق التخليص الجمركي](https://www.a2b.sa/ar/services/customs-clearance)
 - [لوجستيات سلسلة الإمداد](https://www.a2b.sa/ar/services/supply-chain)
-- [أنواع الأسطول والقدرة](https://www.a2b.sa/ar/services/fleet-types)
-- [تواصل معنا](https://www.a2b.sa/ar#contact)
+- [جميع بيانات التواصل](https://www.a2b.sa/ar#contact)
 
 ## Public Structured Data
 
@@ -118,11 +150,11 @@ robots: "noindex, follow"
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://www.a2b.sa/ar/services/fleet-types#service",
-  "name": "أنواع الأسطول والقدرة",
-  "serviceType": "أنواع الأسطول والقدرة",
+  "name": "أنواع الشاحنات والمقطورات في السعودية",
+  "serviceType": "أنواع الشاحنات والمقطورات",
   "url": "https://www.a2b.sa/ar/services/fleet-types",
   "inLanguage": "ar-SA",
-  "description": "نظرة عامة على أنواع أسطول a2b وقدرات المركبات لمتطلبات B2B اللوجستية في السعودية.",
+  "description": "قارن بين السطحات واللوبد والشاحنات المبرّدة لنقل البضائع في السعودية. يراجع فريق a2b ملاءمة المركبة للحمولة والمسار ومداخل المواقع.",
   "provider": {
     "@type": [
       "Organization",
@@ -140,11 +172,11 @@ robots: "noindex, follow"
   },
   "areaServed": {
     "@type": "Country",
-    "name": "Saudi Arabia"
+    "name": "المملكة العربية السعودية"
   },
   "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "B2B logistics buyers"
+    "audienceType": "مسؤولو التعاقد على الخدمات اللوجستية في المنشآت"
   }
 }
 ```
@@ -171,7 +203,7 @@ robots: "noindex, follow"
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "أنواع الأسطول والقدرة",
+      "name": "أنواع الشاحنات والمقطورات",
       "item": "https://www.a2b.sa/ar/services/fleet-types"
     }
   ]

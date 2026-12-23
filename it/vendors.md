@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/vendors
 - ar: https://www.a2b.sa/ar/vendors
+- ar-SA: https://www.a2b.sa/ar/vendors
 - de: https://www.a2b.sa/de/vendors
 - it: https://www.a2b.sa/it/vendors
 - es: https://www.a2b.sa/es/vendors
@@ -50,6 +51,30 @@ Invia qui sotto i dati della tua azienda. Il nostro team procurement li esaminer
 
 Il programma di posta dovrebbe aprire una bozza. Controllala e inviala da lì: il sito non ha inoltrato la domanda. Se la bozza non si apre, scrivi direttamente a info@a2b.sa. Per le candidature, allega manualmente il CV.
 
+[English](https://www.a2b.sa/vendors)
+
+[العربية](https://www.a2b.sa/ar/vendors)
+
+[Deutsch](https://www.a2b.sa/de/vendors)
+
+[Italiano](https://www.a2b.sa/it/vendors)
+
+[Español](https://www.a2b.sa/es/vendors)
+
+[Français](https://www.a2b.sa/fr/vendors)
+
+[简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/vendors)
+- [العربية](https://www.a2b.sa/ar/vendors)
+- [Deutsch](https://www.a2b.sa/de/vendors)
+- [Italiano](https://www.a2b.sa/it/vendors)
+- [Español](https://www.a2b.sa/es/vendors)
+- [Français](https://www.a2b.sa/fr/vendors)
+- [简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Il programma di posta dovrebbe aprire una bozza. Controllala e inviala da lì: i
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Vendor Registration  -  a2b Logistics",
-  "url": "https://www.a2b.sa/vendors",
-  "description": "Register as a vendor or subcontractor with a2b Logistics Company. Join our network of trusted partners operating across Saudi Arabia.",
+  "inLanguage": "it",
+  "name": "Registrazione fornitori | a2b Logistics",
+  "url": "https://www.a2b.sa/it/vendors",
+  "description": "Registrati come fornitore o subappaltatore con a2b Logistics ed entra nella nostra rete di partner in Arabia Saudita.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -73,13 +99,13 @@ Il programma di posta dovrebbe aprire una bozza. Controllala e inviala da lì: i
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/it"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Vendor Registration",
-        "item": "https://www.a2b.sa/vendors"
+        "name": "Registrazione fornitori",
+        "item": "https://www.a2b.sa/it/vendors"
       }
     ]
   },

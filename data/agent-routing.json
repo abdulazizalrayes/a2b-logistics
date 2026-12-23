@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/agent-routing.schema.json",
   "company": "a2b Logistics",
   "defaultPolicy": "Prepare and route only. Do not submit forms, send email, or contact a2b unless the user explicitly approves the specific action.",
   "routes": [

@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/capabilities.schema.json",
   "company": "a2b Logistics",
   "capabilities": [
     {
@@ -14,25 +13,39 @@
     {
       "id": "trucking-and-fleet",
       "name": "Trucking and fleet capability",
-      "description": "The public fleet page describes heavy transport and specialized vehicle categories for Saudi logistics needs.",
+      "description": "The fleet page groups vehicles into nine categories. The homepage separately lists twelve equipment types. These lists overlap and are not additive.",
       "vehicleTypesMentioned": [
-        "flatbeds",
-        "lowbeds",
-        "reefers",
-        "tankers",
-        "crane trucks",
-        "box trucks",
-        "side-lifter trailers",
-        "car carrier trucks",
-        "skip loader trucks",
-        "water tanker trucks",
-        "curtain-sider trailers",
-        "tilt-bed trailers"
+        "Standard Flatbed Trailer",
+        "Lowbed / Heavy Haul",
+        "Curtainsider / Tautliner",
+        "Refrigerated (Reefer)",
+        "Tanker",
+        "Crane Truck (HIAB)",
+        "Box Truck / Covered Van",
+        "Pickup / Light Commercial",
+        "Extendable Trailer"
       ],
       "evidenceUrls": [
         "https://www.a2b.sa/fleet",
         "https://www.a2b.sa/services/fleet-types"
-      ]
+      ],
+      "equipmentTypesOnHomepage": [
+        "Closed Trucks",
+        "High Side Trucks",
+        "Shorter Side Trucks",
+        "Refrigerated / Freezer",
+        "Flatbed Trucks",
+        "Curtained Trucks",
+        "Dump Trucks",
+        "Boom Trucks",
+        "Cranes",
+        "Pickups",
+        "Water Tankers",
+        "Lowbed Trailers"
+      ],
+      "fleetPageCategoriesSource": "https://www.a2b.sa/fleet",
+      "equipmentTypesSource": "https://www.a2b.sa/",
+      "capacityNote": "The fleet page reports 948+ vehicles. This does not establish how many are owned, supplied by partners or available for a specific shipment. Confirm equipment, load limits and timing directly with a2b."
     },
     {
       "id": "customs-port-and-supply-chain-coordination",
@@ -58,5 +71,5 @@
     "Do not quote prices, capacity, availability, or contractual terms without company confirmation.",
     "Do not route careers, vendors, internships, training, spam, retail shopping, consumer courier, or unrelated requests into project inquiry."
   ],
-  "lastReviewed": "2026-06-20"
+  "lastReviewed": "2026-12-23"
 }

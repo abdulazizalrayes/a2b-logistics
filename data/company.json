@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/company.schema.json",
   "id": "https://www.a2b.sa/#organization",
   "name": "a2b Logistics Company",
   "shortName": "a2b",
@@ -32,12 +31,13 @@
   },
   "geo": {
     "status": "not_published",
-    "note": "No verified latitude/longitude is published in this file. Do not infer coordinates."
+    "note": "No verified map pin is available. Do not infer coordinates from the office address."
   },
   "contact": {
     "primaryEmail": "info@a2b.sa",
     "salesEmail": "sales@a2b.sa",
-    "phone": "+966 55 384 6446"
+    "phone": "+966 55 384 6446",
+    "whatsapp": "https://wa.me/966553846446"
   },
   "legalIdentifiers": {
     "commercialRegistration": "1009007094",
@@ -86,7 +86,15 @@
     "https://www.a2b.sa/",
     "https://www.a2b.sa/index.md",
     "https://www.a2b.sa/llms.txt",
-    "https://www.a2b.sa/sitemap.xml"
+    "https://www.a2b.sa/sitemap.xml",
+    "https://www.a2b.sa/fleet",
+    "https://www.a2b.sa/data/capabilities.json",
+    "https://www.a2b.sa/data/compliance-profile.json"
   ],
-  "lastReviewed": "2026-06-20"
+  "lastReviewed": "2026-12-23",
+  "operationsSupport": {
+    "hours": "24/7",
+    "scope": "Operations support only. Confirm office visits, dispatch times and vehicle availability directly with a2b.",
+    "source": "https://www.a2b.sa/"
+  }
 }

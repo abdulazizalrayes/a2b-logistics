@@ -1,19 +1,24 @@
 {
-  "$schema": "https://www.a2b.sa/data/analytics-events.schema.json",
   "company": "a2b Logistics",
   "purpose": "Privacy-safe analytics event catalog for agent-readiness and AI-discoverability monitoring.",
   "events": [
     {
       "name": "contact_click",
       "source": "client",
-      "purpose": "Track public contact-link engagement.",
-      "privacy": "Does not collect personal message content."
+      "purpose": "One contact-link action per click. Filter by contact_type and contact_context. Channel events and generate_lead overlap with this event. A click does not confirm receipt or qualification.",
+      "privacy": "Custom parameters omit destinations, messages, query strings and link text."
     },
     {
       "name": "form_submit_attempt",
       "source": "client",
-      "purpose": "Track form submit attempts by form id.",
+      "purpose": "Track attempts by page context without asserting receipt.",
       "privacy": "Does not collect form field values."
+    },
+    {
+      "name": "journey_return_view",
+      "source": "client",
+      "purpose": "A return page was viewed. No assertion of delivery.",
+      "privacy": "Only an allowlisted journey category is sent as the custom parameter."
     },
     {
       "name": "mcp_tool_call",
@@ -58,7 +63,13 @@
     "referrer",
     "user_agent_family",
     "country",
-    "date"
+    "date",
+    "contact_type",
+    "contact_context",
+    "contact_placement",
+    "page_type",
+    "page_language",
+    "service"
   ],
-  "lastReviewed": "2026-08-31"
+  "lastReviewed": "2026-12-23"
 }
