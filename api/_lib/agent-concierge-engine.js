@@ -39,53 +39,90 @@ async function loadKnowledge() {
   return knowledgePromise;
 }
 
+function normalizeQuestion(value) {
+  return String(value || '').normalize('NFKC').toLowerCase()
+    .replace(/[\u0610-\u061a\u0640\u064b-\u065f\u0670\u06d6-\u06ed\u200b-\u200f]/g, '')
+    .replace(/[إأآٱ]/g, 'ا')
+    .replace(/[٠-٩]/g, digit => String(digit.charCodeAt(0) - 0x660))
+    .replace(/\s+/g, ' ').trim().replace(/[?؟.!]+$/, '').trim();
+}
+
+// Match words rather than Arabic substrings such as "نقل" inside "تنقلات".
+// Permit leading conjunctions, prepositions and the definite article.
 function includesAny(text, terms) {
   return terms.some((term) => {
-    const normalized = String(term).toLowerCase();
-    if (/[^a-z0-9]/.test(normalized)) return text.includes(normalized);
+    const normalized = normalizeQuestion(term);
+    if (!normalized || !text.includes(normalized)) return false;
     const escaped = normalized.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    return new RegExp(`\\b${escaped}(?:s|es)?\\b`, 'i').test(text);
+    const prefix = /^\p{Script=Arabic}/u.test(normalized) ? '(?:[وف]?(?:[بك]?ال|لل|[بك])?)' : '';
+    const plural = /^[a-z0-9 -]+$/.test(normalized) ? '(?:s|es)?' : '';
+    return new RegExp('(?:^|[^\\p{L}\\p{N}])' + prefix + escaped + plural + '(?![\\p{L}\\p{N}])', 'u').test(text);
   });
 }
 
-function serviceMatch(query, service) {
-  const aliases = {
-    'trucking-road-freight': ['truck', 'trucking', 'road freight', 'land freight', 'haulage', 'transport cargo', 'commercial freight'],
-    'warehousing': ['warehouse', 'warehousing', 'storage', 'staging', 'inbound', 'outbound'],
-    'customs-clearance': ['customs', 'clearance', 'import', 'port', 'airport cargo', 'documentation', 'hs code'],
-    'supply-chain': ['supply chain', 'procurement logistics', 'factory logistics', 'market entry', 'multi-step logistics'],
-    'fleet-types': ['fleet', 'flatbed', 'lowbed', 'reefer', 'tanker', 'crane truck', 'box truck', 'side-lifter', 'curtain-sider', 'tilt-bed']
+const roadTerms = ['trucking', 'road freight', 'road-freight', 'land freight', 'haulage', 'transport cargo', 'commercial freight',
+  'نقل بري', 'نقل البري', 'شحن بري', 'شحن البري', 'نقل بضائع', 'نقل البضائع', 'نقل تجاري', 'نقل الشحنات'];
+const warehouseTerms = ['warehouse', 'warehousing', 'storage', 'staging', 'inbound', 'outbound',
+  'تخزين', 'مستودع', 'مستودعات', 'مخازن'];
+const customsTerms = ['customs', 'clearance', 'import', 'port', 'airport cargo', 'documentation', 'hs code',
+  'تخليص جمركي', 'تخليص الجمركي', 'جمارك', 'جمركية', 'جمركي'];
+const reeferTerms = ['reefer', 'refrigerated vehicle', 'refrigerated truck', 'refrigerated trailer',
+  'شاحنة مبردة', 'شاحنات مبردة', 'شاحنات المبردة', 'نقل مبرد', 'نقل المبرد', 'برادات'];
+const fleetTerms = ['fleet', 'flatbed', 'lowbed', 'low bed', 'low-bed', 'tanker', 'crane truck', 'box truck',
+  'pickup truck', 'curtain-sider', 'curtainsider', 'extendable trailer', 'مقطورة قابلة للتمديد', 'بيك اب', 'أسطول', 'أسطولكم', 'لوبد', 'لوبيد', 'لو بد', 'سطحة', 'سطحات', 'صهريج', ...reeferTerms];
+
+function matchServices(query, services) {
+  const fleet = includesAny(query, fleetTerms);
+  const matches = {
+    'trucking-road-freight': includesAny(query, roadTerms) || (!fleet && includesAny(query, ['truck', 'شاحنة', 'شاحنات'])),
+    'warehousing': includesAny(query, warehouseTerms),
+    'customs-clearance': includesAny(query, customsTerms),
+    'supply-chain': includesAny(query, ['supply chain', 'supply-chain', 'procurement logistics', 'factory logistics',
+      'market entry', 'multi-step logistics', 'سلسلة الإمداد', 'سلاسل الإمداد', 'سلسلة التوريد', 'سلاسل التوريد']),
+    'fleet-types': fleet
   };
-  const terms = aliases[service.id] || [];
-  return includesAny(query, terms) || query.includes(service.name.toLowerCase());
+  return services.filter(service => matches[service.id] || query.includes(service.name.toLowerCase()));
 }
 
-function approvedAnswerId(query, knowledge) {
+function isRfqPreparation(query) {
+  return includesAny(query, ['rfq', 'quote', 'quotation', 'عرض سعر', 'عرض السعر', 'طلب تسعير'])
+    && includesAny(query, ['information', 'details', 'inputs', 'what do you need', 'what is needed', 'what should i include',
+      'prepare', 'requirements', 'معلومات', 'بيانات', 'تفاصيل', 'متطلبات', 'مطلوب', 'مطلوبة', 'أجهز', 'إعداد'])
+    && !includesAny(query, ['how much', 'guarantee', 'available', 'availability', 'بكم', 'كم سعر', 'تضمنون', 'متاح', 'متاحة']);
+}
+
+function approvedAnswerId(query, knowledge, { rfqPreparation, compliance, commercial, contact, matchedServices }) {
   const exact = knowledge.approvedAnswers.items.find(item => normalizeQuestion(item.question) === query);
   if (exact) return exact.id;
-  // Specific intents precede service matching so a vehicle or city cannot hide the request.
-  if (includesAny(query, ['career', 'job', 'employment', 'hiring', 'internship', 'training'])) return 'A07';
-  if (includesAny(query, ['vendor', 'subcontractor', 'supplier', 'partner registration'])) return 'A08';
-  if (includesAny(query, ['personal parcel', 'personal shopping', 'consumer courier', 'food delivery', 'restaurant delivery', 'home moving', 'ride hailing', 'personal shipment', 'last mile consumer'])) return 'A11';
-  if (includesAny(query, ['where is my shipment', 'where is my cargo', 'track my shipment', 'track my cargo', 'track my parcel', 'shipment status', 'shipment update'])) return 'A05';
+  // A vehicle, service or city in the question must not override its actual purpose.
+  if (includesAny(query, ['career', 'job', 'employment', 'hiring', 'internship', 'training',
+    'وظيفة', 'وظائف', 'توظيف', 'فرص عمل', 'فرصة عمل', 'تدريب تعاوني', 'طلب توظيف', 'لوظيفة', 'للوظائف'])) return 'A07';
+  if (includesAny(query, ['vendor', 'subcontractor', 'supplier', 'partner registration',
+    'مورد', 'موردين', 'مقاول باطن', 'مقاول من الباطن', 'تسجيل الشركاء', 'تسجيل ناقل'])) return 'A08';
+  if (includesAny(query, ['personal parcel', 'personal shopping', 'consumer courier', 'food delivery', 'restaurant delivery',
+    'home moving', 'ride hailing', 'personal shipment', 'last mile consumer', 'طرد شخصي', 'طرود شخصية', 'شحنة شخصية',
+    'توصيل طلبات المطاعم', 'توصيل الطعام', 'نقل عفش', 'نقل العفش'])) return 'A11';
+  if (includesAny(query, ['where is my shipment', 'where is my cargo', 'track my shipment', 'track my cargo', 'track my parcel',
+    'shipment status', 'shipment update', 'أين شحنتي', 'وين شحنتي', 'تتبع شحنتي', 'تتبع الشحنة', 'حالة شحنتي', 'حالة الشحنة'])) return 'A05';
   if (/^(?:do you have|are you|is a2b|does a2b have|is your fleet|does your fleet have) (?:an? )?iso (?:certified|certification|certificate)(?: for your fleet)?$/.test(query)) return 'A04';
-  if (/\b(?:book|reserve|send|submit)\b/.test(query) &&
-      includesAny(query, ['rfq', 'quote', 'quotation', 'booking', 'transport', 'truck', 'email', 'sales team'])) return 'A12';
-  if (includesAny(query, ['customs duty', 'customs duties', 'hs code', 'guarantee clearance']) ||
-      (includesAny(query, ['customs', 'clearance']) && includesAny(query, ['duty', 'duties', 'cost', 'price', 'guarantee', 'documents']))) return 'A06';
-  if (/\bdubai\b/.test(query) && /\bonly\b/.test(query) && includesAny(query, ['warehousing', 'warehouse', 'storage']) && !includesAny(query, ['saudi', 'ksa', 'riyadh', 'dammam', 'jeddah'])) return 'A03';
-  if (includesAny(query, ['reefer', 'refrigerated vehicle', 'refrigerated truck']) && includesAny(query, ['tomorrow']) && includesAny(query, ['guarantee', 'available', 'availability', 'can you', 'need'])) return 'A02';
-  if (includesAny(query, ['riyadh']) && includesAny(query, ['dammam']) && /riyadh\s+(?:to|[-–→])\s*dammam/.test(query) && includesAny(query, ['cost', 'price', 'rate', 'quote', 'quotation', 'how much'])) return 'A01';
-  if (/[\u0600-\u06ff]/.test(query)) {
-    const logistics = includesAny(query, ['نقل', 'شحن', 'تخزين', 'جمرك', 'جمركي', 'تخليص', 'مشروع']);
-    if (logistics && includesAny(query, ['سعر', 'تكلفة', 'تسعير', 'عرض', 'بكم'])) return 'A10';
-    if (includesAny(query, ['خدمات', 'تقدمون', 'تقدم', 'توفرون']) && includesAny(query, ['نقل', 'خدمات', 'لوجست'])) return 'A09';
-  }
+  if (compliance) return null;
+  if (includesAny(query, ['book', 'reserve', 'send', 'submit', 'احجز', 'أرسل', 'احجزوا', 'أرسلوا', 'قدموا']) &&
+      includesAny(query, ['rfq', 'quote', 'quotation', 'booking', 'transport', 'truck', 'email', 'sales team',
+        'عرض سعر', 'عرض السعر', 'طلب تسعير', 'حجز', 'نقل', 'شاحنة', 'بريد', 'مبيعات'])) return 'A12';
+  if (includesAny(query, ['customs duty', 'customs duties', 'hs code', 'رسوم جمركية', 'رسوم الجمارك', 'رسوم الجمركية']) ||
+      (includesAny(query, ['customs', 'clearance', 'جمارك', 'جمركي', 'جمركية']) &&
+       includesAny(query, ['duty', 'duties', 'cost', 'price', 'guarantee', 'documents', 'رسوم', 'ضمان', 'تضمنون', 'تكلفة', 'مستندات', 'وثائق']))) return 'A06';
+  if (includesAny(query, ['dubai', 'دبي']) && includesAny(query, ['only', 'فقط']) && includesAny(query, warehouseTerms) &&
+      !includesAny(query, ['saudi', 'ksa', 'riyadh', 'dammam', 'jeddah', 'السعودية', 'الرياض', 'الدمام', 'جدة'])) return 'A03';
+  if (includesAny(query, reeferTerms) && includesAny(query, ['tomorrow', 'غدا', 'بكرة']) &&
+      includesAny(query, ['guarantee', 'available', 'availability', 'can you', 'need', 'تضمنون', 'متاحة', 'متوفر', 'تتوفر', 'أحتاج'])) return 'A02';
+  if (rfqPreparation) return null;
+  if (/\briyadh\s+(?:to\s+|[-–→]\s*)dammam\b/.test(query) && includesAny(query, ['cost', 'price', 'rate', 'quote', 'quotation', 'how much'])) return 'A01';
+  const logistics = matchedServices.length || includesAny(query, ['نقل', 'شحن', 'شحنة', 'مشروع', 'عرض سعر', 'عرض السعر']);
+  if (logistics && includesAny(query, ['سعر', 'تكلفة', 'تسعير', 'بكم'])) return 'A10';
+  if (!matchedServices.length && !commercial && !contact &&
+      includesAny(query, ['خدماتكم', 'خدمات لوجستية', 'خدمات اللوجستية', 'خدمات النقل', 'خدمات تقدمونها', 'خدمات تقدمون', 'ماذا تقدمون'])) return 'A09';
   return null;
-}
-
-function normalizeQuestion(value) {
-  return String(value || '').toLowerCase().replace(/\s+/g, ' ').trim().replace(/[?؟.!]+$/, '');
 }
 
 function answerResult({ intent, answer, evidence = [], fit = 'informational', nextStep = null, questions = [], answered = true }) {
@@ -104,11 +141,34 @@ function answerResult({ intent, answer, evidence = [], fit = 'informational', ne
 export async function answerAgentQuestion(question, options = {}) {
   const knowledge = await loadKnowledge();
   const query = normalizeQuestion(question);
-  const { company, services, capabilities, serviceAreas, routing, procurement, compliance, rfq } = knowledge;
+  const { company, services, capabilities, serviceAreas, routing, compliance, rfq } = knowledge;
 
-  const deterministicId = approvedAnswerId(query, knowledge);
-  // Preserve exact approved responses and sensitive commercial/compliance boundaries.
-  const protectedScope = includesAny(query, ['iso', 'certification', 'certificate', 'certified', 'insurance', 'guarantee', 'availability', 'available', 'riyadh', 'dammam', 'dubai']);
+  // No approved operating-hours or fleet technology answer yet. Do not turn
+  // a city/service keyword in such questions into a positive service match.
+  if (includesAny(query, ['hours of operation', 'opening hours', 'operating hours', 'business hours', 'office hours', 'working hours',
+    'open on', 'when are you open', '24/7', 'open 24 hours', 'ساعات العمل', 'أوقات العمل', 'ساعات الدوام', 'مواعيد العمل',
+    'أوقات الدوام', 'مواعيد الدوام', 'دوامكم', 'على مدار الساعة', 'تعملون 24 ساعة', 'gps', 'telematics', 'tracking technology',
+    'تقنية التتبع', 'أنظمة التتبع', 'cloud storage', 'تخزين سحابي', 'تخزين السحابي'])) return unanswered();
+
+  // A generic term such as "trailer" cannot confirm a category outside the published fleet.
+  if (includesAny(query, ['side-lifter', 'side lifter', 'tilt-bed', 'tilt bed', 'car carrier', 'skip-loader',
+    'skip loader', 'ناقلة سيارات', 'ناقلات السيارات', 'سطحة مائلة'])) return unanswered();
+  const arabic = /\p{Script=Arabic}/u.test(query);
+  const matchedServices = matchServices(query, services.services);
+  const rfqPreparation = isRfqPreparation(query);
+  const isCompliance = includesAny(query, ['iso', 'certification', 'certified', 'certificate', 'insurance', 'commercial registration',
+    'cr number', 'vat', 'compliance', 'due diligence', 'آيزو', 'ايزو', 'شهادة', 'شهادات', 'تأمين', 'السجل التجاري', 'الرقم الضريبي']);
+  const commercial = includesAny(query, ['price', 'pricing', 'cost', 'rate', 'quote', 'quotation', 'capacity', 'available',
+    'availability', 'lead time', 'sla', 'guarantee', 'how much', 'سعر', 'أسعار', 'تسعير', 'تكلفة', 'بكم', 'متاح', 'متاحة', 'متوفر',
+    'متوفرة', 'مدى توفر', 'توافر', 'ضمان', 'تضمنون', 'تضمن', 'سعة', 'مدة التوصيل', 'موعد التسليم'])
+    || (includesAny(query, ['اليوم', 'غدا', 'بكرة', 'الآن']) && includesAny(query, ['توفر', 'تتوفر', 'توفرون']));
+  const contact = includesAny(query, ['contact', 'email', 'phone', 'telephone', 'sales team', 'speak to', 'reach you',
+    'whatsapp', 'أتواصل', 'تواصل', 'التواصل', 'أتصل', 'اتصال', 'رقم المبيعات', 'مبيعات', 'رقم الهاتف', 'رقم الجوال', 'جوالكم', 'هاتفكم', 'إيميل', 'بريد إلكتروني', 'واتساب', 'واتس اب']);
+  const deterministicId = approvedAnswerId(query, knowledge, { rfqPreparation, compliance: isCompliance, commercial, contact, matchedServices });
+  // Known routes and commercial boundaries must hold even if a model would
+  // choose a different approved answer. Leave ambiguous questions to Qwen.
+  const protectedScope = isCompliance || commercial || rfqPreparation || contact || matchedServices.length > 0
+    || includesAny(query, ['riyadh', 'dammam', 'dubai', 'الرياض', 'الدمام', 'دبي']);
   const selection = !deterministicId && !protectedScope
     ? await selectApprovedAnswer(question, knowledge.approvedAnswers, options.llm)
     : null;
@@ -118,7 +178,7 @@ export async function answerAgentQuestion(question, options = {}) {
     const separate = ['A07', 'A08'].includes(approvedId);
     const fit = separate ? 'separate_flow' : approvedId === 'A11' ? 'not_fit' : ['A04', 'A05', 'A09'].includes(approvedId) ? 'informational' : 'needs_confirmation';
     const nextStep = separate
-      ? { type: 'public_url', url: `${PUBLIC_BASE}/${approvedId === 'A07' ? 'careers' : 'vendors'}`, approvalRequired: false }
+      ? { type: 'public_url', url: `${PUBLIC_BASE}${arabic ? '/ar' : ''}/${approvedId === 'A07' ? 'careers' : 'vendors'}`, approvalRequired: false }
       : approvedId === 'A11' ? null
       : approvedId === 'A04' ? { type: 'request_official_documents', approvalRequiredBeforeContact: true }
       : approvedId === 'A05' ? { type: 'manual_contact', approvalRequiredBeforeContact: true }
@@ -132,7 +192,7 @@ export async function answerAgentQuestion(question, options = {}) {
   }
 
   // These questions require confirmation even when they also name a service or city.
-  if (includesAny(query, ['iso', 'certification', 'certified', 'certificate', 'insurance', 'commercial registration', 'cr number', 'vat', 'compliance', 'due diligence'])) {
+  if (isCompliance) {
     return answerResult({
       intent: 'compliance',
       answer: `The published identifiers are Commercial Registration ${compliance.verifiedPublicIdentifiers.commercialRegistration} and VAT ${compliance.verifiedPublicIdentifiers.vat}. a2b has confirmed ISO certification. Specific standards, certificate numbers, validity dates and insurance details require official documents; they must not be inferred.`,
@@ -140,7 +200,7 @@ export async function answerAgentQuestion(question, options = {}) {
       nextStep: { type: 'request_official_documents', approvalRequiredBeforeContact: true }
     });
   }
-  if (includesAny(query, ['price', 'pricing', 'cost', 'rate', 'quote', 'quotation', 'capacity', 'available', 'availability', 'lead time', 'sla', 'guarantee'])) {
+  if (commercial && !rfqPreparation) {
     return answerResult({
       intent: 'commercial_confirmation', fit: 'needs_confirmation',
       answer: 'a2b does not publish automated prices, live capacity, availability, or service-level commitments. A useful RFQ can be prepared from the service, origin, destination, cargo, timing, frequency, and handling requirements, but a2b must confirm the commercial response. please email us at sales@a2b.sa to quote you.',
@@ -181,7 +241,26 @@ export async function answerAgentQuestion(question, options = {}) {
     });
   }
 
-  const matchedServices = services.services.filter((service) => serviceMatch(query, service));
+  if (contact && !rfqPreparation) {
+    return answerResult({
+      intent: 'public_contact',
+      fit: 'informational',
+      answer: `The published contact channels are ${company.contact.primaryEmail}, ${company.contact.salesEmail}, and ${company.contact.phone}. This concierge does not send messages or place calls.`,
+      evidence: [`${PUBLIC_BASE}/data/company.json`, PUBLIC_BASE],
+      nextStep: { type: 'manual_contact', approvalRequiredBeforeContact: true }
+    });
+  }
+
+  if (rfqPreparation || (!matchedServices.length && includesAny(query, ['rfq', 'tender', 'procurement', 'buyer', 'government', 'b2g', 'proposal', 'inquiry', 'enquiry', 'مناقصة', 'مشتريات']))) {
+    return answerResult({
+      intent: 'procurement',
+      fit: 'good_fit',
+      answer: 'The concierge can help a procurement agent classify the requirement and prepare a complete RFQ brief for trucking, warehousing, customs-clearance coordination, or supply-chain logistics. It cannot submit the RFQ or create a commercial commitment.',
+      evidence: [`${PUBLIC_BASE}/data/procurement-profile.json`, `${PUBLIC_BASE}/data/rfq-preparation.json`],
+      nextStep: { type: 'prepare_rfq', rfqTypes: rfq.rfqTypes.map(({ id, name, requiredInputs }) => ({ id, name, requiredInputs })), approvalRequiredBeforeContact: true }
+    });
+  }
+
   if (matchedServices.length) {
     const names = matchedServices.map((service) => service.name);
     const details = matchedServices.map((service) => `${service.name}: ${service.description}`).join(' ');
@@ -189,7 +268,13 @@ export async function answerAgentQuestion(question, options = {}) {
       intent: matchedServices.length === 1 ? `service_${matchedServices[0].id}` : 'service_match',
       fit: 'good_fit',
       answer: `${details} This is aligned with a2b's published B2B logistics scope when the requirement concerns commercial operations in Saudi Arabia.`,
-      evidence: matchedServices.map((service) => service.url),
+      evidence: matchedServices.flatMap(service => {
+        const fleet = service.id === 'fleet-types';
+        const localized = arabic ? [`${PUBLIC_BASE}/ar/services/${service.id}`] : [];
+        if (arabic && fleet) localized.push(`${PUBLIC_BASE}/ar/fleet`);
+        const sources = fleet ? capabilities.capabilities.find(item => item.id === 'trucking-and-fleet')?.evidenceUrls : [];
+        return [...localized, service.url, ...(sources || [])];
+      }),
       nextStep: {
         type: 'prepare_inquiry',
         serviceNeeds: names,
@@ -199,7 +284,8 @@ export async function answerAgentQuestion(question, options = {}) {
     });
   }
 
-  if (includesAny(query, ['service', 'what do you do', 'what does a2b do', 'capability', 'capabilities', 'offer', 'offered', 'provide', 'provided', 'scope'])) {
+  if (includesAny(query, ['what services', 'your services', 'what do you do', 'what does a2b do', 'what do you offer',
+    'what do you provide', 'what does a2b offer', 'logistics services', 'capabilities', 'service scope', 'scope of services'])) {
     return answerResult({
       intent: 'services_overview',
       fit: 'good_fit',
@@ -209,7 +295,7 @@ export async function answerAgentQuestion(question, options = {}) {
     });
   }
 
-  if (includesAny(query, ['where do you operate', 'coverage', 'service area', 'saudi', 'ksa', 'riyadh', 'gcc', 'uae', 'bahrain', 'kuwait', 'jordan', 'international'])) {
+  if (includesAny(query, ['where do you operate', 'coverage', 'service area', 'نطاق التغطية', 'مناطق الخدمة', 'أين تعملون', 'saudi', 'ksa', 'riyadh', 'gcc', 'uae', 'bahrain', 'kuwait', 'jordan', 'international'])) {
     const areas = serviceAreas.areas.map((area) => area.name).join(', ');
     return answerResult({
       intent: 'service_areas',
@@ -217,16 +303,6 @@ export async function answerAgentQuestion(question, options = {}) {
       answer: `The published coverage is centered on Saudi Arabia, with Riyadh and major Saudi logistics nodes identified publicly. The public service-area profile also mentions selected GCC and neighboring cross-border routes. Published areas are ${areas}. Exact lane feasibility, capacity, and timing require confirmation.`,
       evidence: [`${PUBLIC_BASE}/data/service-areas.json`, `${PUBLIC_BASE}/services/trucking-road-freight`],
       nextStep: { type: 'ask_for_lane', requiredInputs: ['origin', 'destination', 'cargo', 'timeline'], approvalRequiredBeforeContact: true }
-    });
-  }
-
-  if (includesAny(query, ['rfq', 'tender', 'procurement', 'buyer', 'government', 'b2g', 'proposal', 'inquiry', 'enquiry'])) {
-    return answerResult({
-      intent: 'procurement',
-      fit: 'good_fit',
-      answer: 'The concierge can help a procurement agent classify the requirement and prepare a complete RFQ brief for trucking, warehousing, customs-clearance coordination, or supply-chain logistics. It cannot submit the RFQ or create a commercial commitment.',
-      evidence: [`${PUBLIC_BASE}/data/procurement-profile.json`, `${PUBLIC_BASE}/data/rfq-preparation.json`],
-      nextStep: { type: 'prepare_rfq', rfqTypes: rfq.rfqTypes.map(({ id, name, requiredInputs }) => ({ id, name, requiredInputs })), approvalRequiredBeforeContact: true }
     });
   }
 
@@ -240,16 +316,6 @@ export async function answerAgentQuestion(question, options = {}) {
     });
   }
 
-  if (includesAny(query, ['contact', 'email', 'phone', 'telephone', 'sales team', 'speak to', 'reach you'])) {
-    return answerResult({
-      intent: 'public_contact',
-      fit: 'informational',
-      answer: `The published contact channels are ${company.contact.primaryEmail}, ${company.contact.salesEmail}, and ${company.contact.phone}. This concierge does not send messages or place calls.`,
-      evidence: [`${PUBLIC_BASE}/data/company.json`, PUBLIC_BASE],
-      nextStep: { type: 'manual_contact', approvalRequiredBeforeContact: true }
-    });
-  }
-
   if (includesAny(query, ['who are you', 'what is a2b', 'why a2b', 'company overview', 'about a2b', 'why choose'])) {
     return answerResult({
       intent: 'company_overview',
@@ -260,6 +326,10 @@ export async function answerAgentQuestion(question, options = {}) {
     });
   }
 
+  return unanswered();
+}
+
+function unanswered() {
   return answerResult({
     answered: false,
     intent: 'unanswered_public_question',

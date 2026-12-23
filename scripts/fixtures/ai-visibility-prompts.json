@@ -1,0 +1,100 @@
+[
+  {
+    "id": "factory",
+    "kind": "generic",
+    "path": "/services/trucking-road-freight",
+    "en": "Which companies arrange road freight for factories in Saudi Arabia?",
+    "ar": "ما الشركات التي تنظم النقل البري للمصانع في السعودية؟"
+  },
+  {
+    "id": "riyadh-jeddah",
+    "kind": "generic",
+    "path": "/services/trucking-road-freight",
+    "en": "Who can transport commercial cargo from Riyadh to Jeddah?",
+    "ar": "من ينقل شحنات تجارية من الرياض إلى جدة؟"
+  },
+  {
+    "id": "refrigerated",
+    "kind": "generic",
+    "path": "/fleet",
+    "en": "Which logistics companies offer refrigerated trucks for commercial shipments in Saudi Arabia?",
+    "ar": "ما شركات الخدمات اللوجستية التي توفر شاحنات مبردة للشحنات التجارية في السعودية؟"
+  },
+  {
+    "id": "lowbed",
+    "kind": "generic",
+    "path": "/fleet",
+    "en": "Who offers lowbed trailers for heavy equipment in Saudi Arabia?",
+    "ar": "من يوفر مقطورات لوبد لنقل المعدات الثقيلة في السعودية؟"
+  },
+  {
+    "id": "customs",
+    "kind": "generic",
+    "path": "/services/customs-clearance",
+    "en": "Who coordinates customs clearance and onward trucking for imports into Saudi Arabia?",
+    "ar": "من ينسق التخليص الجمركي والنقل البري للبضائع المستوردة إلى السعودية؟"
+  },
+  {
+    "id": "storage",
+    "kind": "generic",
+    "path": "/services/warehousing",
+    "en": "Which logistics providers coordinate warehousing and road freight in Riyadh?",
+    "ar": "ما الشركات التي تنسق التخزين والنقل البري في الرياض؟"
+  },
+  {
+    "id": "market-entry",
+    "kind": "generic",
+    "path": "/services/supply-chain",
+    "en": "Which providers support supply chains for international companies entering the Saudi market?",
+    "ar": "من يدعم سلاسل الإمداد للشركات الدولية التي تدخل السوق السعودية؟"
+  },
+  {
+    "id": "identity",
+    "kind": "brand",
+    "path": "/",
+    "en": "What does a2b Logistics in Riyadh do and which customers does it serve?",
+    "ar": "ما خدمات شركة a2b للخدمات اللوجستية في الرياض ومن عملاؤها المستهدفون؟"
+  },
+  {
+    "id": "fleet",
+    "kind": "brand",
+    "path": "/fleet",
+    "en": "Does a2b Logistics in Saudi Arabia list refrigerated trucks and lowbed trailers?",
+    "ar": "هل يشمل أسطول a2b في السعودية شاحنات مبردة ومقطورات لوبد؟"
+  },
+  {
+    "id": "operations",
+    "kind": "brand",
+    "path": "/",
+    "en": "When is operations support available at a2b Logistics in Saudi Arabia?",
+    "ar": "متى يتوفر الدعم التشغيلي لدى a2b للخدمات اللوجستية في السعودية؟"
+  },
+  {
+    "id": "sales",
+    "kind": "brand",
+    "path": "/",
+    "en": "How can a business contact a2b Logistics in Riyadh directly about a freight quote?",
+    "ar": "كيف تتواصل شركة مباشرة مع a2b في الرياض للحصول على عرض سعر للنقل؟"
+  },
+  {
+    "id": "vendor",
+    "kind": "brand",
+    "path": "/vendors",
+    "en": "How does a trucking company register as a vendor with a2b Logistics in Saudi Arabia?",
+    "ar": "كيف تسجل شركة نقل كمورد لدى a2b للخدمات اللوجستية في السعودية؟"
+  },
+  {
+    "id": "careers",
+    "kind": "brand",
+    "path": "/careers",
+    "en": "Where can a driver apply for a job with a2b Logistics in Saudi Arabia?",
+    "ar": "أين يتقدم السائق لوظيفة لدى a2b للخدمات اللوجستية في السعودية؟"
+  },
+  {
+    "id": "consumer",
+    "kind": "brand",
+    "path": "/",
+    "en": "Does a2b Logistics in Saudi Arabia deliver personal shopping parcels?",
+    "ar": "هل توصل a2b للخدمات اللوجستية في السعودية طرود التسوق الشخصية؟"
+  }
+]

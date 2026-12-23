@@ -1,6 +1,6 @@
 ---
-title: "Flotta per trasporti pesanti, gru e rimorchi | a2b Logistics Arabia Saudita"
-description: "a2b Logistics gestisce oltre 948 veicoli in Arabia Saudita: pianali, lowbed, reefers, autocisterne, camion gru e altro."
+title: "Camion e rimorchi per il trasporto merci in Arabia Saudita | a2b Logistics"
+description: "Confronta nove categorie di veicoli, dai camion frigoriferi ai semirimorchi ribassati. Verifica la disponibilità per la tratta e la data richieste."
 canonical: "https://www.a2b.sa/it/fleet"
 language: "it"
 page_type: "fleet"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# Flotta per trasporti pesanti, gru e rimorchi | a2b Logistics Arabia Saudita
+# Camion e rimorchi per il trasporto merci in Arabia Saudita | a2b Logistics
 
-> a2b Logistics gestisce oltre 948 veicoli in Arabia Saudita: pianali, lowbed, reefers, autocisterne, camion gru e altro.
+> Confronta nove categorie di veicoli, dai camion frigoriferi ai semirimorchi ribassati. Verifica la disponibilità per la tratta e la data richieste.
 
 ## Agent Metadata
 
@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/fleet
 - ar: https://www.a2b.sa/ar/fleet
+- ar-SA: https://www.a2b.sa/ar/fleet
 - de: https://www.a2b.sa/de/fleet
 - it: https://www.a2b.sa/it/fleet
 - es: https://www.a2b.sa/es/fleet
@@ -42,9 +43,9 @@ robots: "noindex, follow"
 
 Flotta e capacità
 
-# Oltre 948 veicoli. Ogni carico. Ogni città.
+# Camion e rimorchi in Arabia Saudita
 
-Una delle maggiori flotte logistiche private dell’Arabia Saudita, operativa dal 1994 con tracciamento GPS e monitoraggio del carburante.
+a2b Logistics opera in Arabia Saudita dal 1994. Il numero di veicoli si riferisce all’intera flotta. Contattaci per verificare mezzi e capacità disponibili per la tua tratta e la data prescelta.
 
 948
 
@@ -64,9 +65,9 @@ Dispatch e operazioni
 
 La nostra flotta
 
-## Progettata per ogni tipo di carico
+## Nove categorie di veicoli
 
-Dal trasporto standard ai carichi eccezionali, la nostra flotta opera sulla rete stradale saudita.
+Confronta i [tipi di veicolo](https://www.a2b.sa/it/services/fleet-types) in base alla merce. Per un [preventivo di trasporto su strada](https://www.a2b.sa/it/services/trucking-road-freight) , indica tratta, dimensioni, peso e data di ritiro.
 
 ### Rimorchio pianale standard
 
@@ -132,31 +133,54 @@ Standard della flotta
 
 Ogni veicolo della flotta a2b segue gli stessi standard operativi di affidabilità, visibilità e responsabilità.
 
-#### Tracciato GPS
+### Tracciato GPS
 
 Tracciamento GPS in tempo reale su ogni veicolo, dalla partenza alla consegna.
 
-#### Monitoraggio carburante
+### Monitoraggio carburante
 
 Chip carburante su tutta la flotta per monitorare consumi, efficienza e responsabilità dei conducenti su oltre 948 veicoli.
 
-#### Manutenzione preventiva
+### Manutenzione preventiva
 
 Manutenzione programmata su tutta la flotta per ridurre guasti, prolungare la vita dei veicoli e mantenere l’affidabilità.
 
-#### Autisti certificati
+### Autisti certificati
 
 Autisti professionisti, abilitati e formati, con in media oltre 20 anni di esperienza sulle strade saudite e nei progetti impegnativi.
 
 ## Hai bisogno di un veicolo o di una capacità specifica?
 
-Indicaci tipo di carico, percorso e tempistiche per confermare la disponibilità.
+Contattaci per e-mail, telefono o WhatsApp per verificare la disponibilità del veicolo.
 
-[Contattaci](https://www.a2b.sa/it#contact)
+[Contatta il team trasporti](https://www.a2b.sa/it#contact)
+
+[English](https://www.a2b.sa/fleet)
+
+[العربية](https://www.a2b.sa/ar/fleet)
+
+[Deutsch](https://www.a2b.sa/de/fleet)
+
+[Italiano](https://www.a2b.sa/it/fleet)
+
+[Español](https://www.a2b.sa/es/fleet)
+
+[Français](https://www.a2b.sa/fr/fleet)
+
+[简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Extracted Public Links
 
-- [Contattaci](https://www.a2b.sa/it#contact)
+- [tipi di veicolo](https://www.a2b.sa/it/services/fleet-types)
+- [preventivo di trasporto su strada](https://www.a2b.sa/it/services/trucking-road-freight)
+- [Contatta il team trasporti](https://www.a2b.sa/it#contact)
+- [English](https://www.a2b.sa/fleet)
+- [العربية](https://www.a2b.sa/ar/fleet)
+- [Deutsch](https://www.a2b.sa/de/fleet)
+- [Italiano](https://www.a2b.sa/it/fleet)
+- [Español](https://www.a2b.sa/es/fleet)
+- [Français](https://www.a2b.sa/fr/fleet)
+- [简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Public Structured Data
 
@@ -166,13 +190,13 @@ Indicaci tipo di carico, percorso e tempistiche per confermare la disponibilità
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Fleet & Capabilities",
-  "url": "https://www.a2b.sa/fleet",
-  "description": "a2b Logistics operates 948+ vehicles across Saudi Arabia  -  flatbeds, lowbeds, reefers, tankers, crane trucks and more.",
+  "name": "Camion e rimorchi per il trasporto merci in Arabia Saudita",
+  "url": "https://www.a2b.sa/it/fleet",
+  "description": "Confronta nove categorie di veicoli, dai camion frigoriferi ai semirimorchi ribassati. Verifica la disponibilità per la tratta e la data richieste.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
-    "url": "https://www.a2b.sa"
+    "url": "https://www.a2b.sa/"
   },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -181,12 +205,12 @@ Indicaci tipo di carico, percorso e tempistiche per confermare la disponibilità
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/it"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Fleet & Capabilities",
+        "name": "Flotta e capacità",
         "item": "https://www.a2b.sa/it/fleet"
       }
     ]
@@ -200,73 +224,61 @@ Indicaci tipo di carico, percorso e tempistiche per confermare la disponibilità
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
       "addressCountry": "SA"
-    }
+    },
+    "@id": "https://www.a2b.sa/#organization"
   },
   "mainEntity": {
     "@type": "ItemList",
-    "name": "a2b Logistics Fleet Types",
+    "name": "Nove categorie di veicoli",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Flatbed Trucks"
+        "name": "Rimorchio pianale standard"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Lowbed Trailers"
+        "name": "Lowbed / trasporto pesante"
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Refrigerated Trucks (Reefers)"
+        "name": "Semirimorchio centinato"
       },
       {
         "@type": "ListItem",
         "position": 4,
-        "name": "Tanker Trucks"
+        "name": "Refrigerato (Reefer)"
       },
       {
         "@type": "ListItem",
         "position": 5,
-        "name": "Crane Trucks"
+        "name": "Autocisterna"
       },
       {
         "@type": "ListItem",
         "position": 6,
-        "name": "Box Trucks"
+        "name": "Camion gru (HIAB)"
       },
       {
         "@type": "ListItem",
         "position": 7,
-        "name": "Side-lifter Trailers"
+        "name": "Furgone chiuso"
       },
       {
         "@type": "ListItem",
         "position": 8,
-        "name": "Car Carrier Trucks"
+        "name": "Pickup / commerciale leggero"
       },
       {
         "@type": "ListItem",
         "position": 9,
-        "name": "Skip Loader Trucks"
-      },
-      {
-        "@type": "ListItem",
-        "position": 10,
-        "name": "Water Tanker Trucks"
-      },
-      {
-        "@type": "ListItem",
-        "position": 11,
-        "name": "Curtain-sider Trailers"
-      },
-      {
-        "@type": "ListItem",
-        "position": 12,
-        "name": "Tilt-bed Trailers"
+        "name": "Rimorchio estensibile"
       }
-    ]
-  }
+    ],
+    "numberOfItems": 9
+  },
+  "inLanguage": "it"
 }
 ```

@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/vendors
 - ar: https://www.a2b.sa/ar/vendors
+- ar-SA: https://www.a2b.sa/ar/vendors
 - de: https://www.a2b.sa/de/vendors
 - it: https://www.a2b.sa/it/vendors
 - es: https://www.a2b.sa/es/vendors
@@ -50,6 +51,30 @@ Submit your company details below. Our procurement team will review your submiss
 
 Your email app should open a draft. Review it and press Send there; this website has not submitted your application. If no draft opens, email info@a2b.sa directly. For careers, attach your CV manually.
 
+[English](https://www.a2b.sa/vendors)
+
+[العربية](https://www.a2b.sa/ar/vendors)
+
+[Deutsch](https://www.a2b.sa/de/vendors)
+
+[Italiano](https://www.a2b.sa/it/vendors)
+
+[Español](https://www.a2b.sa/es/vendors)
+
+[Français](https://www.a2b.sa/fr/vendors)
+
+[简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/vendors)
+- [العربية](https://www.a2b.sa/ar/vendors)
+- [Deutsch](https://www.a2b.sa/de/vendors)
+- [Italiano](https://www.a2b.sa/it/vendors)
+- [Español](https://www.a2b.sa/es/vendors)
+- [Français](https://www.a2b.sa/fr/vendors)
+- [简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,7 +83,8 @@ Your email app should open a draft. Review it and press Send there; this website
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Vendor Registration  -  a2b Logistics",
+  "inLanguage": "en",
+  "name": "Vendor Registration | a2b Logistics",
   "url": "https://www.a2b.sa/vendors",
   "description": "Register as a vendor or subcontractor with a2b Logistics Company. Join our network of trusted partners operating across Saudi Arabia.",
   "isPartOf": {
@@ -73,7 +99,7 @@ Your email app should open a draft. Review it and press Send there; this website
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/"
       },
       {
         "@type": "ListItem",

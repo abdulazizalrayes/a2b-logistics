@@ -55,6 +55,7 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.08)}
 .section-eyebrow{color:var(--red);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
 .section-title{font-size:clamp(26px,3.5vw,40px);font-weight:900;line-height:1.15;margin-bottom:16px}
 .section-sub{font-size:16px;color:var(--muted);max-width:560px;line-height:1.7;margin-bottom:52px}
+.section-sub a{text-decoration:underline;text-underline-offset:.15em}
 
 /* FLEET GRID */
 .fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -78,7 +79,7 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.08)}
 .standards-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .std-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:32px 24px;text-align:center}
 .std-icon{width:56px;height:56px;background:#FEF2F2;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
-.std-card h4{font-size:14px;font-weight:800;margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
+.std-card h3{font-size:14px;font-weight:800;margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
 .std-card p{font-size:13px;color:var(--muted);line-height:1.6}
 
 /* CTA */

@@ -1,6 +1,6 @@
 ---
 title: "النقل البري بالشاحنات في السعودية | a2b Logistics"
-description: "خدمات نقل بري B2B على مستوى المملكة للمصانع والمستوردين وفرق المشتريات ومشغلي المشاريع الذين يحتاجون حركة شحن موثوقة داخل السعودية."
+description: "تنقل a2b للخدمات اللوجستية البضائع برًا من الرياض وإليها وبين مدن المملكة، سواء لشحنة واحدة من المصنع أو لتوريدات منتظمة."
 canonical: "https://www.a2b.sa/ar/services/trucking-road-freight"
 language: "ar-SA"
 page_type: "service"
@@ -12,7 +12,7 @@ robots: "noindex, follow"
 
 # النقل البري بالشاحنات في السعودية | a2b Logistics
 
-> خدمات نقل بري B2B على مستوى المملكة للمصانع والمستوردين وفرق المشتريات ومشغلي المشاريع الذين يحتاجون حركة شحن موثوقة داخل السعودية.
+> تنقل a2b للخدمات اللوجستية البضائع برًا من الرياض وإليها وبين مدن المملكة، سواء لشحنة واحدة من المصنع أو لتوريدات منتظمة.
 
 ## Agent Metadata
 
@@ -41,73 +41,105 @@ robots: "noindex, follow"
 
 [انتقل إلى المحتوى](#main-content)
 
+[English](https://www.a2b.sa/services/trucking-road-freight)
+
+[العربية](https://www.a2b.sa/ar/services/trucking-road-freight)
+
+[Deutsch](https://www.a2b.sa/de/services/trucking-road-freight)
+
+[Italiano](https://www.a2b.sa/it/services/trucking-road-freight)
+
+[Español](https://www.a2b.sa/es/services/trucking-road-freight)
+
+[Français](https://www.a2b.sa/fr/services/trucking-road-freight)
+
+[简体中文](https://www.a2b.sa/zh-Hans/services/trucking-road-freight)
+
 خدمات a2b Logistics
 
-# النقل البري بالشاحنات في جميع أنحاء السعودية
+# النقل البري بالشاحنات في السعودية
 
-خدمات نقل بري B2B على مستوى المملكة للمصانع والمستوردين وفرق المشتريات ومشغلي المشاريع الذين يحتاجون حركة شحن موثوقة داخل السعودية.
+تنقل a2b للخدمات اللوجستية البضائع برًا من الرياض وإليها وبين مدن المملكة، سواء لشحنة واحدة من المصنع أو لتوريدات منتظمة.
 
-[اطلب الدعم](https://www.a2b.sa/ar#contact)
+[اتصل بنا](tel:+966553846446)
 
-[عرض الأسطول](https://www.a2b.sa/ar/fleet)
+[راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
 
-## الأفضل لـ
+[واتساب](https://wa.me/966553846446)
 
-- تغطية نقل بري على مستوى المملكة
-- نماذج نقل بالرحلة أو بالعقود
-- دعم المصانع والشركات الدولية الداخلة إلى السعودية
-- تنسيق بين المدن والموانئ والمسارات الصناعية
+[استعرض الأسطول](https://www.a2b.sa/ar/fleet)
 
-نطاق التشغيل
+## بيانات تساعدنا على دراسة طلبك
 
-## مصممة لمشتري الخدمات اللوجستية B2B في السعودية
+- موقعا التحميل والتسليم
+- عدد الشحنات وأبعادها
+- أوقات التحميل والاستلام
+- عدد الرحلات الأسبوعية وحجم الشحنات وقت الذروة
 
-معلومات خدمة مخصصة وقابلة للفهرسة للمشترين وأنظمة الذكاء الاصطناعي، ومتوافقة مع عمليات a2b اللوجستية في السعودية.
+تخطيط الشحنة
 
-### مصممة لعمليات B2B
+## كيف تقارن عروض النقل على مسار متكرر؟
 
-تدعم a2b حركة الشحن التجاري للجهات التي تحتاج قدرة نقل متوقعة واستمرارية تشغيلية ومعرفة محلية بالسوق السعودي.
+لشحنة واحدة، اطلب سعر الرحلة. أما للتوريد المنتظم، فاذكر عدد الرحلات وحجم الشحنات في أسبوع عادي وفي موسم الذروة للمقارنة بين عقد محدد المدة وتسعير حسب الوحدة المنقولة.
 
-### نماذج حجز مرنة
+### المسار وموعد التسليم
 
-يمكن استخدام النقل بالرحلة أو عقود المدة أو نماذج سعر الوحدة حسب توقيت المشروع وتكرار الشحنات.
+حدّد موقع التحميل والوجهة ووقت جاهزية البضاعة. إذا كان المستودع في الرياض يستقبل الشاحنات بمواعيد مسبقة، فأضف الموعد المحجوز للتفريغ.
 
-### تنسيق المسارات
+### الحمولة ودخول الموقع
 
-يمكن لدعم العمليات تنسيق المسارات المحلية وتسليمات المدن الرئيسية ونقاط تسليم الشحن في أنحاء المملكة.
+اذكر وزن كل قطعة وأبعادها بعد التغليف. يؤثر التحميل الجانبي وارتفاع البوابة ودرجة الحرارة المطلوبة في [اختيار الشاحنة](https://www.a2b.sa/ar/services/fleet-types) .
 
-### تنفيذ مدعوم بالأسطول
+### النقل من المنافذ
 
-تعتمد قدرة النقل على أسطول أوسع وشبكة شركاء تناسب أنواع الشحن ومتطلبات التشغيل المختلفة.
+وضّح ما إذا كانت الشحنة تحتاج إلى [تنسيق التخليص الجمركي](https://www.a2b.sa/ar/services/customs-clearance) أو [تخزين](https://www.a2b.sa/ar/services/warehousing) قبل التسليم. وللنقل عبر الحدود على مسارات خليجية محددة، تأكّد من إمكانية تنفيذ الرحلة والمستندات المطلوبة قبل تحديد موعد التسليم.
 
-خدمات ذات صلة
+### ما الذي يشمله السعر؟
 
-[النقل البري بالشاحنات](https://www.a2b.sa/ar/services/trucking-road-freight)
+اسأل عن تكلفة الانتظار والتوقف في أكثر من موقع والتفريغ. يراجع فريق a2b خيارات النقل المتاحة ضمن أسطوله وشبكة شركائه ويؤكد الحمولة المتاحة والموعد والسعر لكل طلب.
 
-[دعم التخزين](https://www.a2b.sa/ar/services/warehousing)
+## خدمات ذات صلة
+
+[تنسيق التخزين](https://www.a2b.sa/ar/services/warehousing)
 
 [تنسيق التخليص الجمركي](https://www.a2b.sa/ar/services/customs-clearance)
 
 [لوجستيات سلسلة الإمداد](https://www.a2b.sa/ar/services/supply-chain)
 
-[أنواع الأسطول والقدرة](https://www.a2b.sa/ar/services/fleet-types)
+[أنواع الشاحنات والمقطورات](https://www.a2b.sa/ar/services/fleet-types)
 
-## هل تحتاج إلى نقل بري بالشاحنات؟
+## هل تحتاج إلى نقل بضائع؟
 
-شارك نوع الشحنة والمسار والتوقيت ومتطلبات التشغيل، وسيتم توجيه طلبك إلى الجهة المناسبة في فريق a2b.
+أرسل مدينتي التحميل والتسليم ونوع الحمولة وتاريخ جاهزيتها.
 
-[تواصل معنا](https://www.a2b.sa/ar#contact)
+[اتصل بنا](tel:+966553846446)
+
+[راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
+
+[واتساب](https://wa.me/966553846446)
+
+[جميع بيانات التواصل](https://www.a2b.sa/ar#contact)
 
 ## Extracted Public Links
 
-- [اطلب الدعم](https://www.a2b.sa/ar#contact)
-- [عرض الأسطول](https://www.a2b.sa/ar/fleet)
-- [النقل البري بالشاحنات](https://www.a2b.sa/ar/services/trucking-road-freight)
-- [دعم التخزين](https://www.a2b.sa/ar/services/warehousing)
+- [English](https://www.a2b.sa/services/trucking-road-freight)
+- [العربية](https://www.a2b.sa/ar/services/trucking-road-freight)
+- [Deutsch](https://www.a2b.sa/de/services/trucking-road-freight)
+- [Italiano](https://www.a2b.sa/it/services/trucking-road-freight)
+- [Español](https://www.a2b.sa/es/services/trucking-road-freight)
+- [Français](https://www.a2b.sa/fr/services/trucking-road-freight)
+- [简体中文](https://www.a2b.sa/zh-Hans/services/trucking-road-freight)
+- [اتصل بنا](tel:+966553846446)
+- [راسلنا بالبريد الإلكتروني](mailto:sales@a2b.sa)
+- [واتساب](https://wa.me/966553846446)
+- [استعرض الأسطول](https://www.a2b.sa/ar/fleet)
+- [اختيار الشاحنة](https://www.a2b.sa/ar/services/fleet-types)
 - [تنسيق التخليص الجمركي](https://www.a2b.sa/ar/services/customs-clearance)
+- [تخزين](https://www.a2b.sa/ar/services/warehousing)
+- [تنسيق التخزين](https://www.a2b.sa/ar/services/warehousing)
 - [لوجستيات سلسلة الإمداد](https://www.a2b.sa/ar/services/supply-chain)
-- [أنواع الأسطول والقدرة](https://www.a2b.sa/ar/services/fleet-types)
-- [تواصل معنا](https://www.a2b.sa/ar#contact)
+- [أنواع الشاحنات والمقطورات](https://www.a2b.sa/ar/services/fleet-types)
+- [جميع بيانات التواصل](https://www.a2b.sa/ar#contact)
 
 ## Public Structured Data
 
@@ -118,11 +150,11 @@ robots: "noindex, follow"
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://www.a2b.sa/ar/services/trucking-road-freight#service",
-  "name": "النقل البري بالشاحنات",
+  "name": "النقل البري بالشاحنات في السعودية",
   "serviceType": "النقل البري بالشاحنات",
   "url": "https://www.a2b.sa/ar/services/trucking-road-freight",
   "inLanguage": "ar-SA",
-  "description": "خدمات نقل بري B2B على مستوى المملكة للمصانع والمستوردين وفرق المشتريات ومشغلي المشاريع الذين يحتاجون حركة شحن موثوقة داخل السعودية.",
+  "description": "تنقل a2b للخدمات اللوجستية البضائع برًا من الرياض وإليها وبين مدن المملكة، سواء لشحنة واحدة من المصنع أو لتوريدات منتظمة.",
   "provider": {
     "@type": [
       "Organization",
@@ -140,11 +172,11 @@ robots: "noindex, follow"
   },
   "areaServed": {
     "@type": "Country",
-    "name": "Saudi Arabia"
+    "name": "المملكة العربية السعودية"
   },
   "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "B2B logistics buyers"
+    "audienceType": "مسؤولو التعاقد على الخدمات اللوجستية في المنشآت"
   }
 }
 ```

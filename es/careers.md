@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/careers
 - ar: https://www.a2b.sa/ar/careers
+- ar-SA: https://www.a2b.sa/ar/careers
 - de: https://www.a2b.sa/de/careers
 - it: https://www.a2b.sa/it/careers
 - es: https://www.a2b.sa/es/careers
@@ -50,6 +51,30 @@ Envíanos tus datos y tu CV. Nuestro equipo revisará tu solicitud y se pondrá 
 
 Tu aplicación de correo debería abrir un borrador. Revísalo y envíalo desde allí; este sitio no ha enviado tu solicitud. Si no se abre, escribe directamente a info@a2b.sa. Para candidaturas, adjunta tu CV manualmente.
 
+[English](https://www.a2b.sa/careers)
+
+[العربية](https://www.a2b.sa/ar/careers)
+
+[Deutsch](https://www.a2b.sa/de/careers)
+
+[Italiano](https://www.a2b.sa/it/careers)
+
+[Español](https://www.a2b.sa/es/careers)
+
+[Français](https://www.a2b.sa/fr/careers)
+
+[简体中文](https://www.a2b.sa/zh-Hans/careers)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/careers)
+- [العربية](https://www.a2b.sa/ar/careers)
+- [Deutsch](https://www.a2b.sa/de/careers)
+- [Italiano](https://www.a2b.sa/it/careers)
+- [Español](https://www.a2b.sa/es/careers)
+- [Français](https://www.a2b.sa/fr/careers)
+- [简体中文](https://www.a2b.sa/zh-Hans/careers)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Tu aplicación de correo debería abrir un borrador. Revísalo y envíalo desde 
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Careers at a2b Logistics",
-  "url": "https://www.a2b.sa/careers",
-  "description": "Join the a2b Logistics team. Explore career opportunities in logistics, operations, and supply chain across Saudi Arabia.",
+  "inLanguage": "es",
+  "name": "Empleos en a2b Logistics | Carrera en logística saudí",
+  "url": "https://www.a2b.sa/es/careers",
+  "description": "Únete a a2b Logistics en Arabia Saudita. Postúlate a puestos de logística, operaciones, gestión de flota y cadena de suministro.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ Tu aplicación de correo debería abrir un borrador. Revísalo y envíalo desde 
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "Inicio",
+        "item": "https://www.a2b.sa/es"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Careers",
-        "item": "https://www.a2b.sa/careers"
+        "name": "Empleos en a2b Logistics",
+        "item": "https://www.a2b.sa/es/careers"
       }
     ]
   },

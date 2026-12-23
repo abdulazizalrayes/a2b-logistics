@@ -1,0 +1,124 @@
+/* Service-page checklists, comparison links and direct contact options. */
+.service-hero-inner > *,
+.service-detail-card,
+.service-related > a {
+  min-width: 0;
+}
+
+.service-hero,
+.service-detail-grid,
+.service-related,
+.section-title,
+#service-contact {
+  overflow-wrap: anywhere;
+}
+
+.service-checklist li,
+.service-detail-card p {
+  color: var(--text);
+  font-size: 15px;
+}
+
+.service-detail-card a,
+.service-contact-details {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.service-detail-card a,
+.service-contact-link {
+  color: var(--red-dark);
+}
+
+.service-detail-card a:hover,
+.service-contact-details:hover {
+  text-decoration-thickness: 2px;
+}
+
+.service-related {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+#service-contact {
+  background: var(--red-dark);
+  scroll-margin-top: 92px;
+}
+
+#service-contact p,
+.service-contact-details {
+  color: var(--white);
+}
+
+.service-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.service-contact-link,
+.service-contact-details {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+}
+
+.service-contact-details {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#service-contact a:focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 4px;
+}
+
+:lang(ar):is(.service-hero h1, .section-title, .service-checklist h2, .service-detail-card h3, .service-eyebrow, #service-contact h2),
+:lang(zh):is(.service-hero h1, .section-title, .service-checklist h2, .service-detail-card h3, .service-eyebrow, #service-contact h2) {
+  letter-spacing: normal;
+  line-height: 1.4;
+}
+
+@media (min-width: 1151px) {
+  [dir="rtl"] .service-hero {
+    background: linear-gradient(270deg, var(--white) 58%, var(--light) 58%);
+  }
+}
+
+@media (max-width: 1150px) {
+  .service-related {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .service-related {
+    grid-template-columns: 1fr;
+  }
+
+  .service-contact-links {
+    flex-direction: column;
+    max-width: 360px;
+    margin-inline: auto;
+  }
+}
+
+.service-actions a { min-height: 44px; justify-content: center; }
+.service-actions .service-fleet-link {
+  display: inline-flex;
+  align-items: center;
+  flex-basis: 100%;
+  justify-content: flex-start;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  color: var(--red-dark);
+  font-weight: 600;
+  font-size: 14px;
+}
+.service-actions .btn-primary, .service-actions .btn-outline { padding-inline: 18px; }
+@media (max-width: 600px) {
+  .service-actions { gap: 8px; align-items: stretch; }
+  .service-actions .service-fleet-link { justify-content: center; flex-basis: auto; }
+}

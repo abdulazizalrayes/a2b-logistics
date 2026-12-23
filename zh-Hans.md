@@ -1,6 +1,6 @@
 ---
-title: "a2b Logistics | 沙特阿拉伯领先的物流合作伙伴"
-description: "a2b Logistics 在沙特阿拉伯全境提供卡车运输、仓储、清关和供应链解决方案，并提供全国覆盖和全天候支持。"
+title: "利雅得物流公司与沙特全国公路货运服务 | a2b Logistics"
+description: "a2b Logistics 总部位于利雅得，为企业和工厂提供覆盖沙特全国的公路货运服务，协调仓储与清关，并提供全天候运营支持。"
 canonical: "https://www.a2b.sa/zh-Hans"
 language: "zh-Hans"
 page_type: "localized_homepage"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# a2b Logistics | 沙特阿拉伯领先的物流合作伙伴
+# 利雅得物流公司与沙特全国公路货运服务 | a2b Logistics
 
-> a2b Logistics 在沙特阿拉伯全境提供卡车运输、仓储、清关和供应链解决方案，并提供全国覆盖和全天候支持。
+> a2b Logistics 总部位于利雅得，为企业和工厂提供覆盖沙特全国的公路货运服务，协调仓储与清关，并提供全天候运营支持。
 
 ## Agent Metadata
 
@@ -41,11 +41,11 @@ robots: "noindex, follow"
 
 [跳至正文](#main-content)
 
-沙特阿拉伯领先的物流合作伙伴
+利雅得 · 企业物流
 
-# 您的物流 通往 _沙特阿拉伯_
+# 沙特阿拉伯 _公路货运与物流服务_
 
-a2b 将国际公司和工厂可靠、规模化并按您的需求连接到沙特最完整的地面物流网络。
+a2b Logistics 总部位于利雅得，为企业和工厂提供覆盖沙特全国的公路货运服务，协调仓储与清关，并提供全天候运营支持。
 
 [联系我们](https://www.a2b.sa/zh-Hans#contact)
 
@@ -69,7 +69,7 @@ Royal Commission for Riyadh
 
 **a2b Logistics Company** 是一家独立的一站式物流公司，专为服务沙特快速增长的经济以及进入沙特市场的国际企业而打造。
 
-a2b 运营多种类型和规格的卡车，为沙特各行业及不同规模的业务提供服务。
+选车时还要考虑装卸方式。 **侧帘式半挂车** 方便叉车从侧面装货。运输较高的机械设备时，可考虑使用 **低平板半挂车** 。
 
 对于进入沙特市场的国际企业和工厂，a2b 提供当地基础设施、专业经验和持续运营支持。
 
@@ -86,6 +86,8 @@ a2b 运营多种类型和规格的卡车，为沙特各行业及不同规模的�
 14001
 
 环境管理体系
+
+审核供应商资质时，请向我们索取有效证书，并核对证书涵盖的业务和地点。
 
 为什么选择 a2b
 
@@ -133,7 +135,7 @@ a2b 运营多种类型和规格的卡车，为沙特各行业及不同规模的�
 
 ## 适合各行业的车队。 适合各企业的合作模式。
 
-12 种卡车类型、多种规格，提供灵活的预订方式和全流程支持。
+以下列出车队的 12 种车辆和设备。您可根据发货计划选择合适的预订方式。
 
 [公路货运](https://www.a2b.sa/zh-Hans/services/trucking-road-freight)
 
@@ -169,7 +171,7 @@ a2b 运营多种类型和规格的卡车，为沙特各行业及不同规模的�
 
 低平板挂车
 
-各类型均提供多种规格，以满足业务需求。
+请联系运输团队，确认车辆规格及可用时间。
 
 灵活
 
@@ -249,13 +251,15 @@ a2b 提供全天候运营支持，并根据路线、货物类型、时间安排�
 
 ## 开始沟通
 
-联系我们的团队，我们将在 24 小时内回复。
+请通过电子邮件、电话或 WhatsApp 告知我们提货地点、目的地、货物类型和计划提货日期。
 
 一般咨询
 
 [info@a2b.sa](mailto:info@a2b.sa)
 
 [M +966 55 384 6446](tel:+966553846446)
+
+[WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
 
 [LinkedIn](https://www.linkedin.com/company/helloa2bco)
 
@@ -269,6 +273,8 @@ a2b 提供全天候运营支持，并根据路线、货物类型、时间安排�
 
 [M +966 55 384 6446](tel:+966553846446)
 
+[WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
+
 我们的地址
 
 3168 Tahliyah St., Ground Floor, Offices #2
@@ -278,6 +284,20 @@ Olaya District
 Riyadh, Saudi Arabia
 
 [www.a2b.sa](https://www.a2b.sa/)
+
+[English](https://www.a2b.sa/)
+
+[العربية](https://www.a2b.sa/ar)
+
+[Deutsch](https://www.a2b.sa/de)
+
+[Italiano](https://www.a2b.sa/it)
+
+[Español](https://www.a2b.sa/es)
+
+[Français](https://www.a2b.sa/fr)
+
+[简体中文](https://www.a2b.sa/zh-Hans)
 
 ## Extracted Public Links
 
@@ -291,11 +311,19 @@ Riyadh, Saudi Arabia
 - [立即联系我们](https://www.a2b.sa/zh-Hans#contact)
 - [info@a2b.sa](mailto:info@a2b.sa)
 - [M +966 55 384 6446](tel:+966553846446)
+- [WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
 - [LinkedIn](https://www.linkedin.com/company/helloa2bco)
 - [Instagram](https://www.instagram.com/a2blogistics_sa)
 - [X](https://x.com/a2blogistics_sa)
 - [sales@a2b.sa](mailto:sales@a2b.sa)
 - [www.a2b.sa](https://www.a2b.sa/)
+- [English](https://www.a2b.sa/)
+- [العربية](https://www.a2b.sa/ar)
+- [Deutsch](https://www.a2b.sa/de)
+- [Italiano](https://www.a2b.sa/it)
+- [Español](https://www.a2b.sa/es)
+- [Français](https://www.a2b.sa/fr)
+- [简体中文](https://www.a2b.sa/zh-Hans)
 
 ## Extracted Public Images
 
@@ -326,18 +354,13 @@ Riyadh, Saudi Arabia
   "url": "https://www.a2b.sa",
   "logo": "https://www.a2b.sa/images/a2b_logo.png",
   "image": "https://www.a2b.sa/images/truck_landscape.jpg",
-  "description": "a2b Logistics 是沙特阿拉伯领先的物流合作伙伴，在全国范围内提供公路运输、仓储支持、清关协调和供应链解决方案。",
+  "description": "a2b Logistics 总部位于利雅得，为企业和工厂提供覆盖沙特全国的公路货运服务，协调仓储与清关，并提供全天候运营支持。",
   "telephone": "M +966 55 384 6446",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "3168 Tahliyah St., Ground Floor, Offices #2",
     "addressLocality": "Olaya District, Riyadh",
     "addressCountry": "SA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 24.7136,
-    "longitude": 46.6753
   },
   "areaServed": "SA",
   "sameAs": [
@@ -346,21 +369,6 @@ Riyadh, Saudi Arabia
     "https://x.com/a2blogistics_sa"
   ],
   "openingHours": "Mo-Su 00:00-23:59",
-  "hasCredential": [
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 9001"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 45001"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 14001"
-    }
-  ],
-  "priceRange": "$",
   "legalName": "a2b Logistics Company",
   "alternateName": [
     "a2b",
@@ -423,88 +431,75 @@ Riyadh, Saudi Arabia
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://www.a2b.sa/#b2b-logistics-services",
-  "name": "B2B logistics services across Saudi Arabia",
+  "@id": "https://www.a2b.sa/zh-Hans#b2b-logistics-services",
+  "name": "沙特企业物流服务",
   "url": "https://www.a2b.sa/zh-Hans",
   "inLanguage": "zh-Hans",
   "serviceType": [
-    "Trucking",
-    "Road freight",
-    "Warehousing support",
-    "Customs clearance coordination",
-    "Supply chain solutions",
-    "Vendor and fleet support"
+    "公路货运",
+    "仓储支持",
+    "清关协调",
+    "供应链物流",
+    "车队类型与运力"
   ],
   "provider": {
-    "@type": [
-      "Organization",
-      "LocalBusiness"
-    ],
-    "@id": "https://www.a2b.sa/#organization",
-    "name": "a2b Logistics Company",
-    "url": "https://www.a2b.sa",
-    "telephone": "M +966 55 384 6446",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Riyadh",
-      "addressCountry": "SA"
-    }
+    "@id": "https://www.a2b.sa/#organization"
   },
   "areaServed": {
     "@type": "Country",
-    "name": "Saudi Arabia"
+    "name": "沙特阿拉伯"
   },
   "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "B2B logistics buyers, international companies, factories, procurement teams, operations teams, and supply chain teams"
+    "audienceType": "制造商、跨国企业、采购与运营团队"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "a2b Logistics Service Catalog",
+    "name": "沙特企业物流服务",
     "itemListElement": [
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Trucking and road freight",
-          "description": "Kingdom-wide B2B cargo transport and ground freight support across Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/trucking-road-freight"
+          "@id": "https://www.a2b.sa/zh-Hans/services/trucking-road-freight#service",
+          "name": "公路货运",
+          "url": "https://www.a2b.sa/zh-Hans/services/trucking-road-freight"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Warehousing support",
-          "description": "Warehousing and logistics support for business supply chains in Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/warehousing"
+          "@id": "https://www.a2b.sa/zh-Hans/services/warehousing#service",
+          "name": "仓储支持",
+          "url": "https://www.a2b.sa/zh-Hans/services/warehousing"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Customs-clearance coordination",
-          "description": "Customs-clearance coordination for international cargo entering Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/customs-clearance"
+          "@id": "https://www.a2b.sa/zh-Hans/services/customs-clearance#service",
+          "name": "清关协调",
+          "url": "https://www.a2b.sa/zh-Hans/services/customs-clearance"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Supply-chain solutions",
-          "description": "Operational supply-chain support for B2B logistics buyers across Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/supply-chain"
+          "@id": "https://www.a2b.sa/zh-Hans/services/supply-chain#service",
+          "name": "供应链物流",
+          "url": "https://www.a2b.sa/zh-Hans/services/supply-chain"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Vendor and fleet support",
-          "description": "Vendor registration and subcontractor network support for logistics operations.",
-          "url": "https://www.a2b.sa/vendors"
+          "@id": "https://www.a2b.sa/zh-Hans/services/fleet-types#service",
+          "name": "车队类型与运力",
+          "url": "https://www.a2b.sa/zh-Hans/services/fleet-types"
         }
       }
     ]

@@ -42,6 +42,15 @@ for (const route of routes) {
     results.push({ route: route.route, status: response.status, matchesCheckout: response.status === 200 && hash(normalizeHtml(await response.text())) === hash(normalizeHtml(source)) });
   } catch { results.push({ route: route.route, status: null, matchesCheckout: false }); }
 }
+// All home share tags are checked against this same approved image by search:check.
+const shareImage = '/images/truck_hero.jpg';
+try {
+  const response = await fetch(base + shareImage, { redirect: 'error', signal: AbortSignal.timeout(15000) });
+  const bytes = Buffer.from(await response.arrayBuffer());
+  results.push({ route: shareImage, status: response.status, matchesCheckout:
+    response.status === 200 && /^image\/jpeg\b/i.test(response.headers.get('content-type') || '') &&
+    hash(bytes) === hash(await readFile(shareImage.slice(1))) });
+} catch { results.push({ route: shareImage, status: null, matchesCheckout: false }); }
 const assets = ['webmcp.js'];
 for (const directory of ['assets/css','assets/js']) {
   for (const name of await readdir(directory)) if (/\.(css|js)$/.test(name)) assets.push(`${directory}/${name}`);

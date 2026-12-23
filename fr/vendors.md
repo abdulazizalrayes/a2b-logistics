@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/vendors
 - ar: https://www.a2b.sa/ar/vendors
+- ar-SA: https://www.a2b.sa/ar/vendors
 - de: https://www.a2b.sa/de/vendors
 - it: https://www.a2b.sa/it/vendors
 - es: https://www.a2b.sa/es/vendors
@@ -50,6 +51,30 @@ Soumettez les informations de votre entreprise ci-dessous. Notre équipe achats 
 
 Votre messagerie devrait ouvrir un brouillon. Vérifiez-le et envoyez-le depuis votre messagerie : le site n’a pas transmis votre demande. Si aucun brouillon ne s’ouvre, écrivez directement à info@a2b.sa. Pour une candidature, joignez votre CV manuellement.
 
+[English](https://www.a2b.sa/vendors)
+
+[العربية](https://www.a2b.sa/ar/vendors)
+
+[Deutsch](https://www.a2b.sa/de/vendors)
+
+[Italiano](https://www.a2b.sa/it/vendors)
+
+[Español](https://www.a2b.sa/es/vendors)
+
+[Français](https://www.a2b.sa/fr/vendors)
+
+[简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/vendors)
+- [العربية](https://www.a2b.sa/ar/vendors)
+- [Deutsch](https://www.a2b.sa/de/vendors)
+- [Italiano](https://www.a2b.sa/it/vendors)
+- [Español](https://www.a2b.sa/es/vendors)
+- [Français](https://www.a2b.sa/fr/vendors)
+- [简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Votre messagerie devrait ouvrir un brouillon. Vérifiez-le et envoyez-le depuis 
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Vendor Registration  -  a2b Logistics",
-  "url": "https://www.a2b.sa/vendors",
-  "description": "Register as a vendor or subcontractor with a2b Logistics Company. Join our network of trusted partners operating across Saudi Arabia.",
+  "inLanguage": "fr",
+  "name": "Inscription fournisseur | a2b Logistics",
+  "url": "https://www.a2b.sa/fr/vendors",
+  "description": "Inscrivez-vous comme fournisseur ou sous-traitant auprès de a2b Logistics et rejoignez notre réseau de partenaires en Arabie saoudite.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ Votre messagerie devrait ouvrir un brouillon. Vérifiez-le et envoyez-le depuis 
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "Accueil",
+        "item": "https://www.a2b.sa/fr"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Vendor Registration",
-        "item": "https://www.a2b.sa/vendors"
+        "name": "Inscription fournisseur",
+        "item": "https://www.a2b.sa/fr/vendors"
       }
     ]
   },

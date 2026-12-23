@@ -96,21 +96,24 @@ export default function middleware(request) {
   if (/^\/(?:docs|reports|screenshots|scripts)(?:\/|$)/i.test(url.pathname) || /^\/(?:CLAUDE|AGENTS)\.md$/i.test(url.pathname)) {
     return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
   }
-  const languageRoutes = {
-    ar: '/ar',
-    de: '/de',
-    it: '/it',
-    es: '/es',
-    fr: '/fr',
-    'zh-Hans': '/zh-Hans',
-    en: '/',
-  };
-
-  const legacyLanguage = url.searchParams.get('lang');
-  if (Object.prototype.hasOwnProperty.call(languageRoutes, legacyLanguage)) {
-    url.pathname = languageRoutes[legacyLanguage];
-    url.search = '';
-    return Response.redirect(url, 308);
+  // Only translate public, localized pages. Never reinterpret APIs, legal pages
+  // or unknown paths as a request for a language homepage.
+  const lang = url.searchParams.get('lang');
+  if ((request.method === 'GET' || request.method === 'HEAD') &&
+      ['en', 'ar', 'de', 'it', 'es', 'fr', 'zh-Hans'].includes(lang)) {
+    const path = routePath(url.pathname);
+    const suffix = path.replace(/^\/(?:ar|de|it|es|fr|zh-Hans)(?=\/|$)/, '');
+    const target = ((lang === 'en' ? '' : '/' + lang) + (suffix === '/' ? '' : suffix)) || '/';
+    const arabic = '/ar' + (suffix === '/' ? '' : suffix);
+    if (MARKDOWN_ROUTES[path] && MARKDOWN_ROUTES[arabic] && MARKDOWN_ROUTES[target]) {
+      url.pathname = target;
+      for (const key of [...url.searchParams.keys()]) {
+        if (!/^(?:utm_(?:source|medium|campaign|term|content|id|source_platform|creative_format|marketing_tactic)|gclid|gbraid|wbraid|msclkid|fbclid)$/i.test(key)) {
+          url.searchParams.delete(key);
+        }
+      }
+      return Response.redirect(url, 308);
+    }
   }
 
   const sidecarRoute = markdownSidecarRoute(url.pathname);

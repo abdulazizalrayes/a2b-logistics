@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/agent-concierge.schema.json",
   "name": "a2b Agent Concierge",
   "company": "a2b Logistics Company",
   "version": "1.1.0",

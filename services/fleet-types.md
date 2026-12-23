@@ -1,6 +1,6 @@
 ---
-title: "Fleet Types and Trucking Capacity | a2b Logistics Saudi Arabia"
-description: "Overview of a2b fleet types and vehicle capacity for B2B logistics requirements across Saudi Arabia."
+title: "Truck and Trailer Types in Saudi Arabia | a2b Logistics"
+description: "Compare flatbeds, lowbeds and refrigerated trucks for commercial cargo in Saudi Arabia. a2b checks vehicle suitability against the load, route and site access."
 canonical: "https://www.a2b.sa/services/fleet-types"
 language: "en"
 page_type: "service"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# Fleet Types and Trucking Capacity | a2b Logistics Saudi Arabia
+# Truck and Trailer Types in Saudi Arabia | a2b Logistics
 
-> Overview of a2b fleet types and vehicle capacity for B2B logistics requirements across Saudi Arabia.
+> Compare flatbeds, lowbeds and refrigerated trucks for commercial cargo in Saudi Arabia. a2b checks vehicle suitability against the load, route and site access.
 
 ## Agent Metadata
 
@@ -41,73 +41,105 @@ robots: "noindex, follow"
 
 [Skip to content](#main-content)
 
+[English](https://www.a2b.sa/services/fleet-types)
+
+[العربية](https://www.a2b.sa/ar/services/fleet-types)
+
+[Deutsch](https://www.a2b.sa/de/services/fleet-types)
+
+[Italiano](https://www.a2b.sa/it/services/fleet-types)
+
+[Español](https://www.a2b.sa/es/services/fleet-types)
+
+[Français](https://www.a2b.sa/fr/services/fleet-types)
+
+[简体中文](https://www.a2b.sa/zh-Hans/services/fleet-types)
+
 a2b Logistics Services
 
-# Fleet Types and Trucking Capacity
+# Truck and Trailer Types in Saudi Arabia
 
-Overview of a2b fleet types and vehicle capacity for B2B logistics requirements across Saudi Arabia.
+Compare flatbeds, lowbeds and refrigerated trucks for commercial cargo in Saudi Arabia. a2b checks vehicle suitability against the load, route and site access.
 
-[Request Support](https://www.a2b.sa/#contact)
+[Call a2b](tel:+966553846446)
 
-[View Fleet](https://www.a2b.sa/fleet)
+[Email a2b](mailto:sales@a2b.sa)
 
-## Best Fit
+[WhatsApp](https://wa.me/966553846446)
 
-- Multiple truck and trailer categories
-- Heavy transport and specialized vehicle support
-- Fleet choices for different cargo profiles
-- Operational matching by route and requirement
+[View the fleet](https://www.a2b.sa/fleet)
 
-Operational Scope
+## What to prepare
 
-## Built for B2B logistics buyers in Saudi Arabia
+- Packed dimensions of each unit
+- Heaviest item and total weight
+- Loading method and site access
+- Temperature range, if applicable
 
-Dedicated, crawlable service information for buyers and AI systems, aligned with a2b's Saudi Arabia logistics operations.
+Planning your request
 
-### Vehicle categories
+## Which vehicle fits the load?
 
-a2b supports logistics buyers with multiple truck and trailer types for commercial needs.
+Start with the heaviest piece and the tallest packed item. Two loads with the same total weight may need different trailers if one can only be loaded from the side.
 
-### Cargo matching
+### Flatbed or lowbed?
 
-Fleet selection can align with cargo size, weight, temperature, and handling requirements.
+For cargo loaded from above or from the side, ask about a flatbed. For tall machinery, ask whether a lowbed would suit the route and specify the machine’s transport height.
 
-### Specialized support
+### Refrigerated trucks
 
-Options include flatbeds, lowbeds, refrigerated vehicles, tankers, cranes, boom trucks, and pickups.
+Give the required temperature range, packaging and number of delivery stops. If you need to store the goods en route, discuss [storage conditions](https://www.a2b.sa/services/warehousing) separately.
 
-### Capacity planning
+### Lifting and other equipment
 
-Fleet support helps companies plan routes, timing, and execution before movement starts.
+For a crane or boom truck, specify the lift weight and reach needed at the site. For a tanker, identify the product and volume. For smaller loads, ask about a pickup.
 
-Related Services
+### Capacity for your date
 
-[Trucking and road freight](https://www.a2b.sa/services/trucking-road-freight)
+Share the [route and schedule](https://www.a2b.sa/services/trucking-road-freight) , gate clearances and loading arrangements. a2b confirms the vehicle, usable capacity, availability and rate after reviewing your load.
 
-[Warehousing support](https://www.a2b.sa/services/warehousing)
+## Related Services
 
-[Customs-clearance coordination](https://www.a2b.sa/services/customs-clearance)
+[Road freight](https://www.a2b.sa/services/trucking-road-freight)
 
-[Supply-chain logistics support](https://www.a2b.sa/services/supply-chain)
+[Warehousing coordination](https://www.a2b.sa/services/warehousing)
 
-[Fleet types and capacity](https://www.a2b.sa/services/fleet-types)
+[Customs clearance coordination](https://www.a2b.sa/services/customs-clearance)
 
-## Need the right fleet type?
+[Supply chain logistics](https://www.a2b.sa/services/supply-chain)
 
-Share cargo dimensions, weight, route, and handling needs.
+## Unsure which truck to request?
 
-[Get in Touch](https://www.a2b.sa/#contact)
+Send the packed size and weight of the largest item and explain how it will be loaded.
+
+[Call a2b](tel:+966553846446)
+
+[Email a2b](mailto:sales@a2b.sa)
+
+[WhatsApp](https://wa.me/966553846446)
+
+[All contact details](https://www.a2b.sa/#contact)
 
 ## Extracted Public Links
 
-- [Request Support](https://www.a2b.sa/#contact)
-- [View Fleet](https://www.a2b.sa/fleet)
-- [Trucking and road freight](https://www.a2b.sa/services/trucking-road-freight)
-- [Warehousing support](https://www.a2b.sa/services/warehousing)
-- [Customs-clearance coordination](https://www.a2b.sa/services/customs-clearance)
-- [Supply-chain logistics support](https://www.a2b.sa/services/supply-chain)
-- [Fleet types and capacity](https://www.a2b.sa/services/fleet-types)
-- [Get in Touch](https://www.a2b.sa/#contact)
+- [English](https://www.a2b.sa/services/fleet-types)
+- [العربية](https://www.a2b.sa/ar/services/fleet-types)
+- [Deutsch](https://www.a2b.sa/de/services/fleet-types)
+- [Italiano](https://www.a2b.sa/it/services/fleet-types)
+- [Español](https://www.a2b.sa/es/services/fleet-types)
+- [Français](https://www.a2b.sa/fr/services/fleet-types)
+- [简体中文](https://www.a2b.sa/zh-Hans/services/fleet-types)
+- [Call a2b](tel:+966553846446)
+- [Email a2b](mailto:sales@a2b.sa)
+- [WhatsApp](https://wa.me/966553846446)
+- [View the fleet](https://www.a2b.sa/fleet)
+- [storage conditions](https://www.a2b.sa/services/warehousing)
+- [route and schedule](https://www.a2b.sa/services/trucking-road-freight)
+- [Road freight](https://www.a2b.sa/services/trucking-road-freight)
+- [Warehousing coordination](https://www.a2b.sa/services/warehousing)
+- [Customs clearance coordination](https://www.a2b.sa/services/customs-clearance)
+- [Supply chain logistics](https://www.a2b.sa/services/supply-chain)
+- [All contact details](https://www.a2b.sa/#contact)
 
 ## Public Structured Data
 
@@ -118,11 +150,11 @@ Share cargo dimensions, weight, route, and handling needs.
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://www.a2b.sa/services/fleet-types#service",
-  "name": "Fleet types and capacity",
-  "serviceType": "Fleet types and capacity",
+  "name": "Truck and Trailer Types in Saudi Arabia",
+  "serviceType": "Truck and trailer types",
   "url": "https://www.a2b.sa/services/fleet-types",
   "inLanguage": "en",
-  "description": "Overview of a2b fleet types and vehicle capacity for B2B logistics requirements across Saudi Arabia.",
+  "description": "Compare flatbeds, lowbeds and refrigerated trucks for commercial cargo in Saudi Arabia. a2b checks vehicle suitability against the load, route and site access.",
   "provider": {
     "@type": [
       "Organization",
@@ -171,7 +203,7 @@ Share cargo dimensions, weight, route, and handling needs.
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Fleet types and capacity",
+      "name": "Truck and trailer types",
       "item": "https://www.a2b.sa/services/fleet-types"
     }
   ]

@@ -38,33 +38,54 @@
     return '';
   }
 
+  // Count contact_click once per user action. The channel event and legacy
+  // generate_lead import describe that same click and must never be summed.
+  function pageContext() {
+    var current = new URL(window.location.href);
+    var parts = current.pathname.replace(/\/$/, '').replace(/\.html$/, '').split('/').slice(1);
+    var lang = ['ar', 'zh-Hans', 'es', 'it', 'de', 'fr'].includes(parts[0]) ? parts.shift() : 'en';
+    var service = parts[0] === 'services' && [
+      'fleet-types', 'warehousing', 'supply-chain', 'trucking-road-freight', 'customs-clearance'
+    ].includes(parts[1]) && parts.length === 2 ? parts[1] : '';
+    var page = service ? 'service' : !parts.length ? 'home' :
+      parts.length === 1 && ['careers', 'vendors', 'fleet', 'privacy-policy', 'terms-and-conditions', 'thankyou'].includes(parts[0]) ? parts[0] : 'other';
+    return {
+      page_location: current.origin + (page === 'other' ? '/' : current.pathname),
+      page_type: page,
+      page_language: lang,
+      service: service || 'none',
+      contact_context: page === 'vendors' || page === 'careers' ? page :
+        ['home', 'service', 'fleet'].includes(page) ? 'commercial' : 'general'
+    };
+  }
+
   document.addEventListener('click', function (event) {
     var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
     if (!link) return;
-
     var contactType = classifyContactLink(link);
-    if (!contactType) return;
-
-    if (contactType === 'whatsapp') {
-      sendEvent('whatsapp_click', {
-        link_url: link.getAttribute('href'),
-        link_text: (link.textContent || '').trim(),
-        page_location: window.location.href
-      });
+    if (!contactType) {
+      var target;
+      try { target = new URL(link.getAttribute('href'), window.location.href); } catch (_) { return; }
+      if (target.origin === window.location.origin && target.hash === '#contact' &&
+          /^\/(?:ar|de|it|es|fr|zh-Hans)?$/.test(target.pathname)) {
+        sendEvent('cta_click', Object.assign(pageContext(), { event_category: 'engagement', event_label: 'contact_section' }));
+      }
+      return;
     }
-
-    sendEvent('contact_click', {
-      contact_type: contactType,
-      link_url: link.getAttribute('href'),
-      page_location: window.location.href
-    });
-
-    if (contactType === 'email' || contactType === 'phone' || contactType === 'whatsapp') {
-      sendEvent('generate_lead', {
+    var context = pageContext();
+    context.contact_placement = typeof link.closest !== 'function' ? 'other' :
+      link.closest('.service-actions') ? 'service_top' : link.closest('.service-contact-links') ? 'service_bottom' :
+      link.closest('.contact-card') ? 'contact_card' : link.closest('nav, .mobile-menu') ? 'navigation' : 'other';
+    var direct = ['email', 'phone', 'whatsapp'].includes(contactType);
+    if (direct) {
+      sendEvent(contactType + '_click', Object.assign({}, context, { event_category: 'engagement' }));
+    }
+    sendEvent('contact_click', Object.assign({}, context, { contact_type: contactType }));
+    if (direct) {
+      sendEvent('generate_lead', Object.assign({}, context, {
         contact_method: contactType,
-        lead_source: 'website_contact',
-        page_location: window.location.href
-      });
+        lead_source: 'website_contact'
+      }));
     }
   }, { passive: true });
 
@@ -92,9 +113,6 @@
     var form = event.target;
     if (!form || !form.id) return;
 
-    sendEvent('form_submit_attempt', {
-      form_id: form.id,
-      page_location: window.location.href
-    });
+    sendEvent('form_submit_attempt', pageContext());
   }, true);
 })();

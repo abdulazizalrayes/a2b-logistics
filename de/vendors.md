@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/vendors
 - ar: https://www.a2b.sa/ar/vendors
+- ar-SA: https://www.a2b.sa/ar/vendors
 - de: https://www.a2b.sa/de/vendors
 - it: https://www.a2b.sa/it/vendors
 - es: https://www.a2b.sa/es/vendors
@@ -50,6 +51,30 @@ Tragen Sie unten Ihre Unternehmensdaten ein. Unser Einkaufsteam prüft Ihre Anga
 
 Ihr E-Mail-Programm sollte einen Entwurf öffnen. Prüfen und senden Sie ihn dort; diese Website hat Ihre Bewerbung nicht übermittelt. Öffnet sich kein Entwurf, schreiben Sie direkt an info@a2b.sa. Fügen Sie bei Bewerbungen Ihren Lebenslauf manuell hinzu.
 
+[English](https://www.a2b.sa/vendors)
+
+[العربية](https://www.a2b.sa/ar/vendors)
+
+[Deutsch](https://www.a2b.sa/de/vendors)
+
+[Italiano](https://www.a2b.sa/it/vendors)
+
+[Español](https://www.a2b.sa/es/vendors)
+
+[Français](https://www.a2b.sa/fr/vendors)
+
+[简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/vendors)
+- [العربية](https://www.a2b.sa/ar/vendors)
+- [Deutsch](https://www.a2b.sa/de/vendors)
+- [Italiano](https://www.a2b.sa/it/vendors)
+- [Español](https://www.a2b.sa/es/vendors)
+- [Français](https://www.a2b.sa/fr/vendors)
+- [简体中文](https://www.a2b.sa/zh-Hans/vendors)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Ihr E-Mail-Programm sollte einen Entwurf öffnen. Prüfen und senden Sie ihn dor
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Vendor Registration  -  a2b Logistics",
-  "url": "https://www.a2b.sa/vendors",
-  "description": "Register as a vendor or subcontractor with a2b Logistics Company. Join our network of trusted partners operating across Saudi Arabia.",
+  "inLanguage": "de",
+  "name": "Lieferantenregistrierung | a2b Logistics",
+  "url": "https://www.a2b.sa/de/vendors",
+  "description": "Registrieren Sie sich als Lieferant oder Subunternehmer bei a2b Logistics und werden Sie Teil unseres Partnernetzwerks in Saudi-Arabien.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ Ihr E-Mail-Programm sollte einen Entwurf öffnen. Prüfen und senden Sie ihn dor
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "Startseite",
+        "item": "https://www.a2b.sa/de"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Vendor Registration",
-        "item": "https://www.a2b.sa/vendors"
+        "name": "Lieferantenregistrierung",
+        "item": "https://www.a2b.sa/de/vendors"
       }
     ]
   },

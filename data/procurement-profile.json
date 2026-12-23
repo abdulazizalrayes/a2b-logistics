@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/procurement-profile.schema.json",
   "company": "a2b Logistics Company",
   "entity": "a2b Logistics",
   "purpose": "Machine-readable procurement profile for B2B logistics buyers and procurement agents.",

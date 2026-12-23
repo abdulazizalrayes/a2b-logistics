@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/careers
 - ar: https://www.a2b.sa/ar/careers
+- ar-SA: https://www.a2b.sa/ar/careers
 - de: https://www.a2b.sa/de/careers
 - it: https://www.a2b.sa/it/careers
 - es: https://www.a2b.sa/es/careers
@@ -50,6 +51,30 @@ a2b 正在快速发展。我们正在寻找有动力的专业人才，共同参�
 
 您的邮件应用应打开一封草稿。请核对后在邮件应用中点击发送；本网站尚未提交您的申请。如果草稿未打开，请直接发送邮件至 info@a2b.sa。求职申请请手动附上简历。
 
+[English](https://www.a2b.sa/careers)
+
+[العربية](https://www.a2b.sa/ar/careers)
+
+[Deutsch](https://www.a2b.sa/de/careers)
+
+[Italiano](https://www.a2b.sa/it/careers)
+
+[Español](https://www.a2b.sa/es/careers)
+
+[Français](https://www.a2b.sa/fr/careers)
+
+[简体中文](https://www.a2b.sa/zh-Hans/careers)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/careers)
+- [العربية](https://www.a2b.sa/ar/careers)
+- [Deutsch](https://www.a2b.sa/de/careers)
+- [Italiano](https://www.a2b.sa/it/careers)
+- [Español](https://www.a2b.sa/es/careers)
+- [Français](https://www.a2b.sa/fr/careers)
+- [简体中文](https://www.a2b.sa/zh-Hans/careers)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ a2b 正在快速发展。我们正在寻找有动力的专业人才，共同参�
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Careers at a2b Logistics",
-  "url": "https://www.a2b.sa/careers",
-  "description": "Join the a2b Logistics team. Explore career opportunities in logistics, operations, and supply chain across Saudi Arabia.",
+  "inLanguage": "zh-Hans",
+  "name": "a2b Logistics 招聘 | 加入沙特物流团队",
+  "url": "https://www.a2b.sa/zh-Hans/careers",
+  "description": "加入沙特阿拉伯 a2b Logistics 团队，申请物流、运营、车队管理和供应链岗位。",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -72,14 +98,14 @@ a2b 正在快速发展。我们正在寻找有动力的专业人才，共同参�
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
-        "item": "https://www.a2b.sa"
+        "name": "首页",
+        "item": "https://www.a2b.sa/zh-Hans"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Careers",
-        "item": "https://www.a2b.sa/careers"
+        "name": "a2b Logistics 招聘",
+        "item": "https://www.a2b.sa/zh-Hans/careers"
       }
     ]
   },

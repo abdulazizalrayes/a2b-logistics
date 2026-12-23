@@ -29,6 +29,7 @@ robots: "noindex, follow"
 
 - en: https://www.a2b.sa/careers
 - ar: https://www.a2b.sa/ar/careers
+- ar-SA: https://www.a2b.sa/ar/careers
 - de: https://www.a2b.sa/de/careers
 - it: https://www.a2b.sa/it/careers
 - es: https://www.a2b.sa/es/careers
@@ -50,6 +51,30 @@ Send us your details and CV. Our team will review your application and be in tou
 
 Your email app should open a draft. Review it and press Send there; this website has not submitted your application. If no draft opens, email info@a2b.sa directly. For careers, attach your CV manually.
 
+[English](https://www.a2b.sa/careers)
+
+[العربية](https://www.a2b.sa/ar/careers)
+
+[Deutsch](https://www.a2b.sa/de/careers)
+
+[Italiano](https://www.a2b.sa/it/careers)
+
+[Español](https://www.a2b.sa/es/careers)
+
+[Français](https://www.a2b.sa/fr/careers)
+
+[简体中文](https://www.a2b.sa/zh-Hans/careers)
+
+## Extracted Public Links
+
+- [English](https://www.a2b.sa/careers)
+- [العربية](https://www.a2b.sa/ar/careers)
+- [Deutsch](https://www.a2b.sa/de/careers)
+- [Italiano](https://www.a2b.sa/it/careers)
+- [Español](https://www.a2b.sa/es/careers)
+- [Français](https://www.a2b.sa/fr/careers)
+- [简体中文](https://www.a2b.sa/zh-Hans/careers)
+
 ## Public Structured Data
 
 ### JSON-LD 1
@@ -58,9 +83,10 @@ Your email app should open a draft. Review it and press Send there; this website
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Careers at a2b Logistics",
+  "inLanguage": "en",
+  "name": "Careers at a2b Logistics | Join Saudi Arabia's Premier Logistics Company",
   "url": "https://www.a2b.sa/careers",
-  "description": "Join the a2b Logistics team. Explore career opportunities in logistics, operations, and supply chain across Saudi Arabia.",
+  "description": "Join the a2b Logistics team in Saudi Arabia. We're hiring for logistics, operations, fleet management, and supply chain roles. Apply today and build your career in KSA.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
@@ -73,12 +99,12 @@ Your email app should open a draft. Review it and press Send there; this website
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Careers",
+        "name": "Careers at a2b Logistics",
         "item": "https://www.a2b.sa/careers"
       }
     ]

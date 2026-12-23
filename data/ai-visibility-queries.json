@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/ai-visibility-queries.schema.json",
   "company": "a2b Logistics",
   "purpose": "Benchmark query set for monthly AI/search visibility and answer-share reviews.",
   "cadence": "monthly",

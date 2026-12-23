@@ -490,7 +490,9 @@
 
   function languageUrl(code, hash) {
     var params = new URLSearchParams(window.location.search);
-    params.delete('lang');
+    Array.from(params.keys()).forEach(function (key) {
+      if (!/^(?:utm_(?:source|medium|campaign|term|content|id|source_platform|creative_format|marketing_tactic)|gclid|gbraid|wbraid|msclkid|fbclid)$/i.test(key)) params.delete(key);
+    });
     var query = params.toString();
     var safeHash = /^#[A-Za-z0-9][A-Za-z0-9_.:-]*$/.test(hash || '') ? hash : '';
     var relative = localizedPath(code, pathKey()) + (query ? '?' + query : '') + safeHash;
@@ -535,6 +537,7 @@
   }
 
   function updateAlternateLinks(lang) {
+    if (document.documentElement.getAttribute('data-static-i18n') === 'true') return;
     var canonicalPath = pathKey();
     if (!['/', '/fleet', '/careers', '/vendors'].includes(canonicalPath)) return;
     var head = document.head;
@@ -630,7 +633,7 @@
   function applyLanguage(lang, updateUrl) {
     if (!LANGS.some(function (item) { return item.code === lang; })) lang = 'en';
     var dir = (LANGS.find(function (item) { return item.code === lang; }) || LANGS[0]).dir;
-    document.documentElement.lang = lang;
+    if (document.documentElement.getAttribute('data-static-i18n') !== 'true') document.documentElement.lang = lang;
     document.documentElement.dir = dir;
     document.body.classList.toggle('ar', lang === 'ar');
     document.body.classList.toggle('is-localized', lang !== 'en');
@@ -650,8 +653,9 @@
 
   function init() {
     ensureSelector();
-    var lang = getCurrentLanguage();
-    applyLanguage(lang, Boolean(languageFromUrl()));
+    var isStatic = document.documentElement.getAttribute('data-static-i18n') === 'true';
+    var lang = isStatic ? document.documentElement.getAttribute('data-default-lang') : getCurrentLanguage();
+    applyLanguage(lang, !isStatic && Boolean(languageFromUrl()));
     document.querySelectorAll('#languageSelect, #mobileLanguageSelect').forEach(function (select) {
       select.addEventListener('change', function () {
         var selectedLanguage = LANGUAGE_CODES.includes(select.value) ? select.value : 'en';

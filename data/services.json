@@ -1,5 +1,4 @@
 {
-  "$schema": "https://www.a2b.sa/data/services.schema.json",
   "company": "a2b Logistics",
   "services": [
     {
@@ -130,9 +129,9 @@
         "tanker requirements",
         "crane truck requirements",
         "box truck requirements",
-        "side-lifter trailer requirements",
+        "pickup and light commercial requirements",
         "curtain-sider trailer requirements",
-        "tilt-bed trailer requirements"
+        "extendable trailer requirements"
       ],
       "notFit": [
         "car rental",

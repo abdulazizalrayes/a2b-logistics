@@ -1,6 +1,6 @@
 ---
-title: "أسطول النقل الثقيل والشاحنات والمقطورات | a2b Logistics السعودية"
-description: "تشغل a2b Logistics أكثر من 948 مركبة في السعودية، تشمل السطحات واللوبد والشاحنات المبردة والصهاريج وشاحنات الرافعة، مع تغطية كاملة منذ 1994."
+title: "أسطول الشاحنات والمقطورات للنقل البري في السعودية | a2b Logistics"
+description: "قارن بين تسع فئات من الشاحنات والمقطورات، من الشاحنات المبردة إلى مقطورات اللوبد. تواصل مع فريقنا للتأكد من توفر المركبة للمسار والموعد المطلوبين."
 canonical: "https://www.a2b.sa/ar/fleet"
 language: "ar-SA"
 page_type: "fleet"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# أسطول النقل الثقيل والشاحنات والمقطورات | a2b Logistics السعودية
+# أسطول الشاحنات والمقطورات للنقل البري في السعودية | a2b Logistics
 
-> تشغل a2b Logistics أكثر من 948 مركبة في السعودية، تشمل السطحات واللوبد والشاحنات المبردة والصهاريج وشاحنات الرافعة، مع تغطية كاملة منذ 1994.
+> قارن بين تسع فئات من الشاحنات والمقطورات، من الشاحنات المبردة إلى مقطورات اللوبد. تواصل مع فريقنا للتأكد من توفر المركبة للمسار والموعد المطلوبين.
 
 ## Agent Metadata
 
@@ -43,9 +43,9 @@ robots: "noindex, follow"
 
 الأسطول والقدرات
 
-# أكثر من 948 مركبة. لكل حمولة. في كل مدينة.
+# شاحنات ومقطورات للنقل البري في السعودية
 
-أحد أكبر أساطيل الخدمات اللوجستية الخاصة في السعودية، مجهز للتشغيل، ومتتبع بنظام GPS، ومراقب للوقود في جميع أنحاء المملكة منذ عام 1994.
+نعمل في السعودية منذ عام 1994. يبيّن الرقم أدناه إجمالي حجم الأسطول. تواصل معنا للتأكد من نوع المركبة والسعة المتاحة لمسارك في الموعد المطلوب.
 
 948
 
@@ -65,9 +65,9 @@ robots: "noindex, follow"
 
 أسطولنا
 
-## مجهز لكل نوع من البضائع
+## تسع فئات من الشاحنات والمقطورات
 
-من الشحنات القياسية إلى أحمال المشاريع الضخمة، يغطي أسطولنا جميع المتطلبات عبر شبكة الطرق في السعودية.
+قارن بين [أنواع الشاحنات والمقطورات](https://www.a2b.sa/ar/services/fleet-types) حسب حمولتك. للتخطيط لعملية [النقل البري](https://www.a2b.sa/ar/services/trucking-road-freight) ، حدّد المسار وأبعاد الحمولة ووزنها وتاريخ التحميل.
 
 ### مقطورة سطحة قياسية
 
@@ -133,31 +133,54 @@ robots: "noindex, follow"
 
 تلتزم كل مركبة في أسطول a2b بالمعايير التشغيلية نفسها، مما يمنح العملاء ثقة كاملة في الاعتمادية والوضوح والمساءلة.
 
-#### تتبع GPS
+### تتبع GPS
 
 تتبع GPS لحظي لكل وحدة في الأسطول، مع وضوح كامل للشحنة من الإرسال حتى التسليم.
 
-#### مراقبة الوقود
+### مراقبة الوقود
 
 شرائح وقود مثبتة على مستوى الأسطول لمتابعة الاستهلاك وتقارير الكفاءة ومساءلة السائقين عبر أكثر من 948 مركبة.
 
-#### الصيانة الوقائية
+### الصيانة الوقائية
 
 جداول صيانة منظمة على مستوى الأسطول لتقليل الأعطال وإطالة عمر المركبات والحفاظ على موثوقية الخدمة.
 
-#### سائقون معتمدون
+### سائقون معتمدون
 
 سائقون محترفون ومرخصون ومدربون بمتوسط خبرة يزيد عن 20 عاماً في طرق السعودية وأنظمتها وبيئات المشاريع عالية المتطلبات.
 
 ## هل تحتاج مركبة أو سعة محددة؟
 
-أخبرنا بنوع الشحنة والمسار والجدول الزمني، وسنؤكد التوفر بسرعة.
+اتصل بنا أو راسلنا بالبريد الإلكتروني أو واتساب للتأكد من توفر المركبة المناسبة لحمولتك.
 
-[تواصل معنا](https://www.a2b.sa/ar#contact)
+[تواصل مع فريق النقل](https://www.a2b.sa/ar#contact)
+
+[English](https://www.a2b.sa/fleet)
+
+[العربية](https://www.a2b.sa/ar/fleet)
+
+[Deutsch](https://www.a2b.sa/de/fleet)
+
+[Italiano](https://www.a2b.sa/it/fleet)
+
+[Español](https://www.a2b.sa/es/fleet)
+
+[Français](https://www.a2b.sa/fr/fleet)
+
+[简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Extracted Public Links
 
-- [تواصل معنا](https://www.a2b.sa/ar#contact)
+- [أنواع الشاحنات والمقطورات](https://www.a2b.sa/ar/services/fleet-types)
+- [النقل البري](https://www.a2b.sa/ar/services/trucking-road-freight)
+- [تواصل مع فريق النقل](https://www.a2b.sa/ar#contact)
+- [English](https://www.a2b.sa/fleet)
+- [العربية](https://www.a2b.sa/ar/fleet)
+- [Deutsch](https://www.a2b.sa/de/fleet)
+- [Italiano](https://www.a2b.sa/it/fleet)
+- [Español](https://www.a2b.sa/es/fleet)
+- [Français](https://www.a2b.sa/fr/fleet)
+- [简体中文](https://www.a2b.sa/zh-Hans/fleet)
 
 ## Public Structured Data
 
@@ -167,13 +190,13 @@ robots: "noindex, follow"
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "الأسطول والقدرات",
+  "name": "أسطول الشاحنات والمقطورات للنقل البري في السعودية",
   "url": "https://www.a2b.sa/ar/fleet",
-  "description": "تشغل a2b Logistics أكثر من 948 مركبة في السعودية تشمل السطحات واللوبد والشاحنات المبردة والصهاريج وشاحنات الرافعة وغيرها.",
+  "description": "قارن بين تسع فئات من الشاحنات والمقطورات، من الشاحنات المبردة إلى مقطورات اللوبد. تواصل مع فريقنا للتأكد من توفر المركبة للمسار والموعد المطلوبين.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "a2b Logistics",
-    "url": "https://www.a2b.sa"
+    "url": "https://www.a2b.sa/"
   },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -182,7 +205,7 @@ robots: "noindex, follow"
         "@type": "ListItem",
         "position": 1,
         "name": "الرئيسية",
-        "item": "https://www.a2b.sa"
+        "item": "https://www.a2b.sa/ar"
       },
       {
         "@type": "ListItem",
@@ -201,73 +224,61 @@ robots: "noindex, follow"
       "@type": "PostalAddress",
       "addressLocality": "Riyadh",
       "addressCountry": "SA"
-    }
+    },
+    "@id": "https://www.a2b.sa/#organization"
   },
   "mainEntity": {
     "@type": "ItemList",
-    "name": "أنواع أسطول a2b Logistics",
+    "name": "تسع فئات من الشاحنات والمقطورات",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "شاحنات سطحة"
+        "name": "مقطورة سطحة قياسية"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "مقطورات لوبد"
+        "name": "لوبد / نقل ثقيل"
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "شاحنات مبردة"
+        "name": "مقطورة ستائرية / تاوتلاينر"
       },
       {
         "@type": "ListItem",
         "position": 4,
-        "name": "صهاريج"
+        "name": "شاحنات مبردة"
       },
       {
         "@type": "ListItem",
         "position": 5,
-        "name": "شاحنات رافعة"
+        "name": "صهريج"
       },
       {
         "@type": "ListItem",
         "position": 6,
-        "name": "شاحنات صندوقية"
+        "name": "شاحنة رافعة (HIAB)"
       },
       {
         "@type": "ListItem",
         "position": 7,
-        "name": "مقطورات سايد ليفتر"
+        "name": "شاحنة صندوقية / فان مغلق"
       },
       {
         "@type": "ListItem",
         "position": 8,
-        "name": "شاحنات نقل سيارات"
+        "name": "بيك أب / نقل خفيف"
       },
       {
         "@type": "ListItem",
         "position": 9,
-        "name": "شاحنات سكيب لودر"
-      },
-      {
-        "@type": "ListItem",
-        "position": 10,
-        "name": "صهاريج مياه"
-      },
-      {
-        "@type": "ListItem",
-        "position": 11,
-        "name": "مقطورات ستائرية"
-      },
-      {
-        "@type": "ListItem",
-        "position": 12,
-        "name": "مقطورات تلت بد"
+        "name": "مقطورة قابلة للتمديد"
       }
-    ]
-  }
+    ],
+    "numberOfItems": 9
+  },
+  "inLanguage": "ar-SA"
 }
 ```

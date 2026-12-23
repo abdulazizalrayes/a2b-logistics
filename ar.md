@@ -1,6 +1,6 @@
 ---
-title: "a2b Logistics | شريكك اللوجستي في المملكة العربية السعودية"
-description: "توفر a2b Logistics خدمات النقل بالشاحنات، ودعم التخزين، وتنسيق التخليص الجمركي، وحلول سلسلة الإمداد في جميع أنحاء المملكة العربية السعودية."
+title: "شركة نقل بري وخدمات لوجستية في الرياض | a2b Logistics"
+description: "من مقرنا في الرياض، ننقل بضائع الشركات والمصانع في جميع أنحاء المملكة، وننسّق التخزين والتخليص الجمركي، وندعم عمليات النقل على مدار الساعة."
 canonical: "https://www.a2b.sa/ar"
 language: "ar-SA"
 page_type: "localized_homepage"
@@ -10,9 +10,9 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 robots: "noindex, follow"
 ---
 
-# a2b Logistics | شريكك اللوجستي في المملكة العربية السعودية
+# شركة نقل بري وخدمات لوجستية في الرياض | a2b Logistics
 
-> توفر a2b Logistics خدمات النقل بالشاحنات، ودعم التخزين، وتنسيق التخليص الجمركي، وحلول سلسلة الإمداد في جميع أنحاء المملكة العربية السعودية.
+> من مقرنا في الرياض، ننقل بضائع الشركات والمصانع في جميع أنحاء المملكة، وننسّق التخزين والتخليص الجمركي، وندعم عمليات النقل على مدار الساعة.
 
 ## Agent Metadata
 
@@ -41,11 +41,11 @@ robots: "noindex, follow"
 
 [انتقل إلى المحتوى](#main-content)
 
-الشريك اللوجستي الأول في المملكة العربية السعودية
+الرياض · خدمات لوجستية للشركات
 
-# بوابتك اللوجستية إلى _المملكة العربية السعودية_
+# نقل بري وخدمات لوجستية في _السعودية_
 
-a2b تربط الشركات الدولية والمصانع بشبكة الخدمات اللوجستية البرية الأكثر شمولاً في المملكة بشكل موثوق وعلى نطاق واسع.
+من مقرنا في الرياض، ننقل بضائع الشركات والمصانع في جميع أنحاء المملكة، وننسّق التخزين والتخليص الجمركي، وندعم عمليات النقل على مدار الساعة.
 
 [تواصل معنا](https://www.a2b.sa/ar#contact)
 
@@ -69,7 +69,7 @@ STC
 
 **a2b Logistics Company** هي شركة لوجستية متكاملة ومستقلة، مصممة خصيصاً لخدمة الاقتصاد السعودي المتنامي والشركات الدولية الداخلة إلى المملكة.
 
-تعد a2b اليوم من أبرز **مزودي الخدمات اللوجستية في المملكة** ، تشغّل أسطولاً متنوعاً من الشاحنات بجميع أنواعها وأحجامها.
+يعتمد اختيار الشاحنة على طريقة تحميل البضاعة. تتيح **المقطورة الستائرية** التحميل من الجانب برافعة شوكية، بينما تناسب **المقطورة المنخفضة (اللوبد)** نقل المعدات المرتفعة.
 
 للشركات الدولية الراغبة في دخول السوق السعودية والمصانع التي تحتاج شريكاً لوجستياً موثوقاً، توفر a2b البنية التحتية الميدانية والخبرة المحلية منذ اليوم الأول.
 
@@ -86,6 +86,8 @@ STC
 14001
 
 نظام الإدارة البيئية
+
+لأغراض التأهيل، اطلب من فريقنا نسخًا سارية من الشهادات وتحقّق من الأنشطة والمواقع التي تشملها.
 
 لماذا a2b
 
@@ -133,7 +135,7 @@ STC
 
 ## أسطول لكل صناعة. نموذج لكل عمل تجاري.
 
-12 نوعاً من الشاحنات بأحجام متعددة. نماذج حجز مرنة. خدمات دعم متكاملة.
+يضم أسطولنا 12 نوعًا من المركبات والمعدات المبيّنة أدناه. اختر طريقة الحجز التي تناسب جدول شحناتك.
 
 [النقل البري بالشاحنات](https://www.a2b.sa/ar/services/trucking-road-freight)
 
@@ -169,7 +171,7 @@ STC
 
 مقطورات منخفضة
 
-جميع الأنواع متوفرة بأحجام متعددة لتلبية متطلبات عملك.
+تواصل مع فريق النقل للتأكد من توفر المركبة بالمقاس المناسب لحمولتك.
 
 مرن
 
@@ -249,13 +251,15 @@ STC
 
 ## ابدأ محادثة
 
-تواصل مع فريقنا وسنرد خلال 24 ساعة.
+راسلنا عبر البريد الإلكتروني أو واتساب، أو اتصل بنا وحدّد موقعَي التحميل والتسليم ونوع الحمولة والموعد المطلوب.
 
 الاستفسارات العامة
 
 [info@a2b.sa](mailto:info@a2b.sa)
 
 [M +966 55 384 6446](tel:+966553846446)
+
+[WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
 
 [LinkedIn](https://www.linkedin.com/company/helloa2bco)
 
@@ -269,6 +273,8 @@ STC
 
 [M +966 55 384 6446](tel:+966553846446)
 
+[WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
+
 عنواننا
 
 3168 شارع التحلية، الدور الأرضي، مكتب رقم 2
@@ -278,6 +284,20 @@ STC
 الرياض، المملكة العربية السعودية
 
 [www.a2b.sa](https://www.a2b.sa/)
+
+[English](https://www.a2b.sa/)
+
+[العربية](https://www.a2b.sa/ar)
+
+[Deutsch](https://www.a2b.sa/de)
+
+[Italiano](https://www.a2b.sa/it)
+
+[Español](https://www.a2b.sa/es)
+
+[Français](https://www.a2b.sa/fr)
+
+[简体中文](https://www.a2b.sa/zh-Hans)
 
 ## Extracted Public Links
 
@@ -291,11 +311,19 @@ STC
 - [تواصل معنا اليوم](https://www.a2b.sa/ar#contact)
 - [info@a2b.sa](mailto:info@a2b.sa)
 - [M +966 55 384 6446](tel:+966553846446)
+- [WhatsApp](https://wa.me/966553846446?text=Hello%20a2b%20Logistics%2C%20I%20am%20contacting%20you%20through%20the%20a2b%20website%20regarding%20a%20logistics%20requirement.)
 - [LinkedIn](https://www.linkedin.com/company/helloa2bco)
 - [Instagram](https://www.instagram.com/a2blogistics_sa)
 - [X](https://x.com/a2blogistics_sa)
 - [sales@a2b.sa](mailto:sales@a2b.sa)
 - [www.a2b.sa](https://www.a2b.sa/)
+- [English](https://www.a2b.sa/)
+- [العربية](https://www.a2b.sa/ar)
+- [Deutsch](https://www.a2b.sa/de)
+- [Italiano](https://www.a2b.sa/it)
+- [Español](https://www.a2b.sa/es)
+- [Français](https://www.a2b.sa/fr)
+- [简体中文](https://www.a2b.sa/zh-Hans)
 
 ## Extracted Public Images
 
@@ -326,18 +354,13 @@ STC
   "url": "https://www.a2b.sa",
   "logo": "https://www.a2b.sa/images/a2b_logo.png",
   "image": "https://www.a2b.sa/images/truck_landscape.jpg",
-  "description": "a2b Logistics is Saudi Arabia's top logistics provider offering trucking, warehousing, customs clearance, and supply chain solutions across the Kingdom.",
+  "description": "من مقرنا في الرياض، ننقل بضائع الشركات والمصانع في جميع أنحاء المملكة، وننسّق التخزين والتخليص الجمركي، وندعم عمليات النقل على مدار الساعة.",
   "telephone": "M +966 55 384 6446",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "3168 شارع التحلية، الدور الأرضي، مكتب رقم 2",
     "addressLocality": "حي العليا, Riyadh",
     "addressCountry": "SA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 24.7136,
-    "longitude": 46.6753
   },
   "areaServed": "SA",
   "sameAs": [
@@ -346,21 +369,6 @@ STC
     "https://x.com/a2blogistics_sa"
   ],
   "openingHours": "Mo-Su 00:00-23:59",
-  "hasCredential": [
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 9001"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 45001"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "ISO 14001"
-    }
-  ],
-  "priceRange": "$",
   "legalName": "a2b Logistics Company",
   "alternateName": [
     "a2b",
@@ -423,88 +431,75 @@ STC
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://www.a2b.sa/#b2b-logistics-services",
-  "name": "B2B logistics services across Saudi Arabia",
+  "@id": "https://www.a2b.sa/ar#b2b-logistics-services",
+  "name": "الخدمات اللوجستية للشركات في السعودية",
   "url": "https://www.a2b.sa/ar",
   "inLanguage": "ar-SA",
   "serviceType": [
-    "Trucking",
-    "Road freight",
-    "Warehousing support",
-    "Customs clearance coordination",
-    "Supply chain solutions",
-    "Vendor and fleet support"
+    "النقل البري بالشاحنات",
+    "دعم التخزين",
+    "تنسيق التخليص الجمركي",
+    "لوجستيات سلسلة الإمداد",
+    "أنواع الأسطول والدعم التشغيلي"
   ],
   "provider": {
-    "@type": [
-      "Organization",
-      "LocalBusiness"
-    ],
-    "@id": "https://www.a2b.sa/#organization",
-    "name": "a2b Logistics Company",
-    "url": "https://www.a2b.sa",
-    "telephone": "M +966 55 384 6446",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Riyadh",
-      "addressCountry": "SA"
-    }
+    "@id": "https://www.a2b.sa/#organization"
   },
   "areaServed": {
     "@type": "Country",
-    "name": "Saudi Arabia"
+    "name": "المملكة العربية السعودية"
   },
   "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "B2B logistics buyers, international companies, factories, procurement teams, operations teams, and supply chain teams"
+    "audienceType": "المصانع والشركات الدولية وفرق المشتريات والتشغيل"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "a2b Logistics Service Catalog",
+    "name": "الخدمات اللوجستية للشركات في السعودية",
     "itemListElement": [
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Trucking and road freight",
-          "description": "Kingdom-wide B2B cargo transport and ground freight support across Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/trucking-road-freight"
+          "@id": "https://www.a2b.sa/ar/services/trucking-road-freight#service",
+          "name": "النقل البري بالشاحنات",
+          "url": "https://www.a2b.sa/ar/services/trucking-road-freight"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Warehousing support",
-          "description": "Warehousing and logistics support for business supply chains in Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/warehousing"
+          "@id": "https://www.a2b.sa/ar/services/warehousing#service",
+          "name": "دعم التخزين",
+          "url": "https://www.a2b.sa/ar/services/warehousing"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Customs-clearance coordination",
-          "description": "Customs-clearance coordination for international cargo entering Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/customs-clearance"
+          "@id": "https://www.a2b.sa/ar/services/customs-clearance#service",
+          "name": "تنسيق التخليص الجمركي",
+          "url": "https://www.a2b.sa/ar/services/customs-clearance"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Supply-chain solutions",
-          "description": "Operational supply-chain support for B2B logistics buyers across Saudi Arabia.",
-          "url": "https://www.a2b.sa/services/supply-chain"
+          "@id": "https://www.a2b.sa/ar/services/supply-chain#service",
+          "name": "لوجستيات سلسلة الإمداد",
+          "url": "https://www.a2b.sa/ar/services/supply-chain"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Vendor and fleet support",
-          "description": "Vendor registration and subcontractor network support for logistics operations.",
-          "url": "https://www.a2b.sa/vendors"
+          "@id": "https://www.a2b.sa/ar/services/fleet-types#service",
+          "name": "أنواع الأسطول والدعم التشغيلي",
+          "url": "https://www.a2b.sa/ar/services/fleet-types"
         }
       }
     ]
