@@ -7,7 +7,7 @@ import mcp from '../api/mcp.js';
 // Synthetic prompts only. A route match does not measure localization, sales, or search visibility.
 const approved = JSON.parse(await readFile('data/concierge-approved-answers.json', 'utf8'));
 const pairs = [
-  ['unanswered_public_question', 'What are your operating hours?', 'ما هي ساعات العمل؟'],
+  ['operations_support_hours', 'What are your operating hours?', 'ما هي ساعات العمل؟', 'A13', 'A14'],
   ['service_trucking-road-freight', 'Do you offer road freight from Riyadh to Jeddah?', 'هل توفرون خدمة النقل البري من الرياض إلى جدة؟'],
   ['service_fleet-types', 'Do you provide refrigerated trucks?', 'هل توفرون شاحنات مبردة؟'],
   ['service_customs-clearance', 'Do you coordinate customs clearance?', 'هل تنسقون التخليص الجمركي؟'],
@@ -47,7 +47,23 @@ const edgeCases = [
   ['unanswered_public_question', 'Do you offer cloud storage?'],
   ['unanswered_public_question', 'Do you provide a lunar cargo service?'],
   ['unanswered_public_question', 'هل تقدمون التخزين السحابي؟'],
-  ['unanswered_public_question', 'هل تعملون ٢٤/٧ في الرياض؟'],
+  ['operations_support_hours', 'هل تعملون ٢٤/٧ في الرياض؟', 'A14'],
+  ['operations_support_hours', 'هل تُقدِّمون دعمًا تشغيليًا على مدار الساعة؟', 'A14'],
+  ['operations_support_hours', 'هل الدعم متاح ٢٤ ساعة؟', 'A14'],
+  ['operations_support_hours', 'ما أوقات دوامكم؟', 'A14'],
+  ['operations_support_hours', 'Hello, are you available 24/7?', 'A13'],
+  ['operations_support_hours', 'السلام عليكم، شغالين ٢٤ ساعة؟', 'A14'],
+  ['operations_support_hours', 'Are you open 24 / 7?', 'A13'],
+  ['operations_support_hours', 'Do you offer 24×7 support?', 'A13'],
+  ['operations_support_hours', 'What are your hours of operation?', 'A13'],
+  ['operations_support_hours', 'Is your support available around the clock?', 'A13'],
+  ['unanswered_public_question', 'Can I visit your Riyadh office 24/7?'],
+  ['unanswered_public_question', 'Is the customs office open 24 hours?'],
+  ['unanswered_public_question', 'Do you guarantee pickup 24x7?'],
+  ['unanswered_public_question', 'هل يمكن زيارة المكتب على مدار الساعة؟'],
+  ['unanswered_public_question', 'هل مستودع الرياض متاح ٢٤/٧؟'],
+  ['unanswered_public_question', 'هل تضمنون توفير شاحنة مبردة ٢٤ ساعة؟'],
+  ['unanswered_public_question', 'What are your office hours?'],
   ['unanswered_public_question', 'What are your Riyadh warehousing hours of operation?'],
   ['unanswered_public_question', 'هل تدعم شاحناتكم أنظمة التتبع؟'],
   ['unanswered_public_question', 'هل تقدمون خدمة شحن الهاتف المحمول؟'],
@@ -74,6 +90,13 @@ async function checkEndpoint(handler, question, language, intent) {
   assert.equal(res.statusCode, 200);
   const result = handler === concierge ? res.body : JSON.parse(res.body.result.content[0].text);
   assert.equal(result.intent, intent);
+  if (intent === 'operations_support_hours') {
+    const entry = approved.items.find(item => item.id === (language === 'ar' ? 'A14' : 'A13'));
+    assert.equal(result.answer, entry.answer);
+    assert.equal(result.fit, 'informational');
+    assert.equal(result.nextStep.url, 'https://www.a2b.sa/' + (language === 'ar' ? 'ar' : '') + '#contact');
+    assert.equal(result.answerMode, undefined);
+  }
 }
 
 try {
@@ -104,10 +127,12 @@ try {
     return result.answered;
   }
   let enAnswered = 0, arAnswered = 0;
-  for (const [intent, en, ar, id] of pairs) {
+  for (const [intent, en, ar, id, arId = id] of pairs) {
     enAnswered += Number(await verify(intent, en, id));
-    arAnswered += Number(await verify(intent, ar, id));
+    arAnswered += Number(await verify(intent, ar, arId));
   }
+  assert.equal(enAnswered, pairs.length);
+  assert.equal(arAnswered, pairs.length);
   for (const [intent, question, id] of edgeCases) await verify(intent, question, id);
   // The model may select approved IDs for ambiguous questions only, never override a known route.
   for (const [intent, en, ar] of pairs) {
@@ -144,7 +169,7 @@ try {
   }
   assert.equal(attempted, 0);
   console.log('Synthetic routing passed. Answered EN ' + enAnswered + '/' + pairs.length + ', AR ' + arAnswered + '/' + pairs.length +
-    '. Operating hours require owner review. ' + edgeCases.length + ' edge cases, ' + requestNumber +
+    '. Operations support hours verified in both languages. ' + edgeCases.length + ' edge cases, ' + requestNumber +
     ' in-process endpoint checks passed. Zero network calls.');
 } finally {
   globalThis.fetch = originalFetch;

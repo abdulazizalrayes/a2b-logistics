@@ -35,7 +35,7 @@ The concierge has no provider API key because it makes no AI model call. It has 
 - JSON content type only
 - 32 KB maximum body
 - 2,000-character maximum question
-- English answers with owner-approved Arabic service and quotation responses; language hints en/ar accepted
+- English answers with approved Arabic responses for operating support hours and selected service and quotation questions. Language hints en/ar accepted.
 - Strict allowlist of request fields
 - Personal email and phone patterns rejected
 - Password, token, API-key, private-key, and secret patterns rejected
@@ -120,3 +120,7 @@ The normal website, Markdown negotiation, SEO metadata, forms, analytics, and ex
 ## Owner-approved answer release — 19 September 2026
 
 Twelve answers are explicitly approved in scripts/fixtures/concierge-review.json and published through data/concierge-approved-answers.json version 2026-09-19.1. The owner confirmed ISO certification generally; no specific standard, certificate identifier or validity date was confirmed. Sales enquiries use sales@a2b.sa. The service remains deterministic and has no LLM or model training. Every future correction requires explicit owner final wording, recorded approval, a version update, endpoint/paraphrase/boundary tests, and live verification. Request privacy controls and read-only commercial boundaries remain in force.
+
+## Operations support hours · 23 December 2026
+
+The private candidate adds two approved records to the original twelve. A13 and A14 apply to general operational support in English and Arabic. The response makes no claim about visiting hours, guaranteed collection or staffing at a facility. Pricing and dispatch require team confirmation. The optional classifier cannot select these records. The owner will review the site preview before a production release.

@@ -1,5 +1,5 @@
 {
-  "version": "2026-09-19.1",
+  "version": "2026-12-23.1",
   "mode": "deterministic_owner_approved",
   "items": [
     {
@@ -73,6 +73,18 @@
       "intent": "action_boundary",
       "question": "Book it now and send my RFQ to the sales team.",
       "answer": "please email us at sales@a2b.sa to quote you."
+    },
+    {
+      "id": "A13",
+      "intent": "operations_support_hours",
+      "question": "What are your operating hours?",
+      "answer": "a2b provides 24/7 operations support. Vehicle availability, pickup times and pricing require confirmation by the team."
+    },
+    {
+      "id": "A14",
+      "intent": "operations_support_hours",
+      "question": "ما هي ساعات العمل؟",
+      "answer": "توفر a2b دعمًا تشغيليًا على مدار الساعة، طوال أيام الأسبوع. ويجب تأكيد توفر المركبات ومواعيد الاستلام والأسعار مع الفريق."
     }
   ]
 }

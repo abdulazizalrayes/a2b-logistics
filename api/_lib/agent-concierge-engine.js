@@ -71,6 +71,38 @@ const reeferTerms = ['reefer', 'refrigerated vehicle', 'refrigerated truck', 're
 const fleetTerms = ['fleet', 'flatbed', 'lowbed', 'low bed', 'low-bed', 'tanker', 'crane truck', 'box truck',
   'pickup truck', 'curtain-sider', 'curtainsider', 'extendable trailer', 'مقطورة قابلة للتمديد', 'بيك اب', 'أسطول', 'أسطولكم', 'لوبد', 'لوبيد', 'لو بد', 'سطحة', 'سطحات', 'صهريج', ...reeferTerms];
 
+// General operations support only. A warehouse, office, driver or specific
+// collection window has its own hours. Never infer those from 24/7 support.
+function supportHoursId(query) {
+  const text = query.replace(/^(?:hi|hello|مرحبا|السلام عليكم)[,،]?\s+/, '').replace(/24\s*[/⁄×x]\s*7/g, '24/7');
+  const english = text.replace(/^(?:what are|what's) (?:your |the |a2b(?: logistics)?'?s? )?/, '');
+  const arabic = text.replace(/^(?:ما هي|ما|وش|ايش|متى|هل) /, '');
+  if (['hours', 'operating hours', 'hours of operation', 'working hours', 'business hours',
+    'support hours', 'operations support hours', 'customer support hours', 'opening hours',
+    'when are you open', 'when is a2b open', 'when is support available',
+    'when is your support available'].includes(english)) return 'A13';
+  if (['ساعات العمل', 'اوقات العمل', 'مواعيد العمل', 'ساعات الدوام', 'اوقات الدوام', 'مواعيد الدوام',
+    'دوامكم', 'ساعات عملكم', 'اوقات عملكم', 'ساعات دوامكم', 'اوقات دوامكم', 'اوقات الدعم',
+    'ساعات الدعم', 'ساعات الدعم التشغيلي', 'يتوفر الدعم'].includes(arabic)) return 'A14';
+
+  const pattern = /(?:24 hours(?: a day)?(?:,? 7 days a week)?|around the clock)/g;
+  const en = text.replace(pattern, '24/7');
+  if (['24/7', '24/7 support', '24/7 operations support', 'are you open 24/7', 'is a2b open 24/7',
+    'are you available 24/7', 'are you operating 24/7', 'are you working 24/7', 'is a2b available 24/7',
+    'does a2b operate 24/7', 'does a2b offer 24/7 support', 'is a2b support available 24/7',
+    'do you work 24/7', 'do you operate 24/7', 'is support available 24/7', 'is your support available 24/7',
+    'is your operations support available 24/7', 'is your support 24/7', 'do you provide 24/7 support',
+    'do you offer 24/7 support', 'do you have 24/7 support', 'do you provide support 24/7',
+    'do you offer support 24/7', 'do you provide 24/7 operations support', 'do you offer 24/7 operations support',
+    'do you provide operations support 24/7', 'does a2b provide 24/7 operations support'].includes(en)) return 'A13';
+  const ar = arabic.replace(/(?:24 ساعة|على مدار الساعة)(?: طوال ايام الاسبوع)?/g, '24/7');
+  if (['دعم 24/7', 'تعملون 24/7', 'تعملون 24/7 في الرياض', 'انتم متاحون 24/7', 'شغالين 24/7', 'تعملون طوال اليوم', 'تشتغلون 24/7', 'a2b تعمل 24/7',
+    'لديكم دعم 24/7', 'عندكم دعم 24/7', 'توفرون الدعم 24/7', 'توفرون دعم 24/7', 'توفرون دعما تشغيليا 24/7',
+    'الدعم متاح 24/7', 'الدعم متوفر 24/7', 'الدعم التشغيلي متاح 24/7', 'الدعم التشغيلي متوفر 24/7',
+    'تقدمون دعما 24/7', 'تقدمون دعما تشغيليا 24/7'].includes(ar)) return 'A14';
+  return null;
+}
+
 function matchServices(query, services) {
   const fleet = includesAny(query, fleetTerms);
   const matches = {
@@ -143,12 +175,13 @@ export async function answerAgentQuestion(question, options = {}) {
   const query = normalizeQuestion(question);
   const { company, services, capabilities, serviceAreas, routing, compliance, rfq } = knowledge;
 
-  // No approved operating-hours or fleet technology answer yet. Do not turn
-  // a city/service keyword in such questions into a positive service match.
-  if (includesAny(query, ['hours of operation', 'opening hours', 'operating hours', 'business hours', 'office hours', 'working hours',
+  const hoursId = supportHoursId(query);
+  // Out-of-scope hours or technology questions must not become service matches.
+  if (!hoursId && (/\b24\s*[x×/⁄]\s*7\b/.test(query) || includesAny(query, ['hours of operation', '24 hours', 'around the clock', 'walk-in', 'visiting hours', 'warehouse hours', 'delivery hours',
+    'زيارة المكتب', 'زيارة الفرع', 'مواعيد الزيارة', 'ساعات عمل', 'مواعيد فتح', 'موعد فتح', '24 ساعة', 'opening hours', 'operating hours', 'business hours', 'office hours', 'working hours',
     'open on', 'when are you open', '24/7', 'open 24 hours', 'ساعات العمل', 'أوقات العمل', 'ساعات الدوام', 'مواعيد العمل',
     'أوقات الدوام', 'مواعيد الدوام', 'دوامكم', 'على مدار الساعة', 'تعملون 24 ساعة', 'gps', 'telematics', 'tracking technology',
-    'تقنية التتبع', 'أنظمة التتبع', 'cloud storage', 'تخزين سحابي', 'تخزين السحابي'])) return unanswered();
+    'تقنية التتبع', 'أنظمة التتبع', 'cloud storage', 'تخزين سحابي', 'تخزين السحابي']))) return unanswered();
 
   // A generic term such as "trailer" cannot confirm a category outside the published fleet.
   if (includesAny(query, ['side-lifter', 'side lifter', 'tilt-bed', 'tilt bed', 'car carrier', 'skip-loader',
@@ -164,7 +197,7 @@ export async function answerAgentQuestion(question, options = {}) {
     || (includesAny(query, ['اليوم', 'غدا', 'بكرة', 'الآن']) && includesAny(query, ['توفر', 'تتوفر', 'توفرون']));
   const contact = includesAny(query, ['contact', 'email', 'phone', 'telephone', 'sales team', 'speak to', 'reach you',
     'whatsapp', 'أتواصل', 'تواصل', 'التواصل', 'أتصل', 'اتصال', 'رقم المبيعات', 'مبيعات', 'رقم الهاتف', 'رقم الجوال', 'جوالكم', 'هاتفكم', 'إيميل', 'بريد إلكتروني', 'واتساب', 'واتس اب']);
-  const deterministicId = approvedAnswerId(query, knowledge, { rfqPreparation, compliance: isCompliance, commercial, contact, matchedServices });
+  const deterministicId = hoursId || approvedAnswerId(query, knowledge, { rfqPreparation, compliance: isCompliance, commercial, contact, matchedServices });
   // Known routes and commercial boundaries must hold even if a model would
   // choose a different approved answer. Leave ambiguous questions to Qwen.
   const protectedScope = isCompliance || commercial || rfqPreparation || contact || matchedServices.length > 0
@@ -175,16 +208,20 @@ export async function answerAgentQuestion(question, options = {}) {
   const approvedId = deterministicId || selection?.answerId;
   if (approvedId) {
     const entry = knowledge.approvedAnswers.items.find(item => item.id === approvedId);
+    const sources = [PUBLIC_BASE + '/data/concierge-approved-answers.json'];
+    if (hoursId) sources.push(PUBLIC_BASE + (arabic ? '/ar' : '/'));
+    if (approvedId === 'A04') sources.push(PUBLIC_BASE + '/data/compliance-profile.json');
     const separate = ['A07', 'A08'].includes(approvedId);
-    const fit = separate ? 'separate_flow' : approvedId === 'A11' ? 'not_fit' : ['A04', 'A05', 'A09'].includes(approvedId) ? 'informational' : 'needs_confirmation';
+    const fit = separate ? 'separate_flow' : approvedId === 'A11' ? 'not_fit' : ['A04', 'A05', 'A09', 'A13', 'A14'].includes(approvedId) ? 'informational' : 'needs_confirmation';
     const nextStep = separate
       ? { type: 'public_url', url: `${PUBLIC_BASE}${arabic ? '/ar' : ''}/${approvedId === 'A07' ? 'careers' : 'vendors'}`, approvalRequired: false }
+      : hoursId ? { type: 'public_url', url: PUBLIC_BASE + (arabic ? '/ar' : '/') + '#contact', approvalRequired: false }
       : approvedId === 'A11' ? null
       : approvedId === 'A04' ? { type: 'request_official_documents', approvalRequiredBeforeContact: true }
       : approvedId === 'A05' ? { type: 'manual_contact', approvalRequiredBeforeContact: true }
       : { type: 'manual_contact', email: company.contact.salesEmail, approvalRequiredBeforeContact: true };
     return {
-      ...answerResult({ intent: entry.intent, answer: entry.answer, fit, nextStep, evidence: [`${PUBLIC_BASE}/data/concierge-approved-answers.json`, ...(approvedId === 'A04' ? [`${PUBLIC_BASE}/data/compliance-profile.json`] : [])] }),
+      ...answerResult({ intent: entry.intent, answer: entry.answer, fit, nextStep, evidence: sources }),
       approvedAnswerId: approvedId,
       answerVersion: knowledge.approvedAnswers.version,
       ...(selection?.answerId ? { answerMode: 'llm_selected_approved_answer', model: selection.model } : {})
